@@ -22,3 +22,18 @@ body.atlas-app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr)}
 .atlas-app #map .zoom .pan-pad button{height:44px;width:44px;font-size:23px;touch-action:manipulation}
 .pan-up{grid-area:1/2}.pan-left{grid-area:2/1}.pan-down{grid-area:2/2}.pan-right{grid-area:2/3}
 @media(max-height:500px){.atlas-app #map .zoom .pan-pad{grid-template-columns:repeat(3,38px);grid-template-rows:repeat(2,38px)}.atlas-app #map .zoom .pan-pad button{height:38px;width:38px}}
+/* Keep all five cities visible on phones without crowding the map vertically. */
+@media(max-width:620px){
+ .atlas-bar{gap:4px;flex-direction:column;align-items:stretch}
+ .atlas-brand{justify-content:center}
+ .atlas-bar nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;min-width:0}
+ .atlas-bar nav a{font-size:clamp(.65rem,2.7vw,.88rem);white-space:normal;line-height:1.04;padding:2px 3px;min-width:0}
+}
+@media(min-width:621px) and (max-width:780px){
+ .atlas-bar{gap:8px}.atlas-bar nav{gap:2px}.atlas-bar nav a{padding:0 6px}
+}
+.atlas-guide{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-block:3px}
+.atlas-guide .say{min-height:40px;padding-inline:9px}
+.atlas-guide-status{flex-basis:100%;font-size:.77rem}
+.atlas-guide-status:empty{display:none}
+.photo-voice-row>.atlas-guide{width:100%}

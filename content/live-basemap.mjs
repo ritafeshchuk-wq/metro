@@ -13,11 +13,15 @@ function gcj(lat,lon){
 }
 export function project(city,lat,lon){
  if(city==='moscow')return [(lon-37.1)*2050,(56.02-lat)*3600];
+ if(city==='london')return [(lon+.64)*2500,(51.75-lat)*4000];
+ if(city==='seoul')return [(lon-126)*2600,(38.2-lat)*3300];
  if(city==='new-york'){const x=(lon+74)*.758,y=lat-40.70;return [(x*cos-y*sin+.18)*4000,(.24-x*sin-y*cos)*4000];}
  const [a,b]=gcj(lat,lon);return [(b-115.9)*2100,(40.36-a)*2700];
 }
 export function unproject(city,X,Y){
  if(city==='moscow')return [56.02-Y/3600,37.1+X/2050];
+ if(city==='london')return [51.75-Y/4000,X/2500-.64];
+ if(city==='seoul')return [38.2-Y/3300,126+X/2600];
  if(city==='new-york'){const u=X/4000-.18,v=.24-Y/4000;return [40.7-u*sin+v*cos,-74+(u*cos+v*sin)/.758];}
  const a=40.36-Y/2700,b=115.9+X/2100;
  let lat=a,lon=b;for(let i=0;i<3;i++){const [x,y]=gcj(lat,lon);lat+=a-x;lon+=b-y;}return [lat,lon];
@@ -84,19 +88,38 @@ function paint(c,p,z,outline=p.outline){
 }
 export function makeBase(city,redraw,now=()=>Date.now()){
  const cache=new Map(),busy=new Set(),retry=new Map();
- let wanted=[],timer;
+ let wanted=[],timer,retryTimer,retryAt=0;
+ function scheduleRetry(){
+  let next=Infinity;
+  if(busy.size<4)for(const t of wanted){
+   const failure=retry.get(t.key);
+   if(failure?.count===1&&!busy.has(t.key)&&!cache.has(t.key))next=Math.min(next,failure.at);
+  }
+  if(retryTimer!==undefined&&next===retryAt)return;
+  if(retryTimer!==undefined){clearTimeout(retryTimer);retryTimer=undefined;}
+  if(next!==Infinity){
+   retryAt=next;
+   retryTimer=setTimeout(()=>{retryTimer=undefined;fill();},Math.max(0,next-now()));
+  }
+ }
  const repaint=()=>{clearTimeout(timer);timer=setTimeout(redraw,48);};
  function fill(){
   for(const t of wanted){
    if(busy.size>=4)break;
-   if(cache.has(t.key)||busy.has(t.key)||(retry.get(t.key)||0)>now())continue;
+   if(cache.has(t.key)||busy.has(t.key)||(retry.get(t.key)?.at||0)>now())continue;
    busy.add(t.key);
    fetch('https://tiles.openfreemap.org/planet/latest/'+t.key+'.pbf',{credentials:'omit',signal:AbortSignal.timeout?.(12000)})
     .then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer();})
     .then(data=>{cache.set(t.key,build(t,data,city));retry.delete(t.key);})
-    .catch(()=>{retry.set(t.key,now()+15000);if(retry.size>96)retry.delete(retry.keys().next().value);})
+    .catch(()=>{
+     const count=(retry.get(t.key)?.count||0)+1;
+     retry.delete(t.key);
+     retry.set(t.key,{count,at:now()+(count===1?15000:60000)});
+     if(retry.size>96)retry.delete(retry.keys().next().value);
+    })
     .finally(()=>{busy.delete(t.key);repaint();fill();});
   }
+  scheduleRetry();
  }
  function lookup(key){
   const v=cache.get(key);if(v){cache.delete(key);cache.set(key,v);}return v;

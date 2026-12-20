@@ -1,6 +1,7 @@
 'use strict';
-// Old shared hash links stay valid. A map now lives in the top-level page.
-if (location.pathname === '/' || location.pathname === '/index.html') {
-  if (location.hash === '#new-york') location.replace(new URL('../new-york/index.html',document.baseURI).href);
-  if (location.hash === '#beijing') location.replace(new URL('../beijing/index.html',document.baseURI).href);
+// Old shared hash links stay valid at both the Site and project Pages root.
+if (document.querySelector('base')) {
+ const cities=['moscow','new-york','beijing','seoul','london'];
+ const city=location.hash.slice(1);
+ if(cities.includes(city)) location.replace(new URL('../'+city+'/index.html',document.baseURI).href);
 }
