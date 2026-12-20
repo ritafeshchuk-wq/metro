@@ -5,7 +5,7 @@ on:
     paths: ['docs/**', '.github/workflows/metro-atlas.yml']
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 concurrency:
@@ -20,36 +20,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Import the verified atlas source once
-        shell: bash
-        run: |
-          set -euo pipefail
-          if test -f docs/index.html; then exit 0; fi
-          work="$(mktemp -d)"
-          for n in 1 2 3; do
-            curl --fail --silent --show-error --retry 3 --max-time 100 \
-              'https://metro-transfer-8f3c62.acutehome2.chatgpt.site/metro-atlas-'${n}'.zip' -o "$work/metro-atlas-$n.zip"
-          done
-          ( cd "$work"
-            sha256sum --check <<'HASHES'
-          f45926d606e79ab835ef5b5e2d32f8796e81a7e7f12ca0916074991744a49edf  metro-atlas-1.zip
-          4a81106717613abbdbb3964a0573e74673a9aaaf9bf0cbfdd4ed60599b8d3325  metro-atlas-2.zip
-          819715a978271d50c36bed6e01a03d57e3f3b95f108d4440ec5fb6e8a84d24e0  metro-atlas-3.zip
-          HASHES
-            mkdir atlas
-            for n in 1 2 3; do unzip -q "metro-atlas-$n.zip" -d atlas; done
-          )
-          test -f "$work/atlas/docs/index.html"
-          python "$work/atlas/tests/verify-station-history.py"
-          for x in content docs tests; do
-            if test -e "$x"; then echo "Refusing to overwrite existing $x"; exit 1; fi
-            cp -a "$work/atlas/$x" "$x"
-          done
-          git add -- content docs tests
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Import the complete three-city metro atlas'
-          git push origin HEAD:main
+      - name: Verify the atlas files
+        run: python tests/verify-station-history.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
