@@ -5,20 +5,21 @@
  let active=null;
  const list=cfg.languages;
  const clips=window.ATLAS_GUIDE_CLIPS??{};
- const voices=()=>window.speechSynthesis?.getVoices()??[];
+
  const shortGuide=window.ATLAS_SHORT_GUIDE??{};
  let context=null;
  const decoded=new Map();
  function orderedClips(locale,id){
   const bank=window.ATLAS_GUIDE_BANK?.[locale]??{};
-  return (shortGuide[id]??[]).map(([family,key])=>family==='phrase'?bank[key]:clips[family]?.[locale]?.[key]).filter(Boolean);
+  return (shortGuide[id]??[]).map(([family,key])=>family==='phrase'?bank[key]:((family==='station'?window.ATLAS_NAME_OVERRIDES?.[locale]?.[key]:null)??clips[family]?.[locale]?.[key])).filter(Boolean);
  }
- async function playShort(job,list,fail,status){
+ async function playShort(job,list,fail,status,brief=true){
   const Context=window.AudioContext??window.webkitAudioContext;
-  if(!Context||!list.length){fail('На устройстве нет голоса для этого языка. Текст рассказа доступен в карточке.');return;}
+  if(!Context||!list.length){fail('Не удалось открыть проигрыватель. Текст рассказа доступен в карточке.');return;}
   try{
-   context??=new Context();await context.resume();
-   if(active===job)status.textContent='Короткая запись';
+   context??=new Context();
+   await context.resume();
+   if(active===job)status.textContent=brief?'Короткая запись':'';
    for(const [path,start,end] of list){
     if(active!==job)return;
     const url=new URL(path,document.baseURI).href;
@@ -35,7 +36,7 @@
     const source=context.createBufferSource();
     source.buffer=buffer;source.connect(context.destination);job.source=source;
     await new Promise(resolve=>{
-     source.onended=resolve;
+     source.onended=()=>{source.disconnect();resolve();};
      source.start(0,start,Math.min(end,buffer.duration)-start);
     });
     job.source=null;
@@ -44,14 +45,11 @@
   }catch{fail('Не удалось включить запись. Текст доступен в карточке.');}
  }
 
- voices();
+
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;};
  function stop(){
   if(!active)return;
   const job=active;active=null;
-  clearInterval(job.timer);
-  if(job.audio){job.audio.pause();job.audio.removeAttribute('src');job.audio.load();}
-  if(job.utterance)window.speechSynthesis?.cancel();
   if(job.source){try{job.source.stop();}catch{}job.source.disconnect();}
   job.button.textContent=job.label;job.button.setAttribute('aria-pressed','false');
  }
@@ -73,55 +71,20 @@
      if(active!==job)return;
      stop();status.textContent=msg;
     };
-    const tts=()=>{
-     if(active!==job)return;
-     const prefix=language.locale.split('-')[0];
-     const available=voices();
-     const local=available.filter(v=>v.localService!==false);
-     const voice=local.find(v=>v.lang.toLowerCase()===language.locale.toLowerCase()) ??
-       (prefix==='en'?null:local.find(v=>v.lang.toLowerCase().split('-')[0]===prefix));
-     const short=scope==='history'?orderedClips(language.locale,id):[];
-     if(!voice || !window.SpeechSynthesisUtterance){
-      if(short.length){void playShort(job,short,fail,status);return;}
-      fail('На устройстве нет голоса для этого языка. Текст доступен в карточке.');
-      return;
-     }
-     const u=new SpeechSynthesisUtterance(text);job.utterance=u;
-     u.voice=voice;u.lang=language.locale;u.rate=.90;
-     u.onend=()=>{if(active===job)stop();};
-     u.onerror=()=>{if(active!==job)return;if(short.length)void playShort(job,short,fail,status);else fail('Не удалось озвучить текст на устройстве.');};
-     window.speechSynthesis.speak(u);
-    };
-    const clip=clips[scope]?.[language.locale]?.[id];
-    if(!clip){tts();return;}
-    const [path,start,end]=clip;
-    const a=new Audio(path);job.audio=a;
-    a.muted=true;
-    let positioned=false;
-    const unmute=()=>{
-     if(active!==job || positioned || a.seeking || a.currentTime<Math.max(0,start-.09) || a.currentTime>=end)return;
-     positioned=true;a.muted=false;
-    };
-    const check=()=>{if(active===job && positioned && a.currentTime>=end)stop();};
-    a.addEventListener('loadedmetadata',()=>{
-     if(active!==job)return;
-     if(Math.abs(a.currentTime-start)>.08)a.currentTime=start;
-     unmute();
-    },{once:true});
-    a.addEventListener('seeked',unmute);
-    a.addEventListener('playing',unmute);
-    const fallback=()=>{
-     if(active!==job || !job.audio)return;
-     clearInterval(job.timer);job.audio=null;
-     a.pause();a.removeAttribute('src');a.load();
-     tts();
-    };
-    a.addEventListener('ended',()=>{if(active===job)stop();},{once:true});
-    a.addEventListener('error',fallback,{once:true});
-    a.addEventListener('timeupdate',check);
-    try{a.currentTime=start;}catch{}
-    job.timer=setInterval(check,55);
-    a.play().catch(fallback);
+    const override=window.ATLAS_NAME_OVERRIDES?.[language.locale]?.[id];
+    const clip=(scope==='station'?override:null)??clips[scope]?.[language.locale]?.[id];
+    if(clip){
+     status.textContent='Загружаю запись…';
+     void playShort(job,[clip],fail,status,false);
+     return;
+    }
+    const short=scope==='history'?orderedClips(language.locale,id):[];
+    if(scope==='history'&&short.length){
+     status.textContent='Загружаю запись…';
+     void playShort(job,short,fail,status,true);
+     return;
+    }
+    fail('Запись недоступна. Обнови страницу или открой текст в карточке.');
    };
    row.append(b);
   }

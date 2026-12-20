@@ -1,0 +1,203 @@
+[
+  {
+    "id": "prospect-park",
+    "name": "Проспект-парк",
+    "local": "Prospect Park",
+    "lat": 40.67285,
+    "lon": -73.96988,
+    "stationNames": [
+      "Grand Army Plaza"
+    ],
+    "kind": "park",
+    "hint": "Северный вход в парк находится у площади Гранд-Арми-плаза.",
+    "url": "https://www.nycgovparks.org/parks/B073",
+    "text": "Проспект-парк спроектировали создатели Центрального парка. В Бруклине они сделали длинный луг, по которому можно пройти от северного входа в глубину парка.",
+    "localText": "Prospect Park was designed by the creators of Central Park. Here in Brooklyn, they laid out a long meadow that leads from the north entrance into the park."
+  },
+  {
+    "id": "bryant-park-lawns",
+    "name": "Брайант-парк",
+    "local": "Bryant Park",
+    "lat": 40.75364,
+    "lon": -73.9837,
+    "stationNames": [
+      "42 St-Bryant Pk"
+    ],
+    "kind": "park",
+    "hint": "Главная лужайка находится за зданием Нью-Йоркской публичной библиотеки, со стороны Шестой авеню.",
+    "url": "https://bryantpark.org/the-park/hours-and-directions",
+    "text": "Среди небоскрёбов Мидтауна спряталась большая лужайка Брайант-парка. С одной её стороны стоит Нью-Йоркская публичная библиотека.",
+    "localText": "Bryant Park’s broad lawn is tucked between the skyscrapers of Midtown. The New York Public Library stands at one end."
+  },
+  {
+    "id": "washington-square-park",
+    "name": "Парк Вашингтон-сквер",
+    "local": "Washington Square Park",
+    "lat": 40.73131,
+    "lon": -73.99725,
+    "stationNames": [
+      "W 4 St-Wash Sq"
+    ],
+    "kind": "park",
+    "hint": "От Уэст-Форт-стрит идите к фонтану. Арка стоит на северной стороне парка.",
+    "url": "https://www.nycgovparks.org/parks/washington-square-park",
+    "text": "Мраморная арка Вашингтон-сквер отмечает южный конец Пятой авеню. От неё легко найти круглый фонтан посреди парка.",
+    "localText": "The marble Washington Square Arch marks the southern end of Fifth Avenue. From the arch, look for the round fountain in the center of the park."
+  },
+  {
+    "id": "the-battery",
+    "name": "Парк Бэттери",
+    "local": "The Battery",
+    "lat": 40.70336,
+    "lon": -74.01644,
+    "stationNames": [
+      "South Ferry",
+      "Bowling Green"
+    ],
+    "kind": "park",
+    "hint": "От Саут-Ферри пройдите в парк вдоль южной набережной Манхэттена.",
+    "url": "https://www.thebattery.org/faq/",
+    "text": "В парке Бэттери есть карусель, на которой вместо лошадок вращаются светящиеся рыбы. Ещё здесь сохранился старый форт Касл-Клинтон.",
+    "localText": "At The Battery, glowing fish take the place of horses on the SeaGlass Carousel. The old fort, Castle Clinton, is nearby."
+  },
+  {
+    "id": "brooklyn-bridge-park",
+    "name": "Парк Бруклинского моста",
+    "local": "Brooklyn Bridge Park · Pier 1",
+    "lat": 40.70244,
+    "lon": -73.99633,
+    "stationNames": [
+      "High St",
+      "York St"
+    ],
+    "kind": "park",
+    "hint": "Для первой пристани идите вниз по Олд-Фултон-стрит к Ист-Ривер.",
+    "url": "https://brooklynbridgepark.org/places-to-see/pier-1/",
+    "text": "Парк Бруклинского моста протянулся вдоль бывших грузовых причалов. С лужайки на первой пристани хорошо видны мост и небоскрёбы Манхэттена.",
+    "localText": "Brooklyn Bridge Park follows a line of former cargo piers. The lawn at Pier One looks out on the bridge and Manhattan skyline."
+  },
+  {
+    "id": "flushing-meadows-corona",
+    "name": "Флашинг-Медоус — Корона-парк",
+    "local": "Flushing Meadows Corona Park",
+    "lat": 40.74644,
+    "lon": -73.84476,
+    "stationNames": [
+      "Mets-Willets Point"
+    ],
+    "kind": "park",
+    "hint": "От станции идите по пешеходной эстакаде на юг, в сторону теннисного центра и парка.",
+    "url": "https://www.nycgovparks.org/parks/flushing-meadows-corona-park",
+    "text": "В Куинсе остался огромный стальной глобус со Всемирной выставки. Его зовут Юнисфера, и на нём можно отыскать знакомые материки.",
+    "localText": "This Queens park still has a giant steel globe from the World’s Fair. It’s called the Unisphere. See which continents you can spot."
+  },
+  {
+    "id": "fort-tryon",
+    "name": "Форт-Трайон-парк",
+    "local": "Fort Tryon Park",
+    "lat": 40.85915,
+    "lon": -73.9347,
+    "stationNames": [
+      "190 St"
+    ],
+    "kind": "park",
+    "hint": "С линии A выходите к Форт-Вашингтон-авеню. Вход в парк находится возле выхода с лифтом.",
+    "url": "https://www.nycgovparks.org/parks/forttryonpark",
+    "text": "Форт-Трайон-парк лежит на высоком склоне над Гудзоном. Среди дорожек и садов здесь стоит музей средневекового искусства Клойстерс.",
+    "localText": "Fort Tryon Park sits high above the Hudson River. Among its paths and gardens stands The Met Cloisters, a museum of medieval art."
+  },
+  {
+    "id": "van-cortlandt",
+    "name": "Ван-Кортландт-парк",
+    "local": "Van Cortlandt Park",
+    "lat": 40.88957,
+    "lon": -73.89821,
+    "stationNames": [
+      "Van Cortlandt Park-242 St"
+    ],
+    "kind": "park",
+    "hint": "У конечной станции первой линии перейдите Бродвей к западному входу в парк.",
+    "url": "https://www.nycgovparks.org/parks/vancortlandtpark",
+    "text": "Ван-Кортландт-парк в Бронксе занимает больше тысячи акров. За спортивными полями начинаются лесные тропы и овраги.",
+    "localText": "Van Cortlandt Park covers more than a thousand acres in the Bronx. Just beyond the playing fields, you’ll find wooded trails and ravines."
+  },
+  {
+    "id": "madison-square-garden",
+    "name": "Мэдисон-сквер-гарден",
+    "local": "Madison Square Garden",
+    "lat": 40.75056,
+    "lon": -73.99296,
+    "stationNames": [
+      "34 St-Penn Station"
+    ],
+    "kind": "stadium",
+    "hint": "Арена расположена прямо над Пенн-стейшен. Следуйте указателям Madison Square Garden к входу с Седьмой авеню.",
+    "url": "https://www.msg.com/madison-square-garden/directions/",
+    "text": "Мэдисон-сквер-гарден стоит прямо над железнодорожным вокзалом. В одной и той же арене играют в баскетбол и хоккей.",
+    "localText": "Madison Square Garden is right above a train station. The same arena hosts basketball and ice hockey."
+  },
+  {
+    "id": "barclays-center",
+    "name": "Барклайс-центр",
+    "local": "Barclays Center",
+    "lat": 40.68387,
+    "lon": -73.97556,
+    "stationNames": [
+      "Atlantic Av-Barclays Ctr"
+    ],
+    "kind": "stadium",
+    "hint": "Выходите на Атлантик-авеню — Барклайс-центр. Главный вход на площади у пересечения Атлантик-авеню и Флэтбуш-авеню.",
+    "url": "https://www.barclayscenter.com/getting-here",
+    "text": "Барклайс-центр стоит над одним из крупнейших пересадочных узлов Бруклина. Поклонники баскетбола приезжают сюда на матчи «Бруклин Нетс».",
+    "localText": "Barclays Center sits at one of Brooklyn’s biggest transportation hubs. Basketball fans come here to watch the Brooklyn Nets."
+  },
+  {
+    "id": "citi-field",
+    "name": "Сити-филд · «Нью-Йорк Метс»",
+    "local": "Citi Field · New York Mets",
+    "lat": 40.75528,
+    "lon": -73.84687,
+    "stationNames": [
+      "Mets-Willets Point"
+    ],
+    "kind": "stadium",
+    "hint": "От станции седьмой линии идите на север к главному входу с ротондой Джеки Робинсона.",
+    "url": "https://www.mlb.com/mets/ballpark/transportation/subway",
+    "text": "На бейсбольный стадион «Метс» ведёт ротонда, названная в честь Джеки Робинсона. Она сразу заметна по большим кирпичным аркам.",
+    "localText": "The main entrance to the Mets’ ballpark is the Jackie Robinson Rotunda. You can spot it by its tall brick arches."
+  },
+  {
+    "id": "arthur-ashe-stadium",
+    "name": "Стадион Артура Эша",
+    "local": "Arthur Ashe Stadium",
+    "lat": 40.74983,
+    "lon": -73.84631,
+    "stationNames": [
+      "Mets-Willets Point"
+    ],
+    "kind": "stadium",
+    "hint": "От метро идите на юг по эстакаде к Национальному теннисному центру. Не путайте с бейсбольной ареной к северу от станции.",
+    "url": "https://www.usopen.org/en_US/news/articles/2018-08-25/2018-08-25_new_arthur_ashe_stadium_logo_revealed.html",
+    "text": "Это главный корт Открытого чемпионата США по теннису. Его раздвижную крышу можно закрыть, когда начинается дождь.",
+    "localText": "This is the main court of the U.S. Open tennis tournament. Its retractable roof can close when it starts to rain."
+  },
+  {
+    "id": "maimonides-park",
+    "name": "Маймонидис-парк · «Бруклин Сайклонс»",
+    "local": "Maimonides Park · Brooklyn Cyclones",
+    "lat": 40.57454,
+    "lon": -73.98499,
+    "stationNames": [
+      "Coney Island-Stillwell Av"
+    ],
+    "kind": "stadium",
+    "hint": "От конечной Кони-Айленд — Стиллуэлл-авеню идите по Сёрф-авеню на запад к входу на стадион.",
+    "url": "https://www.milb.com/brooklyn/ballpark/knowbeforeyougo",
+    "text": "На этом бейсбольном стадионе играет команда «Бруклин Сайклонс». Он стоит совсем рядом с океанским променадом и аттракционами Кони-Айленда.",
+    "localText": "The Brooklyn Cyclones play baseball here. Their ballpark is steps from the oceanfront boardwalk and Coney Island’s rides."
+  },
+  {
+    "id": "yankee",
+    "kind": "stadium"
+  }
+]
