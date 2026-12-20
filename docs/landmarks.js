@@ -150,7 +150,9 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     for(const id of p.stations) {
       const stop=stops.get(id);
       if(!stop) continue;
-      const key=stop[3]+'|'+stop[4]+((p.id==='moscow-city'||p.local.startsWith('Москва-Сити')||p.id==='rail-penn')?'|'+stop[5].join(','):'');
+      // Moscow has two independent stations named Smolenskaya, not an interchange.
+      const separateSmolenskaya=stop[3]==='Смоленская'&&(id==='63'||id==='84');
+      const key=separateSmolenskaya?'station:'+id:stop[3]+'|'+stop[4]+((p.id==='moscow-city'||p.local.startsWith('Москва-Сити')||p.id==='rail-penn')?'|'+stop[5].join(','):'');
       if(!grouped.has(key)) grouped.set(key,[]);
       grouped.get(key).push(stop);
     }
