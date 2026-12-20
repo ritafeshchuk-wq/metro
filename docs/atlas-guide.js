@@ -13,12 +13,13 @@
   const bank=window.ATLAS_GUIDE_BANK?.[locale]??{};
   return (shortGuide[id]??[]).map(([family,key])=>family==='phrase'?bank[key]:clips[family]?.[locale]?.[key]).filter(Boolean);
  }
- async function playShort(job,list,fail,status){
+ async function playShort(job,list,fail,status,brief=true){
   const Context=window.AudioContext??window.webkitAudioContext;
   if(!Context||!list.length){fail('На устройстве нет голоса для этого языка. Текст рассказа доступен в карточке.');return;}
   try{
-   context??=new Context();await context.resume();
-   if(active===job)status.textContent='Короткая запись';
+   context??=new Context();
+   await context.resume();
+   if(active===job)status.textContent=brief?'Короткая запись':'';
    for(const [path,start,end] of list){
     if(active!==job)return;
     const url=new URL(path,document.baseURI).href;
@@ -35,7 +36,7 @@
     const source=context.createBufferSource();
     source.buffer=buffer;source.connect(context.destination);job.source=source;
     await new Promise(resolve=>{
-     source.onended=resolve;
+     source.onended=()=>{source.disconnect();resolve();};
      source.start(0,start,Math.min(end,buffer.duration)-start);
     });
     job.source=null;
@@ -60,7 +61,7 @@
   const status=node('span','','atlas-guide-status');status.setAttribute('role','status');
   for(const [language,text] of items){
    if(!text)continue;
-   const label='♪ '+language.label;
+   const label=scope==='full-history'?'Озвучить весь текст':('♪ '+language.label);
    const b=node('button',label,'say');b.type='button';
    b.setAttribute('aria-label','Озвучить: '+language.label);
    b.setAttribute('aria-pressed','false');
@@ -92,36 +93,24 @@
      u.onerror=()=>{if(active!==job)return;if(short.length)void playShort(job,short,fail,status);else fail('Не удалось озвучить текст на устройстве.');};
      window.speechSynthesis.speak(u);
     };
-    const clip=clips[scope]?.[language.locale]?.[id];
-    if(!clip){tts();return;}
-    const [path,start,end]=clip;
-    const a=new Audio(path);job.audio=a;
-    a.muted=true;
-    let positioned=false;
-    const unmute=()=>{
-     if(active!==job || positioned || a.seeking || a.currentTime<Math.max(0,start-.09) || a.currentTime>=end)return;
-     positioned=true;a.muted=false;
-    };
-    const check=()=>{if(active===job && positioned && a.currentTime>=end)stop();};
-    a.addEventListener('loadedmetadata',()=>{
-     if(active!==job)return;
-     if(Math.abs(a.currentTime-start)>.08)a.currentTime=start;
-     unmute();
-    },{once:true});
-    a.addEventListener('seeked',unmute);
-    a.addEventListener('playing',unmute);
-    const fallback=()=>{
-     if(active!==job || !job.audio)return;
-     clearInterval(job.timer);job.audio=null;
-     a.pause();a.removeAttribute('src');a.load();
-     tts();
-    };
-    a.addEventListener('ended',()=>{if(active===job)stop();},{once:true});
-    a.addEventListener('error',fallback,{once:true});
-    a.addEventListener('timeupdate',check);
-    try{a.currentTime=start;}catch{}
-    job.timer=setInterval(check,55);
-    a.play().catch(fallback);
+    const override=window.ATLAS_NAME_OVERRIDES?.[language.locale]?.[id];
+    const clip=(scope==='station'?override:null)??clips[scope]?.[language.locale]?.[id];
+    if(clip){
+     status.textContent='Загружаю запись…';
+     void playShort(job,[clip],fail,status,false);
+     return;
+    }
+    const short=scope==='history'?orderedClips(language.locale,id):[];
+    if(scope==='history'&&language.locale==='ru-RU'&&short.length){
+     status.textContent='Загружаю запись…';
+     void playShort(job,short,fail,status,true);
+     return;
+    }
+    if(scope==='station'){
+     fail('Запись недоступна. Можно обновить страницу и попробовать снова.');
+     return;
+    }
+    tts();
    };
    row.append(b);
   }
@@ -144,6 +133,11 @@
   const r=[ [primary,[info.openingLabel,info.fact].filter(Boolean).join(' ')] ];
   if(info.localText)r.push([original,info.localText]);
   if(r.some(([,t])=>t))block.append(makeRow(r,'history',id));
+  if(!clips.history?.['ru-RU']?.[id]&&r[0][1]){
+   const more=node('details','','hist-full-tts');
+   more.append(node('summary','Полный текст голосом устройства'),makeRow([r[0]],'full-history',id));
+   block.append(more);
+  }
   const links=node('div','','hist-links');
   for(const [url,label] of [[info.source,info.factSource?'Сведения о станции ↗':'Источник ↗'],[info.factSource,'Источник факта ↗']]){
    if(!url || (label==='Источник факта ↗'&&url===info.source))continue;
