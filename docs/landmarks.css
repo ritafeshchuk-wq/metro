@@ -46,3 +46,14 @@
 .park-audio-buttons button{min-height:44px}
 .park-audio-status{font-size:.77rem}
 .park-audio-status:empty{display:none}
+.tour-help-direct{color:#174c4b!important;background:#e6f4f1!important;border-color:#a1cbc3!important;min-height:40px}
+.tour-help-menu{background:#f7fcfb;border-color:#a1cbc3;overscroll-behavior:contain}
+.tour-help-panel{font-size:.875rem;line-height:1.35}
+.tour-help-alert{border-left:3px solid #a12c3b;padding:5px 8px;background:#fff2ef;margin:8px 0}
+.tour-help-calls{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.tour-help-calls a{display:flex;align-items:center;min-height:44px;padding:4px 8px;border:1px solid #9db8c8;border-radius:8px;text-decoration:none;background:#fff;color:#144d68;font-weight:730}
+.tour-help-panel>a,.tour-help-address a{color:#174e83}
+.tour-help-address p{margin:5px 0}
+.tour-help-phrase{margin-top:8px}
+.tour-help-phrase p{margin:3px 0}
+.tour-menu .tour-groups[hidden]{display:none}

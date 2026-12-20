@@ -1,6 +1,9 @@
 'use strict';
 window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, clearStation, openStation, center, fitAll, redraw}) {
-  const POI = window.ATLAS_PLACES ?? [];
+  const assist = window.ATLAS_HELP;
+  const POI = [...(window.ATLAS_PLACES ?? []), ...(assist?.places ?? [])];
+  const isHelp = p=>p.kind==='consular'||p.kind==='medical'||p.kind==='police';
+  const helpKinds={consular:'Консульская помощь',medical:'Неотложная помощь',police:'Полиция'};
   const nav = document.querySelector('main > nav');
   const box = document.getElementById('map');
   const make = (tag, text, cls) => {
@@ -20,7 +23,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   const menu = make('section', '', 'tour-menu');
   menu.id='tour-menu'; menu.hidden = true;
   menu.setAttribute('aria-label','Достопримечательности');
-  const opening = button('◆ Места', () => menu.hidden ? openMenu() : hideMenu(), 'tour-trigger');
+  const opening = button('◆ Места', () => { if(!menu.hidden&&group!=='help')return hideMenu(); if(group==='help'){group='all';renderGroup();}openMenu(); }, 'tour-trigger');
   opening.setAttribute('aria-label','Достопримечательности');
   opening.setAttribute('aria-controls',menu.id);
   opening.setAttribute('aria-expanded','false');
@@ -28,7 +31,8 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   box.append(menu);
   let on = true, rail = true, current = null, hits = [], group = 'all';
   const categories={
-    all:['Все места',()=>true],
+    all:['Все места',p=>!isHelp(p)],
+    help:['Помощь',isHelp],
     park:['Парки',p=>p.kind==='park'],
     stadium:['Стадионы',p=>p.kind==='stadium'],
     rail:['Вокзалы',p=>p.kind==='rail'],
@@ -40,17 +44,17 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   };
   const sets=make('div','','tour-groups');
   const controls=make('div','','tour-controls');
-  const glyph={airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',stadium:'▰',district:'▦',landmark:'◆'};
-  const palette={airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',stadium:'#9e323c',district:'#36536e',landmark:'#806018'};
+  const glyph={consular:'⚑',medical:'+',police:'▣',airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',stadium:'▰',district:'▦',landmark:'◆'};
+  const palette={consular:'#534673',medical:'#a12c3b',police:'#255b87',airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',stadium:'#9e323c',district:'#36536e',landmark:'#806018'};
   const sameGroup = p=>p===current||categories[group][1](p);
   const cityIcons=POI.some(p=>p.kind==='sister');
   function hideMenu(focus) {
-    menu.hidden=true; opening.setAttribute('aria-expanded','false');
-    if(focus) opening.focus();
+    menu.hidden=true; opening.setAttribute('aria-expanded','false'); helpButton.setAttribute('aria-expanded','false');
+    if(focus) (group==='help'?helpButton:opening).focus();
   }
   function openMenu() {
     clearStation();
-    menu.hidden=false; opening.setAttribute('aria-expanded','true');
+    menu.hidden=false; (group==='help'?helpButton:opening).setAttribute('aria-expanded','true');
     menu.querySelector('.tour-list button')?.focus({preventScroll:true});
   }
   const numeral = p => {const e=make('span',glyph[p.kind]||glyph.landmark,'tour-number');e.style.background=palette[p.kind]||palette.landmark;e.setAttribute('aria-hidden','true');return e;};
@@ -93,11 +97,40 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   airportDirectory.setAttribute('aria-controls',menu.id);
   if(POI.some(p=>p.kind==='airport'))nav.insertBefore(airportDirectory,railDirectory.nextSibling);
   menu.addEventListener('keydown',e=>{if(e.key==='Escape'){ e.stopPropagation();hideMenu(true); }});
+  const helpButton=button('Помощь',()=>{
+    if(group==='help'&&!menu.hidden){hideMenu(true);return;}
+    group='help';renderGroup();openMenu();
+  },'tour-help-direct');
+  helpButton.setAttribute('aria-controls',menu.id);
+  helpButton.setAttribute('aria-expanded','false');
+  if(assist)nav.insertBefore(helpButton,opening.nextSibling);
+  const assistance=make('div','','tour-help-panel');
+  assistance.hidden=true;
+  caption.after(assistance);
+  if(assist){
+    assistance.append(make('p','При угрозе жизни или безопасности сначала звоните в экстренную службу. Не ждите, пока найдёте адрес на карте.','tour-help-alert'));
+    const numbers=make('div','','tour-help-calls');
+    for(const [label,num] of assist.numbers){
+      const a=make('a',label+': '+num);a.href='tel:'+num;numbers.append(a);
+    }
+    assistance.append(numbers,ext('Официальная информация об экстренных службах',assist.source));
+    if(assist.numberNote)assistance.append(make('p',assist.numberNote,'tour-note'));
+    const phrase=make('details','','tour-help-phrase');
+    phrase.append(make('summary','Фраза, чтобы показать на месте'));
+    const local=make('p',assist.phrase);local.lang=assist.lang;
+    phrase.append(local);
+    if(assist.lang!=='ru')phrase.append(make('p','Мне нужна помощь. Я говорю по-русски. Можно вызвать переводчика?'));
+    assistance.append(phrase);
+  }
   const groupButtons=new Map();
   function renderGroup() {
     menuTitle.textContent=group==='all'?'Достопримечательности':group==='rail'?'Железнодорожные вокзалы':categories[group][0];
     menu.setAttribute('aria-label',menuTitle.textContent);
     for(const [id,b] of groupButtons)b.setAttribute('aria-pressed',String(id===group));
+    assistance.hidden=group!=='help';
+    sets.hidden=group==='help';
+    caption.hidden=group==='help';
+    menu.classList.toggle('tour-help-menu',group==='help');
     listing.replaceChildren();
     for(const p of POI.filter(p=>categories[group][1](p))) {
       const b=button('',()=>show(p,true));
@@ -107,7 +140,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     redraw();
   }
   for(const [id,[title,match]] of Object.entries(categories)) {
-    if(!POI.some(match)||(!cityIcons&&['city','sister'].includes(id)))continue;
+    if(id==='help'||!POI.some(match)||(!cityIcons&&['city','sister'].includes(id)))continue;
     const b=button(title,()=>{group=id;renderGroup();},'tour-cat');
     groupButtons.set(id,b);sets.append(b);
   }
@@ -126,14 +159,15 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   function show(p, move=false) {
     clearStation();
     stopVoice(); hideMenu();
+    if(isHelp(p)&&group!=='help'){group='help';renderGroup();}
     current=p;on=true;toggle.setAttribute('aria-pressed','true');toggle.textContent='Скрыть метки';
     if(move)center(p);
     hint.hidden=true;info.hidden=false;
     const close = button('×',()=>{
-      clearStation();opening.focus({preventScroll:true});
+      clearStation();(isHelp(p)?helpButton:opening).focus({preventScroll:true});
     },'close');
     close.setAttribute('aria-label','Закрыть карточку места');
-    info.replaceChildren(make('p',p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ','station-top tour-kicker'),
+    info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
       make('h2',p.name,'station-name'),make('p',p.local,'english'),close,
       make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+p.mode.toLowerCase(),'tour-heading'));
     const opts=make('div','','tour-stations');
@@ -157,9 +191,22 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     }
     const links=make('div','','tour-links');
     links.append(ext('Информация для посещения',p.url),ext('На подробной карте','https://www.openstreetmap.org/?mlat='+p.lat+'&mlon='+p.lon+'#map=17/'+p.lat+'/'+p.lon));
+    if(isHelp(p)){
+      const block=make('div','','tour-help-address');
+      block.append(make('p',p.address));
+      if(p.phone){
+        const tel=make('a','Позвонить: '+p.phone);
+        tel.href='tel:'+p.phone.replace(/[^+0-9]/g,'');block.append(tel);
+      }
+      block.append(make('p',p.hint,'tour-note'));
+      const title=info.querySelector('.english');
+      title.after(block);
+      links.firstChild.textContent='Официальный сайт: приём и контакты';
+    }
     info.append(opts);
     if(p.distance&&Object.keys(p.distance).length)info.append(make('p','Расстояния по прямой до отметки станции, не длина пешего маршрута.','tour-distance-note'));
-    info.append(make('p',p.hint,'tour-note'),links);
+    if(!isHelp(p))info.append(make('p',p.hint,'tour-note'));
+    info.append(links);
     window.addAtlasPhoto?.(p,info);
     window.MetroPhotoVoice?.mount(p,info);
     redraw();
@@ -222,12 +269,12 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     const matches=POI.filter(p=>words.every(w=>norm([p.name,p.local,...(p.aliases??[])].join(' ')).includes(w))).slice(0,5);
     for(const p of matches){
       const b=button('',()=>choose(p),'tour-result');
-      b.append(numeral(p),make('span',p.name),make('small',p.kind==='rail'?'Железнодорожный вокзал':p.kind==='park'?'Парк':p.kind==='stadium'?'Стадион':'Достопримечательность'));out.append(b);
+      b.append(numeral(p),make('span',p.name),make('small',helpKinds[p.kind] ?? (p.kind==='rail'?'Железнодорожный вокзал':p.kind==='park'?'Парк':p.kind==='stadium'?'Стадион':'Достопримечательность')));out.append(b);
     }
     return matches.length;
   }
   function addStationLinks(stop) {
-    const relevant=POI.filter(p=>p.stations.includes(stop[0]));
+    const relevant=POI.filter(p=>(!isHelp(p)||group==='help')&&p.stations.includes(stop[0]));
     if(!relevant.length)return;
     const row=make('div','','tour-nearby');
     row.append(make('p','От этой станции','tour-heading'));

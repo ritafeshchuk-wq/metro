@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
  const original=window.MetroPhotoVoice;
- const records=window.ATLAS_PARK_VOICE??{};
+ const records={...window.ATLAS_PARK_VOICE,...window.ATLAS_HELP?.voices};
  let active=null,context=null;
  const cached=new Map();
  const labels={'ru-RU':'Русский','en-GB':'English','en-US':'English','zh-CN':'中文','ko-KR':'한국어'};
@@ -71,7 +71,7 @@
   const credit=make('a','Об озвучке ↗');credit.href='../../new-city-voice-credits.txt';
   credit.target='_blank';credit.rel='noopener noreferrer';details.append(credit);
   strip.append(buttons,status,details);
-  const title=card.querySelector('.english');
+  const title=card.querySelector('.tour-help-address')??card.querySelector('.english');
   if(title)title.after(strip);else card.append(strip);
  }
  window.MetroPhotoVoice={mount,stop};
