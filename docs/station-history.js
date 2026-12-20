@@ -15,7 +15,7 @@
  function mount(card,id){
   const row=facts[id];if(!row)return;
   const panel=element('details','','station-history');
-  const label=element('summary','История станции');
+  const label=element('summary','♪ Аудиогид по станции');
   const dates=element('span',row.opening?row.opening.slice(0,4):'','hist-year');
   if(row.opening)label.append(dates);
   panel.append(label);

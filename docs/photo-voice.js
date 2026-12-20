@@ -5,14 +5,14 @@
   if(!current)return;
   const {audio,button}=current;current=null;
   audio.pause();audio.removeAttribute('src');audio.load();
-  button.textContent='♪ Послушать';button.setAttribute('aria-pressed','false');
+  button.textContent='♪ Аудиогид';button.setAttribute('aria-pressed','false');
  }
  function mount(p,card){
   const data=window.ATLAS_NARRATION?.[p.id];
   if(!data)return;
   const strip=document.createElement('div');strip.className='photo-voice-row';
   const button=document.createElement('button');button.type='button';button.className='photo-listen';
-  button.textContent='♪ Послушать';button.setAttribute('aria-label','Послушать о месте');
+  button.textContent='♪ Аудиогид';button.setAttribute('aria-label','Послушать о месте');
   button.setAttribute('aria-pressed','false');
   const status=document.createElement('span');status.setAttribute('role','status');
   button.onclick=()=>{

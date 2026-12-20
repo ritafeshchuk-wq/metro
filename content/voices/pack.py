@@ -7,9 +7,10 @@ import wave
 import numpy as np
 
 city, *spec=sys.argv[1:]
-dest=Path('docs/cities')/city
+shared=city=='@atlas'
+dest=Path('docs') if shared else Path('docs/cities')/city
 dest.mkdir(parents=True,exist_ok=True)
-voice=dest/'recordings'
+voice=dest/('guide-audio' if shared else 'recordings')
 voice.mkdir(exist_ok=True)
 S=24000
 def convert(src):
@@ -25,13 +26,14 @@ def convert(src):
         signal=np.interp(np.arange(int(len(signal)*S/rate))*rate/S,np.arange(len(signal)),signal)
     return signal.astype('<i2').tobytes()
 
-index=dest/'guide-recordings.js'
+index=dest/('guide-bank.js' if shared else 'guide-recordings.js')
 out=json.loads(index.read_text().split('=',1)[1].strip().rstrip(';')) if index.exists() else {}
 for item in spec:
     scope,locale,path=item.split('=',2)
     entries=json.loads(Path(path).read_text())
     refs={}
-    out.setdefault(scope,{})[locale]=refs
+    if shared:out[locale]=refs
+    else:out.setdefault(scope,{})[locale]=refs
     serial=0
     clipfiles={}
     chunk=bytearray()
@@ -57,8 +59,9 @@ for item in spec:
         chunk.extend(samples)
         stop=len(chunk)/(S*2)+.20
         chunk.extend(trail)
-        ref=[f'recordings/{scope}-{locale}-{serial:02d}.mp3',round(start,3),round(stop,3)]
+        prefix='../../guide-audio' if shared else 'recordings'
+        ref=[f'{prefix}/{scope}-{locale}-{serial:02d}.mp3',round(start,3),round(stop,3)]
         refs[key]=clipfiles[src]=ref
     write()
     print(city,scope,locale,len(refs),'clips',serial+1,'files')
-index.write_text('window.ATLAS_GUIDE_CLIPS='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
+index.write_text(('window.ATLAS_GUIDE_BANK=' if shared else 'window.ATLAS_GUIDE_CLIPS=')+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
