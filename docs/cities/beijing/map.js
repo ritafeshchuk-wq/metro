@@ -16,6 +16,7 @@ const route=by('route');let filter='';
 let w=0,h=0,dpr=1,z=1,tx=0,ty=0,minZ=.2,short=true,active=null,paint=0,currentArea=null;
 const M={};for(const [a,b] of T){(M[a[0]]??=[]).push(b);(M[b[0]]??=[]).push(a);}
 const redraw=()=>{if(!paint)paint=requestAnimationFrame(draw);};
+const liveBase=window.makeLiveAtlasBase?.('beijing',redraw);
 function fit(B,padding=40){
  const q=Math.max(50,B[2]-B[0]),r=Math.max(50,B[3]-B[1]);
  z=Math.min(Math.max(60,w-padding*2)/q,Math.max(60,h-padding*2)/r);
@@ -54,7 +55,7 @@ function draw(){
  ctx.fillStyle='#F9F5EC';ctx.fillRect(0,0,w,h);
  ctx.save();ctx.translate(tx,ty);ctx.scale(z,z);ctx.lineJoin='round';ctx.lineCap='round';
  ctx.fillStyle='#FCF8ED';ctx.strokeStyle='#C2D7E1';ctx.lineWidth=1/z;for(const p of lands){ctx.fill(p);ctx.stroke(p);}
- window.drawAtlasBase?.(ctx,z);
+ if(liveBase){liveBase(ctx,z,{w,h,tx,ty},window.drawAtlasBase??(()=>{}));window.drawAtlasBuildings?.(ctx,z);}else window.drawAtlasBase?.(ctx,z);
  water.track(z);
  if(landmarks.rails()){
  ctx.lineWidth=(z<.42?2.3:z<.85?2.8:3.6)/z;

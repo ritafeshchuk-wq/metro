@@ -16,6 +16,9 @@ window.drawAtlasBase = (function(){
  };
  const bound=make('bounds',true), park=make('park',true), water=make('water',true), blocks=make('building',true);
  const major=make('road',false),minor=make('minorRoad',false),river=make('river',false);
+ window.drawAtlasBuildings=(c,z)=>{
+  if(z>2.1){c.fillStyle='#e7e0d9';c.fill(blocks,'evenodd');c.strokeStyle='#c9beb0';c.lineWidth=.5/z;c.stroke(blocks);}
+ };
  return (c,z)=>{
   c.save();
   c.fillStyle='#f7f5ee';c.fill(bound);
