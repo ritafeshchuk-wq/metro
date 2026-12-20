@@ -1,0 +1,21 @@
+body.metro-mobile{--mobile-ink:#193450;--mobile-pale:#eaf3ff}
+.metro-mobile .atlas-bar{gap:8px;display:grid;grid-template-columns:1fr auto;align-items:center}
+.metro-mobile .atlas-bar nav{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.metro-mobile .atlas-brand{justify-content:flex-start;display:flex}
+.metro-mobile main{padding-bottom:max(6px,env(safe-area-inset-bottom))}
+.metro-mobile #query{font-size:16px}
+.mobile-saved-button,.mobile-saved button,.mobile-favorite{min-height:44px;touch-action:manipulation}
+.mobile-saved-button{background:#e5efff;color:#172e47;border:0;border-radius:10px;font-weight:720;padding:0 12px;white-space:nowrap}
+.mobile-favorite{margin:4px 0;padding:0 11px;background:#fff!important;color:var(--mobile-ink)!important}
+.mobile-favorite[aria-pressed=true]{background:#fff1ca!important;color:#684707!important}
+.mobile-saved{box-sizing:border-box;width:min(460px,calc(100% - 24px));max-height:70dvh;border:1px solid #cbd9e7;border-radius:17px;padding:14px;color:var(--mobile-ink);box-shadow:0 18px 50px #102e4c40}
+.mobile-saved::backdrop{background:#0d243c99}
+.mobile-saved header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:10px}
+.mobile-saved h2{margin:0;font-size:1.22rem}
+.mobile-saved-items{display:grid;gap:7px}
+.mobile-saved-station{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:#f0f5fb;color:var(--mobile-ink)}
+.mobile-saved-station span{font-weight:500;font-size:.8rem;white-space:nowrap}
+.mobile-status{position:absolute;left:max(12px,env(safe-area-inset-left));bottom:calc(27px + env(safe-area-inset-bottom));padding:5px 8px;max-width:70%;margin:0;border-radius:7px;background:#14324bea;color:white;z-index:4;font-size:.71rem;pointer-events:none}
+.mobile-status:empty{display:none}
+@media(min-width:640px){.metro-mobile .atlas-bar{grid-template-columns:auto 1fr auto;gap:14px}.metro-mobile .atlas-bar nav{grid-column:2;grid-row:1}.mobile-saved-button{grid-column:3;grid-row:1}}
+@media(max-height:500px){.metro-mobile .atlas-bar{grid-template-columns:auto minmax(0,1fr) auto;gap:5px}.metro-mobile .atlas-bar nav{grid-column:2;grid-row:1}.metro-mobile .atlas-brand svg{width:20px;height:20px}.metro-mobile .atlas-brand{font-size:0}.mobile-saved-button{grid-column:3;grid-row:1;padding:0 5px}}

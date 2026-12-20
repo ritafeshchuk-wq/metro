@@ -1,0 +1,59 @@
+name: Atlas iOS simulator
+
+'on':
+  push:
+    branches: ['mobile/app']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - name: Check Xcode and build offline assets
+        run: |
+          xcodebuild -version
+          test "$(xcodebuild -version | awk 'NR==1 { split($2,a,"."); print a[1] }')" -ge 26
+          npm ci
+          npm test
+          npm run prepare:native -- ios
+      - name: Build unsigned iPhone and iPad simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj \
+            -scheme App -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/atlas-ios-build" \
+            CODE_SIGNING_ALLOWED=NO build
+      - name: Inspect and package the simulator build
+        run: |
+          app="$RUNNER_TEMP/atlas-ios-build/Build/Products/Debug-iphonesimulator/App.app"
+          test -d "$app"
+          test -s "$app/public/index.html"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = app.metroatlas.mobile
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/atlas-ios-simulator.zip"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: atlas-ios-simulator
+          path: ${{ runner.temp }}/atlas-ios-simulator.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
