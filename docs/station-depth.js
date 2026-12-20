@@ -7,6 +7,7 @@
   if(!row)return 'Нет подтверждённых данных';
   if(Number.isFinite(row.meters))return (row.approx?'Около ':'')+number.format(row.meters)+' м';
   if(Number.isFinite(row.min)&&Number.isFinite(row.max))return (row.approx?'Около ':'')+number.format(row.min)+'–'+number.format(row.max)+' м';
+  if(typeof row.label==='string' && row.label)return row.label;
   return row.kind==='underground'?'Подземная · глубина не подтверждена':types[row.kind]??'Нет подтверждённых данных';
  }
  function element(tag,text,cls){

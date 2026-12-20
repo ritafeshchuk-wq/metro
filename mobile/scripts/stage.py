@@ -6,7 +6,7 @@ from pathlib import Path
 MOBILE = Path(__file__).resolve().parents[1]
 OUT = MOBILE / "www"
 APP = MOBILE / "ui"
-CITIES = ("moscow", "new-york", "beijing")
+CITIES = ("moscow", "new-york", "beijing", "seoul", "london")
 HEAD = '<link rel="stylesheet" href="../../metro-mobile.css">'
 SCRIPT = '<script src="../../metro-mobile.js"></script>'
 

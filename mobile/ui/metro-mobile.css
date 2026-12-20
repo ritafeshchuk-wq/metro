@@ -1,6 +1,6 @@
 body.metro-mobile{--mobile-ink:#193450;--mobile-pale:#eaf3ff}
 .metro-mobile .atlas-bar{gap:8px;display:grid;grid-template-columns:1fr auto;align-items:center}
-.metro-mobile .atlas-bar nav{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.metro-mobile .atlas-bar nav{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .metro-mobile .atlas-brand{justify-content:flex-start;display:flex}
 .metro-mobile main{padding-bottom:max(6px,env(safe-area-inset-bottom))}
 .metro-mobile #query{font-size:16px}

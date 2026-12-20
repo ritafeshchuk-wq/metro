@@ -1,7 +1,7 @@
 'use strict';
 
 const MetroFavorites = (() => {
- const cities = ['moscow', 'new-york', 'beijing'];
+ const cities = ['moscow', 'new-york', 'beijing', 'seoul', 'london'];
  const key = 'atlas.savedStations.v1';
  function read(persistence) {
   try {
@@ -25,7 +25,7 @@ const MetroFavorites = (() => {
 
 if (typeof module !== 'undefined') module.exports = MetroFavorites;
 if (typeof window !== 'undefined') (() => {
- const names = {moscow:'Москва', 'new-york':'Нью-Йорк', beijing:'Пекин'};
+ const names = {moscow:'Москва', 'new-york':'Нью-Йорк', beijing:'Пекин', seoul:'Сеул', london:'Лондон'};
  const city = document.body.dataset.mobileCity;
  const create = (tag, text, cls) => {
   const el=document.createElement(tag);

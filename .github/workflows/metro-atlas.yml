@@ -24,6 +24,7 @@ jobs:
         run: |
           python tests/verify-station-history.py
           python content/build-station-depth.py --check
+          python tests/verify-new-cities.py
           node --test tests/*.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
