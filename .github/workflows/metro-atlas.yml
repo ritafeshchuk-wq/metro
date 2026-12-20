@@ -21,7 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Verify the atlas files
-        run: python tests/verify-station-history.py
+        run: |
+          python tests/verify-station-history.py
+          python content/build-station-depth.py --check
+          node --test tests/*.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

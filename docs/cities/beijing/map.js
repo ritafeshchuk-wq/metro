@@ -123,6 +123,7 @@ function card(s,recenter=false){
  for(const id of s[5]){const [bg,fg,t,name]=D.routes[id];const el=node('span',t,'route');el.title=name;el.setAttribute('aria-label',name);el.style.backgroundColor='#'+bg;el.style.color='#'+fg;badges.append(el);}
  info.append(badges);
  window.MetroVoice?.mount(info,s);
+ window.MetroStationDepth?.mount(info,s[0]);
  window.MetroStationHistory?.mount(info,s[0]);
  if(s[5].length>1)info.append(node('p','Пересадка здесь, в пределах станции.','transfer-help'));
  const walk=WM.get(s[0]);

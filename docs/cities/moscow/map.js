@@ -124,6 +124,7 @@ function card(s,recenter=false){
  for(const id of [...new Set([s,...same].flatMap(a=>a[5]))]){const [bg,fg,t,name]=D.routes[id];const el=node('span',t,'route');el.title=name;el.setAttribute('aria-label',name);el.style.backgroundColor='#'+bg;el.style.color='#'+fg;badges.append(el);}
  info.append(badges);
  window.MetroVoice?.mount(info,s);
+ window.MetroStationDepth?.mount(info,s[0]);
  window.MetroStationHistory?.mount(info,s[0]);
  const directions=[s,...same].flatMap(a=>D.directions?.[a[0]]??[]);
  const tip=D.tips?.[s[3]];

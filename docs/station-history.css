@@ -15,3 +15,10 @@
  #station:has(.station-history[open]){max-height:57%}
 }
 .hist-listen{margin:0 0 5px}
+.station-depth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px;align-items:baseline;margin:8px 0 4px;padding-top:7px;border-top:1px solid #dfe9f0;font-size:.81rem;line-height:1.35;color:#294a63}
+.station-depth dt{font-weight:680}
+.station-depth dd{margin:0;color:#163651;overflow-wrap:anywhere}
+.depth-note{display:block;color:#465d71;font-size:.74rem;margin-top:3px}
+.depth-source{display:table;font-size:.74rem;color:#315d79;margin-top:2px}
+/* A tall card must keep its close button above the map controls on phones. */
+#station:has(.station-depth){z-index:3}

@@ -111,6 +111,7 @@ function card(s,recenter=false){
  for(const id of s[5]){const [bg,fg,t]=D.routes[id];const el=node('span',t,'route');el.style.backgroundColor='#'+bg;el.style.color='#'+fg;badges.append(el);}
  info.append(badges);
  window.MetroVoice?.mount(info,s);
+ window.MetroStationDepth?.mount(info,s[0]);
  window.MetroStationHistory?.mount(info,s[0]);
  const nearby=[...new Set(M[s[0]]??[])];
  if(nearby.length){const nav=node('div','','nearby');nav.append(node('span','Пересадки:'));for(const n of nearby){const el=node('button',n[3]);el.onclick=()=>card(n,true);nav.append(el);}info.append(nav);}
