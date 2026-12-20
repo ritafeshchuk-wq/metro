@@ -25,6 +25,7 @@ jobs:
           python tests/verify-station-history.py
           python content/build-station-depth.py --check
           python tests/verify-new-cities.py
+          python tests/verify-all-guides.py
           node --test tests/*.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
