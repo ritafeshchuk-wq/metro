@@ -40,3 +40,9 @@
 .water-id{min-width:25px;padding:4px 5px;text-align:center;border-radius:7px;color:white;font-size:.73rem;font-weight:800;flex-shrink:0}
 .water-stop-list{display:flex;flex-wrap:wrap;gap:4px;max-height:170px;overflow:auto;overscroll-behavior:contain}
 .water-stop{background:#e8f4fa;color:#164562;min-height:32px;font-size:.80rem;white-space:normal;padding:5px 7px}
+.tour-groups .tour-cat[aria-pressed=true]{background:#e2ebf5;color:#193450;border-color:#8aaaca}
+.tour-menu:has(.tour-list button:nth-child(20)){overscroll-behavior:contain}
+.park-audio-buttons{display:flex;flex-wrap:wrap;gap:5px}
+.park-audio-buttons button{min-height:44px}
+.park-audio-status{font-size:.77rem}
+.park-audio-status:empty{display:none}

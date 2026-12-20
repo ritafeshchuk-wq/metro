@@ -29,18 +29,19 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   let on = true, rail = true, current = null, hits = [], group = 'all';
   const categories={
     all:['Все места',()=>true],
+    park:['Парки',p=>p.kind==='park'],
+    stadium:['Стадионы',p=>p.kind==='stadium'],
     rail:['Вокзалы',p=>p.kind==='rail'],
     airport:['Аэропорты',p=>p.kind==='airport'],
     city:['Москва-Сити',p=>p.id==='moscow-city'||p.local.startsWith('Москва-Сити')],
     sister:['7 высоток',p=>p.kind==='sister'],
     tower:['Небоскрёбы',p=>p.kind==='tower'],
-    museum:['Музеи и театры',p=>p.kind==='museum'],
-    park:['Парки',p=>p.kind==='park']
+    museum:['Музеи и театры',p=>p.kind==='museum']
   };
   const sets=make('div','','tour-groups');
   const controls=make('div','','tour-controls');
-  const glyph={airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',district:'▦',landmark:'◆'};
-  const palette={airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',district:'#36536e',landmark:'#806018'};
+  const glyph={airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',stadium:'▰',district:'▦',landmark:'◆'};
+  const palette={airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',stadium:'#9e323c',district:'#36536e',landmark:'#806018'};
   const sameGroup = p=>p===current||categories[group][1](p);
   const cityIcons=POI.some(p=>p.kind==='sister');
   function hideMenu(focus) {
@@ -94,7 +95,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   menu.addEventListener('keydown',e=>{if(e.key==='Escape'){ e.stopPropagation();hideMenu(true); }});
   const groupButtons=new Map();
   function renderGroup() {
-    menuTitle.textContent=group==='rail'?'Железнодорожные вокзалы':group==='airport'?'Аэропорты':'Достопримечательности';
+    menuTitle.textContent=group==='all'?'Достопримечательности':group==='rail'?'Железнодорожные вокзалы':categories[group][0];
     menu.setAttribute('aria-label',menuTitle.textContent);
     for(const [id,b] of groupButtons)b.setAttribute('aria-pressed',String(id===group));
     listing.replaceChildren();
@@ -132,7 +133,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
       clearStation();opening.focus({preventScroll:true});
     },'close');
     close.setAttribute('aria-label','Закрыть карточку места');
-    info.replaceChildren(make('p',p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ','station-top tour-kicker'),
+    info.replaceChildren(make('p',p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ','station-top tour-kicker'),
       make('h2',p.name,'station-name'),make('p',p.local,'english'),close,
       make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+p.mode.toLowerCase(),'tour-heading'));
     const opts=make('div','','tour-stations');
@@ -200,6 +201,10 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
         ctx.fillStyle=palette.rail;ctx.fillRect(x-2.8,y-3.9,5.6,2.7);
         ctx.beginPath();ctx.arc(x-2.75,y+1.4,.75,0,Math.PI*2);ctx.arc(x+2.75,y+1.4,.75,0,Math.PI*2);ctx.fill();
         ctx.strokeStyle='#fffef5';ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(x-2.5,y+3.1);ctx.lineTo(x-4.4,y+5.9);ctx.moveTo(x+2.5,y+3.1);ctx.lineTo(x+4.4,y+5.9);ctx.stroke();
+      } else if(p.kind==='stadium'){
+        ctx.strokeStyle='#fffef5';ctx.lineWidth=1.15;
+        ctx.beginPath();ctx.ellipse(x,y,5.3,3.8,0,0,Math.PI*2);ctx.stroke();
+        ctx.beginPath();ctx.rect(x-3.1,y-1.9,6.2,3.8);ctx.moveTo(x,y-1.9);ctx.lineTo(x,y+1.9);ctx.stroke();
       } else ctx.fillText(glyph[p.kind]||glyph.landmark,x,y+.55);
     }
     ctx.restore();
@@ -214,10 +219,10 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     show(pick.p,false);return true;
   }
   function search(words, norm, out, choose) {
-    const matches=POI.filter(p=>words.every(w=>norm(p.name+' '+p.local).includes(w))).slice(0,5);
+    const matches=POI.filter(p=>words.every(w=>norm([p.name,p.local,...(p.aliases??[])].join(' ')).includes(w))).slice(0,5);
     for(const p of matches){
       const b=button('',()=>choose(p),'tour-result');
-      b.append(numeral(p),make('span',p.name),make('small',p.kind==='rail'?'Железнодорожный вокзал':'Достопримечательность'));out.append(b);
+      b.append(numeral(p),make('span',p.name),make('small',p.kind==='rail'?'Железнодорожный вокзал':p.kind==='park'?'Парк':p.kind==='stadium'?'Стадион':'Достопримечательность'));out.append(b);
     }
     return matches.length;
   }

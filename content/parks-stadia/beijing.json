@@ -1,0 +1,217 @@
+[
+  {
+    "id": "beijing-olympic-forest",
+    "name": "Олимпийский лесной парк",
+    "local": "奥林匹克森林公园",
+    "url": "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260320_4562517.html",
+    "stationNames": [
+      "森林公园南门"
+    ],
+    "hint": "Линия восемь до 森林公园南门, ориентир — южные ворота.",
+    "text": "Парк продолжает центральную ось Пекина к северу. На юге устроили холмы и водоёмы, а на севере сохранили более естественный лесной пейзаж.",
+    "localText": "奥林匹克森林公园位于北京中轴线的北端。南园有山丘和水面，北园则呈现更自然的森林景观。",
+    "kind": "park",
+    "lat": 40.02076,
+    "lon": 116.38551,
+    "coordSource": "https://mapcarta.com/W33616744"
+  },
+  {
+    "id": "beijing-chaoyang-park",
+    "name": "Парк Чаоян",
+    "local": "朝阳公园",
+    "url": "https://english.beijing.gov.cn/latest/news/202412/t20241215_3965666.html",
+    "stationNames": [
+      "朝阳公园"
+    ],
+    "hint": "Линии три и четырнадцать до 朝阳公园, от станции выходите к южной стороне парка.",
+    "text": "Парк Чаоян — большое зелёное пространство с озёрами и цветниками. На севере парка есть Цветочная долина, где осенью распускается жёлтая космея.",
+    "localText": "朝阳公园里有湖泊，也有成片的花圃。北边的花谷到了秋天会开出黄色的波斯菊。",
+    "kind": "park",
+    "lat": 39.94441,
+    "lon": 116.47559,
+    "coordSource": "https://mapcarta.com/29115716"
+  },
+  {
+    "id": "beijing-yuyuantan",
+    "name": "Парк Юйюаньтань",
+    "local": "玉渊潭公园",
+    "url": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/yuyuantanpark/",
+    "stationNames": [
+      "军事博物馆",
+      "木樨地"
+    ],
+    "hint": "От станции 军事博物馆 удобно идти к южной стороне парка, от 木樨地 — к восточной.",
+    "text": "Значительную часть парка Юйюаньтань занимают озёра. Весной парк особенно известен цветущей сакурой.",
+    "localText": "玉渊潭公园有很大一片水域。到了春天，人们最爱来这里看樱花。",
+    "kind": "park",
+    "lat": 39.91578,
+    "lon": 116.31635,
+    "coordSource": "https://mapcarta.com/29114976"
+  },
+  {
+    "id": "beijing-taoranting",
+    "name": "Парк Таожаньтин",
+    "local": "陶然亭公园",
+    "url": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/taorantingpark/",
+    "stationNames": [
+      "陶然亭"
+    ],
+    "hint": "Линия четыре до 陶然亭, выход C; дальше пешком по указателям.",
+    "text": "Здесь можно увидеть копии знаменитых старинных беседок из разных провинций Китая. Их собрали в одном саду, рядом с озером.",
+    "localText": "陶然亭公园里有一座华夏名亭园。来自中国不同地方的著名古亭，在这里以等比例复制的方式相聚。",
+    "kind": "park",
+    "lat": 39.87356,
+    "lon": 116.3751,
+    "coordSource": "https://mapcarta.com/29114942"
+  },
+  {
+    "id": "beijing-ditan",
+    "name": "Парк Дитань",
+    "local": "地坛公园",
+    "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line2/202206/t20220624_2750320.html",
+    "stationNames": [
+      "安定门",
+      "雍和宫"
+    ],
+    "hint": "От 安定门 удобно идти к западной стороне, от 雍和宫 — к южной.",
+    "text": "Этот парк вырос вокруг Храма Земли. При династиях Мин и Цин императоры совершали здесь обряды в честь Земли.",
+    "localText": "地坛公园以古代的祭地建筑为中心。明清两代的皇帝曾在这里举行祭地仪式。",
+    "kind": "park",
+    "lat": 39.95277,
+    "lon": 116.40904,
+    "coordSource": "https://mapcarta.com/29114890"
+  },
+  {
+    "id": "beijing-fragrant-hills",
+    "name": "Парк Сяншань — Душистые холмы",
+    "local": "香山公园",
+    "url": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/fragranthillspark/",
+    "stationNames": [
+      "香山"
+    ],
+    "hint": "От конечной 香山 линии Сицзяо идите к восточным воротам парка. Точка отмечает подход к ним.",
+    "text": "Сяншань известен осенними красными листьями. Тропы поднимаются к вершине Сянлуфэн, название которой означает «пик курильницы».",
+    "localText": "香山以秋天的红叶闻名。沿着山路可以登上香炉峰，它的名字来自形似香炉的山峰。",
+    "kind": "park",
+    "lat": 39.99037,
+    "lon": 116.19405,
+    "coordSource": "https://mapcarta.com/W627939790"
+  },
+  {
+    "id": "beijing-zhongshan-park",
+    "name": "Парк Чжуншань",
+    "local": "中山公园",
+    "url": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/zhongshanpark/index.html",
+    "stationNames": [
+      "天安门西"
+    ],
+    "hint": "Линия один до 天安门西; парк к западу от башни Тяньаньмэнь.",
+    "text": "В парке Чжуншань сохранился старинный алтарь Земли и Злаков. Сегодня парк носит имя Сунь Ятсена, которого в Китае также называют Сунь Чжуншань.",
+    "localText": "中山公园里保存着古老的社稷坛。公园后来以孙中山先生的名字命名。",
+    "kind": "park",
+    "lat": 39.90967,
+    "lon": 116.38832,
+    "coordSource": "https://mapcarta.com/29114798"
+  },
+  {
+    "id": "beijing-ritan-park",
+    "name": "Парк Житань — Храм Солнца",
+    "local": "日坛公园",
+    "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line1/202206/t20220624_2750301.html",
+    "stationNames": [
+      "永安里"
+    ],
+    "hint": "От станции 永安里 линии один идите на север в сторону парка.",
+    "text": "На этом месте при династии Мин построили алтарь Солнца. Теперь вокруг старинного алтаря можно гулять в городском парке.",
+    "localText": "明代在这里修建了祭日的坛台。如今，古老的日坛周围是一座城市公园。",
+    "kind": "park",
+    "lat": 39.91416,
+    "lon": 116.4376,
+    "coordSource": "https://mapcarta.com/29114878"
+  },
+  {
+    "id": "beijing-workers-stadium",
+    "name": "Пекинский стадион рабочих",
+    "local": "北京工人体育场",
+    "url": "https://english.beijing.gov.cn/latest/news/202412/t20241215_3965666.html",
+    "stationNames": [
+      "工人体育场"
+    ],
+    "hint": "Станция 工人体育场 находится рядом со стадионом; сверяйте нужные ворота по билету.",
+    "text": "Стадион рабочих расширили и перестроили под большой футбол. За круглым фасадом находится современная арена с трибунами вокруг поля.",
+    "localText": "北京工人体育场经过改造，成为现代化的专业足球场。圆形外观里面，观众席围绕着足球场。",
+    "kind": "stadium",
+    "lat": 39.9295,
+    "lon": 116.441,
+    "coordSource": "https://mapcarta.com/W191693413"
+  },
+  {
+    "id": "beijing-wukesong-arena",
+    "name": "Арена Укэсун",
+    "local": "五棵松体育馆",
+    "url": "https://english.beijing.gov.cn/beijing2022/venues/beijing/202103/t20210316_2308885.html",
+    "stationNames": [
+      "五棵松"
+    ],
+    "hint": "От станции 五棵松 линии один идите к комплексу у северо-восточной стороны перекрёстка.",
+    "text": "Укэсун умеет превращаться из баскетбольной площадки в хоккейную. На зимних Играх в Пекине здесь проходили хоккейные матчи.",
+    "localText": "五棵松体育馆可以从篮球场变成冰球场。北京冬奥会期间，这里举行了冰球比赛。",
+    "kind": "stadium",
+    "lat": 39.90983,
+    "lon": 116.27475,
+    "coordSource": "https://mapcarta.com/W107011057"
+  },
+  {
+    "id": "beijing-capital-indoor-stadium",
+    "name": "Столичный дворец спорта",
+    "local": "首都体育馆",
+    "url": "https://english.beijing.gov.cn/beijing2022/venues/beijing/202103/t20210316_2308887.html",
+    "stationNames": [
+      "国家图书馆"
+    ],
+    "hint": "Станция 国家图书馆; от неё идти в сторону дворца спорта по улице Чжунгуаньцунь-наньдацзе.",
+    "text": "Столичный дворец спорта построили в шестидесятых годах. В этой крытой арене появился первый в Китае искусственный каток в помещении.",
+    "localText": "首都体育馆建于上世纪六十年代。馆内建成了中国第一块室内人工冰场。",
+    "kind": "stadium",
+    "lat": 39.93884,
+    "lon": 116.32116,
+    "coordSource": "https://mapcarta.com/W77083638"
+  },
+  {
+    "id": "beijing-water-cube",
+    "name": "Водный куб — Национальный центр водных видов спорта",
+    "local": "国家游泳中心（水立方）",
+    "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line8/202206/t20220624_2750393.html",
+    "stationNames": [
+      "奥林匹克公园",
+      "奥体中心"
+    ],
+    "hint": "Находится в Олимпийском парке к западу от «Птичьего гнезда».",
+    "text": "Стены «Водного куба» похожи на огромные пузырьки. Для зимней Олимпиады площадку над бассейном превратили в лёд для кёрлинга.",
+    "localText": "水立方的外墙像一个个大气泡。北京冬奥会时，泳池上方搭建了冰面，用来举行冰壶比赛。",
+    "kind": "stadium",
+    "lat": 39.99158,
+    "lon": 116.38417,
+    "coordSource": "https://mapcarta.com/25737270"
+  },
+  {
+    "id": "beijing-ice-ribbon",
+    "name": "Конькобежный стадион «Ледяная лента»",
+    "local": "国家速滑馆（冰丝带）",
+    "url": "https://english.beijing.gov.cn/specials/240tour/index.html",
+    "stationNames": [
+      "林萃桥"
+    ],
+    "hint": "От станции 林萃桥 линии восемь идите на юг по Линьцуйлу; вход уточняйте у арены.",
+    "text": "Конькобежный стадион построили для зимней Олимпиады. Снаружи фасад огибают двадцать две световые ленты, поэтому арену прозвали «Ледяной лентой».",
+    "localText": "国家速滑馆是为北京冬奥会建设的。外墙环绕着二十二条光带，所以人们也叫它冰丝带。",
+    "kind": "stadium",
+    "lat": 40.01599,
+    "lon": 116.37138,
+    "coordSource": "https://mapcarta.com/W899874039"
+  },
+  {
+    "id": "bird",
+    "kind": "stadium"
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "regents-park",
+    "name": "Риджентс-парк",
+    "local": "The Regent’s Park",
+    "lat": 51.52776,
+    "lon": -0.1532,
+    "stationNames": [
+      "Baker Street"
+    ],
+    "kind": "park",
+    "hint": "От Бейкер-стрит идите к юго-западному входу через Парк-роуд.",
+    "url": "https://www.royalparks.org.uk/visit/parks/regents-park-primrose-hill/queen-marys-garden",
+    "text": "В самом сердце Риджентс-парка есть круглый сад королевы Марии. Летом здесь цветут тысячи роз.",
+    "localText": "At the heart of Regent’s Park lies Queen Mary’s circular garden. In summer, thousands of roses bloom here."
+  },
+  {
+    "id": "st-jamess-park-gardens",
+    "name": "Сент-Джеймсский парк",
+    "local": "St James’s Park",
+    "lat": 51.50195,
+    "lon": -0.13458,
+    "stationNames": [
+      "St. James's Park"
+    ],
+    "kind": "park",
+    "hint": "От метро идите к озеру со стороны Бёрдкейдж-уок.",
+    "url": "https://www.royalparks.org.uk/visit/parks/st-jamess-park/pelicans-st-jamess-park",
+    "text": "Пеликаны живут в этом парке с семнадцатого века. Первых птиц подарил русский посол.",
+    "localText": "Pelicans have lived in this park since the seventeenth century. The first birds were a gift from the Russian ambassador."
+  },
+  {
+    "id": "kensington-gardens",
+    "name": "Кенсингтонские сады",
+    "local": "Kensington Gardens",
+    "lat": 51.51125,
+    "lon": -0.17743,
+    "stationNames": [
+      "Lancaster Gate"
+    ],
+    "kind": "park",
+    "hint": "Перейдите Бейсуотер-роуд и войдите в сады через Ланкастер-гейт.",
+    "url": "https://www.royalparks.org.uk/visit/parks/kensington-gardens/monuments",
+    "text": "В Кенсингтонских садах можно отыскать бронзового Питера Пэна. Вокруг него прячутся маленькие звери и феи.",
+    "localText": "Look for the bronze Peter Pan in Kensington Gardens. Little animals and fairies hide around him."
+  },
+  {
+    "id": "hampstead-heath",
+    "name": "Хампстед-Хит",
+    "local": "Hampstead Heath",
+    "lat": 51.56335,
+    "lon": -0.17305,
+    "stationNames": [
+      "Hampstead"
+    ],
+    "kind": "park",
+    "hint": "От метро идите по Хит-стрит к Уитстоунскому пруду у западного края пустоши.",
+    "url": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath",
+    "text": "Хампстед-Хит — это не парадный сад, а большой холмистый парк с прудами. С Парламентского холма видны крыши и башни Лондона.",
+    "localText": "Hampstead Heath is a large, hilly park with ponds rather than formal gardens. From Parliament Hill, you can see London’s rooftops and towers."
+  },
+  {
+    "id": "victoria-park-london",
+    "name": "Парк Виктория",
+    "local": "Victoria Park",
+    "lat": 51.5342,
+    "lon": -0.04345,
+    "stationNames": [
+      "Mile End"
+    ],
+    "kind": "park",
+    "hint": "От Майл-Энда двигайтесь на север к Гроув-роуд. Вход — у развилки парковых аллей.",
+    "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/parks_and_open_spaces/victoria_park/victoria_park.aspx",
+    "text": "В восточном Лондоне этот парк часто называют Народным. На западном озере есть остров с китайской пагодой.",
+    "localText": "In East London, this park is often called the People’s Park. An island on the west lake has a Chinese pagoda."
+  },
+  {
+    "id": "battersea-park",
+    "name": "Парк Баттерси",
+    "local": "Battersea Park",
+    "lat": 51.48146,
+    "lon": -0.15043,
+    "stationNames": [
+      "Battersea Power Station"
+    ],
+    "kind": "park",
+    "hint": "От станции идите на запад к входу Челси-гейт возле моста Челси.",
+    "url": "https://memorials.iwm.org.uk/memorial/59377",
+    "text": "На берегу Темзы в парке Баттерси стоит Пагода мира. На разных её сторонах можно увидеть золотые фигуры Будды.",
+    "localText": "Battersea Park’s Peace Pagoda stands beside the Thames. Golden figures of the Buddha look out from its different sides."
+  },
+  {
+    "id": "green-park-london",
+    "name": "Грин-парк",
+    "local": "The Green Park",
+    "lat": 51.50663,
+    "lon": -0.14276,
+    "stationNames": [
+      "Green Park"
+    ],
+    "kind": "park",
+    "hint": "Из станции есть выход к северной стороне парка на Пикадилли.",
+    "url": "https://www.royalparks.org.uk/visit/parks/green-park",
+    "text": "В Грин-парке нет озера, зато есть широкие лужайки и старые деревья. Через парк можно пройти от Пикадилли к Букингемскому дворцу.",
+    "localText": "The Green Park has no lake, but it does have broad lawns and old trees. You can cross it from Piccadilly to Buckingham Palace."
+  },
+  {
+    "id": "stamford-bridge",
+    "name": "Стэмфорд Бридж · «Челси»",
+    "local": "Stamford Bridge · Chelsea FC",
+    "lat": 51.48074,
+    "lon": -0.19018,
+    "stationNames": [
+      "Fulham Broadway"
+    ],
+    "kind": "stadium",
+    "hint": "От Фулем-Бродвей идите по Фулем-роуд к воротам стадиона. Клуб рекомендует линию Дистрикт.",
+    "url": "https://www.chelseafc.com/en/getting-to-stamford-bridge",
+    "text": "Стэмфорд Бридж — домашний стадион футбольного клуба «Челси». На Фулем-роуд у арены можно отыскать ворота Стэмфорд-гейт.",
+    "localText": "Stamford Bridge is home to Chelsea Football Club. Look out for Stamford Gate on Fulham Road."
+  },
+  {
+    "id": "wembley-stadium",
+    "name": "Стадион Уэмбли",
+    "local": "Wembley Stadium",
+    "lat": 51.55615,
+    "lon": -0.27946,
+    "stationNames": [
+      "Wembley Park"
+    ],
+    "kind": "stadium",
+    "hint": "От Уэмбли-Парк пройдите прямо по пешеходной аллее Олимпик-уэй. Стадион виден впереди.",
+    "url": "https://www.wembleystadium.com/plan-your-visit/getting-to-wembley",
+    "text": "Большую арку Уэмбли видно ещё по дороге от метро. Она поддерживает часть крыши, не закрывая зрителям обзор поля колоннами.",
+    "localText": "Wembley’s great arch is visible on the walk from the Tube. It helps support the roof without columns blocking spectators’ views."
+  },
+  {
+    "id": "emirates-stadium",
+    "name": "Эмирейтс · «Арсенал»",
+    "local": "Emirates Stadium · Arsenal FC",
+    "lat": 51.55532,
+    "lon": -0.10716,
+    "stationNames": [
+      "Arsenal",
+      "Finsbury Park"
+    ],
+    "kind": "stadium",
+    "hint": "От станции Арсенал следуйте указателям к пешеходному мосту Кена Фрайара. На этом подходе есть лестницы.",
+    "url": "https://help.arsenal.com/support/solutions/articles/101000592252-at-the-stadium-disabled-access",
+    "text": "Около этого стадиона есть станция метро с тем же именем, что и у клуба: «Арсенал». Стадион сменил старую домашнюю арену клуба на Хайбери.",
+    "localText": "The stadium has a Tube station named after the club: Arsenal. This ground replaced the club’s old home at Highbury."
+  },
+  {
+    "id": "tottenham-stadium",
+    "name": "Стадион «Тоттенхэм Хотспур»",
+    "local": "Tottenham Hotspur Stadium",
+    "lat": 51.60418,
+    "lon": -0.06741,
+    "stationNames": [
+      "Seven Sisters",
+      "Tottenham Hale"
+    ],
+    "kind": "stadium",
+    "hint": "Ближе всего станция Уайт-Харт-Лейн сети Оверграунд. От Севен-Систерс заметно дольше идти пешком.",
+    "url": "https://www.tottenhamhotspurstadium.com/plan-your-visit/getting-here",
+    "text": "Стадион «Тоттенхэма» умеет менять покрытие: футбольный газон выдвигается, освобождая площадку для американского футбола.",
+    "localText": "Tottenham’s stadium can change its playing surface. The football pitch slides away to reveal a surface for American football."
+  },
+  {
+    "id": "london-stadium",
+    "name": "Лондон Стэдиум · «Вест Хэм»",
+    "local": "London Stadium · West Ham United",
+    "lat": 51.53915,
+    "lon": -0.01624,
+    "stationNames": [
+      "Stratford"
+    ],
+    "kind": "stadium",
+    "hint": "Со станции Стратфорд идите через Олимпийский парк по указателям London Stadium.",
+    "url": "https://www.london-stadium.com/stadium/about.html",
+    "text": "Стадион построили для летних Олимпийских игр две тысячи двенадцатого года. Теперь здесь играет футбольный клуб «Вест Хэм».",
+    "localText": "This stadium was built for the London twenty twelve Olympics. Today it is home to West Ham United."
+  },
+  {
+    "id": "craven-cottage",
+    "name": "Крейвен Коттедж · «Фулем»",
+    "local": "Craven Cottage · Fulham FC",
+    "lat": 51.47505,
+    "lon": -0.22169,
+    "stationNames": [
+      "Putney Bridge"
+    ],
+    "kind": "stadium",
+    "hint": "От Патни-Бридж удобно идти по берегу Темзы через Бишопс-парк.",
+    "url": "https://www.fulhamfc.com/more/frequently-asked-questions/craven-cottage/",
+    "text": "Домашний стадион «Фулема» стоит прямо у Темзы. В углу арены сохранился маленький кирпичный павильон, похожий на дом.",
+    "localText": "Fulham’s home ground stands beside the Thames. A little brick pavilion, which looks like a house, survives in one corner."
+  }
+]

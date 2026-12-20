@@ -1,0 +1,195 @@
+[
+  {
+    "id": "seoul-olympic-park",
+    "name": "Олимпийский парк Сеула",
+    "local": "올림픽공원",
+    "url": "https://english.visitseoul.net/nature/Olympic-Park_/2140",
+    "stationNames": [
+      "올림픽공원",
+      "몽촌토성"
+    ],
+    "hint": "Со стороны станции 올림픽공원 удобно начать с восточной части; к западной стороне ближе 몽촌토성.",
+    "text": "Этот парк создали к Сеульской Олимпиаде. Среди дорожек и лужаек стоят скульптуры, а рядом сохранились земляные валы древней крепости Монгчхонтхосон.",
+    "localText": "서울 올림픽을 위해 조성한 공원이에요. 산책로와 잔디밭에서 조각 작품들을 볼 수 있고, 고대 몽촌토성의 흙으로 쌓은 성벽도 남아 있어요.",
+    "kind": "park",
+    "lat": 37.520341,
+    "lon": 127.115518,
+    "coordSource": "https://english.visitseoul.net/nature/Olympic-Park_/2140"
+  },
+  {
+    "id": "world-cup-park",
+    "name": "Парк чемпионата мира",
+    "local": "월드컵공원",
+    "url": "https://english.visitseoul.net/entertainment/World-Cup-Park/ENP002116",
+    "stationNames": [
+      "월드컵경기장"
+    ],
+    "hint": "От станции 월드컵경기장 выходите в сторону стадиона и следуйте указателям к парку.",
+    "text": "К чемпионату мира по футболу здесь создали экологический парк. Он объединяет несколько зелёных зон, в том числе парк Ханыль с видом на город.",
+    "localText": "월드컵을 기념해 만든 생태 공원이에요. 서울을 내려다볼 수 있는 하늘공원을 비롯해 여러 공원으로 이루어져 있어요.",
+    "kind": "park",
+    "lat": 37.563151,
+    "lon": 126.897707,
+    "coordSource": "https://english.visitseoul.net/entertainment/World-Cup-Park/ENP002116"
+  },
+  {
+    "id": "yeouido-hangang-park",
+    "name": "Парк Ёыйдо на реке Хан",
+    "local": "여의도한강공원",
+    "url": "https://english.visitseoul.net/yongsan%26yeouido-area/Yeouido-Hangang-Park-Girls%E2%80%99-Generation-Forest/ENP012993",
+    "stationNames": [
+      "여의나루"
+    ],
+    "hint": "От станции 여의나루 идите к набережной реки Хан.",
+    "text": "Парк тянется вдоль реки Хан. Весной рядом с набережной цветёт сакура, а с открытых площадок хорошо видны мосты и вода.",
+    "localText": "한강을 따라 이어지는 공원이에요. 봄에는 주변에 벚꽃이 피고, 강변에서는 다리와 물길을 바라볼 수 있어요.",
+    "kind": "park",
+    "lat": 37.52687,
+    "lon": 126.9347,
+    "coordSource": "https://data.seoul.go.kr/bsp/wgs/dataView/data300View/10077.do"
+  },
+  {
+    "id": "seoul-childrens-grand-park",
+    "name": "Большой детский парк Сеула",
+    "local": "서울어린이대공원",
+    "url": "https://english.visitseoul.net/other/Childrens-Grand-Park/ENP001852",
+    "stationNames": [
+      "어린이대공원"
+    ],
+    "hint": "Линия семь, выход один: главный вход рядом со станцией 어린이대공원.",
+    "text": "В Большом детском парке есть зоопарк, ботанический сад и аттракционы. Можно начать с зелёной аллеи у главных ворот.",
+    "localText": "어린이대공원에는 동물원과 식물원, 놀이시설이 있어요. 정문에서 나무가 늘어선 길을 따라 산책을 시작해 보세요.",
+    "kind": "park",
+    "lat": 37.54894,
+    "lon": 127.08202,
+    "coordSource": "https://mapcarta.com/W202365904"
+  },
+  {
+    "id": "naksan-park",
+    "name": "Парк Наксан",
+    "local": "낙산공원",
+    "url": "https://english.visitseoul.net/dongdaemunarea/Naksan-Park/ENP003700",
+    "stationNames": [
+      "혜화"
+    ],
+    "hint": "От станции 혜화, выход два, идите вверх к парку.",
+    "text": "Парк лежит на одной из четырёх гор, окружавших столицу эпохи Чосон. Поднимись вдоль старой городской стены: сверху видно, как город огибает холм.",
+    "localText": "낙산은 조선 시대 수도를 둘러싼 네 산 가운데 하나예요. 옛 성곽길을 오르면 언덕을 둘러싼 서울 풍경이 펼쳐져요.",
+    "kind": "park",
+    "lat": 37.579546,
+    "lon": 127.010184,
+    "coordSource": "https://eng.clubrichtour.co.kr/bbs/board.php?bo_table=public_cty_park_info&wr_id=17794"
+  },
+  {
+    "id": "seonyudo-park",
+    "name": "Парк Сонюдо",
+    "local": "선유도공원",
+    "url": "https://english.visitseoul.net/nature/SeonyudoPark/ENP000378",
+    "stationNames": [
+      "선유도"
+    ],
+    "hint": "От выхода три станции 선유도 следуйте к пешеходному мосту на остров.",
+    "text": "На острове раньше очищали воду для города. Старые сооружения не снесли целиком: часть превратили в сады и площадки для прогулок.",
+    "localText": "예전에 이 섬에는 정수장이 있었어요. 옛 시설의 일부를 남겨 정원과 산책 공간으로 바꾸었어요.",
+    "kind": "park",
+    "lat": 37.542384,
+    "lon": 126.901819,
+    "coordSource": "https://english.visitseoul.net/nature/SeonyudoPark/ENP000378"
+  },
+  {
+    "id": "gyeongui-line-forest-park",
+    "name": "Линейный парк Кёнъи",
+    "local": "경의선숲길",
+    "url": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160",
+    "stationNames": [
+      "홍대입구"
+    ],
+    "hint": "У станции 홍대입구 выход три ведёт к участку парка в Ённамдоне.",
+    "text": "Линейный парк проложили вдоль бывших путей железной дороги Кёнъи. Там, где когда-то проходили поезда, теперь гуляют среди деревьев.",
+    "localText": "옛 경의선 철길을 따라 길게 이어진 공원이에요. 기차가 다니던 곳을 이제는 나무 사이로 걸을 수 있어요.",
+    "kind": "park",
+    "lat": 37.559411,
+    "lon": 126.924879,
+    "coordSource": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160"
+  },
+  {
+    "id": "seoul-world-cup-stadium",
+    "name": "Стадион чемпионата мира в Сеуле",
+    "local": "서울월드컵경기장",
+    "url": "https://english.visitseoul.net/area/Seoul-World-Cup-Stadium/ENP002101",
+    "stationNames": [
+      "월드컵경기장"
+    ],
+    "hint": "Станция 월드컵경기장 линии шесть находится рядом с комплексом.",
+    "text": "На этом стадионе играли матчи чемпионата мира по футболу две тысячи второго года. Сегодня это домашнее поле клуба «Сеул».",
+    "localText": "이 경기장에서는 이천이 년 월드컵 경기가 열렸어요. 지금은 프로 축구팀 에프시 서울의 홈구장이에요.",
+    "kind": "stadium",
+    "lat": 37.56777,
+    "lon": 126.898057,
+    "coordSource": "https://english.visitseoul.net/area/Seoul-World-Cup-Stadium/ENP002101"
+  },
+  {
+    "id": "seoul-olympic-stadium",
+    "name": "Олимпийский стадион Чамсиль",
+    "local": "서울올림픽주경기장",
+    "url": "https://english.visitseoul.net/entertainment/SeoulOlympicStadium/ENP67o3xb",
+    "stationNames": [
+      "종합운동장"
+    ],
+    "hint": "Линии два и девять, выход пять; доступ на арену уточняйте у комплекса.",
+    "text": "Это главная арена Сеульской Олимпиады тысяча девятьсот восемьдесят восьмого года. В том же спортивном комплексе есть отдельный бейсбольный стадион.",
+    "localText": "천구백팔십팔 년 서울 올림픽의 주경기장이에요. 같은 종합운동장 안에 별도의 야구장도 있어요.",
+    "kind": "stadium",
+    "lat": 37.515889,
+    "lon": 127.07275,
+    "coordSource": "https://en.wikipedia.org/wiki/Seoul_Olympic_Stadium"
+  },
+  {
+    "id": "jamsil-baseball-stadium",
+    "name": "Бейсбольный стадион Чамсиль",
+    "local": "잠실야구장",
+    "url": "https://english.visitseoul.net/attractions/Jamsil-Baseball-Stadium/ENP002642",
+    "stationNames": [
+      "종합운동장"
+    ],
+    "hint": "От выхода пять станции 종합운동장 идите к бейсбольному сектору, не к олимпийской арене.",
+    "text": "На бейсбольном стадионе Чамсиль домашние матчи проводят две команды — «Эл-Джи Твинс» и «Тусан Бэрс». У стадиона характерное поле с ромбом баз.",
+    "localText": "잠실야구장은 엘지 트윈스와 두산 베어스의 홈구장이에요. 야구장 안쪽에는 네 개의 베이스가 다이아몬드 모양으로 놓여 있어요.",
+    "kind": "stadium",
+    "lat": 37.512389,
+    "lon": 127.071972,
+    "coordSource": "https://en.wikipedia.org/wiki/Jamsil_Baseball_Stadium"
+  },
+  {
+    "id": "gocheok-sky-dome",
+    "name": "Арена «Кочхок Скай Доум»",
+    "local": "고척스카이돔",
+    "url": "https://english.visitseoul.net/Hallyu/Gocheok-Skydome/ENP015402",
+    "stationNames": [
+      "구일"
+    ],
+    "hint": "Линия один до 구일, выход два.",
+    "text": "«Кочхок Скай Доум» стал первым крытым бейсбольным стадионом Южной Кореи. Под куполом матчу не мешает дождь.",
+    "localText": "고척스카이돔은 한국 최초의 돔 야구장이에요. 지붕이 있어서 비가 와도 야구 경기를 열 수 있어요.",
+    "kind": "stadium",
+    "lat": 37.498222,
+    "lon": 126.86725,
+    "coordSource": "https://en.wikipedia.org/wiki/Gocheok_Sky_Dome"
+  },
+  {
+    "id": "jangchung-arena",
+    "name": "Спортивная арена Чанчхун",
+    "local": "장충체육관",
+    "url": "https://english.visitseoul.net/entertainment/JangchungArena/ENPsk589r",
+    "stationNames": [
+      "동대입구"
+    ],
+    "hint": "До станции 동대입구 линии три, выход пять прямо у арены.",
+    "text": "Арена Чанчхун стала первым крытым спортивным залом Кореи. Во время Сеульской Олимпиады здесь проходили соревнования по дзюдо.",
+    "localText": "장충체육관은 한국 최초의 실내 체육관이에요. 서울 올림픽 때 유도 경기가 이곳에서 열렸어요.",
+    "kind": "stadium",
+    "lat": 37.558639,
+    "lon": 127.00668,
+    "coordSource": "https://english.visitseoul.net/entertainment/JangchungArena/ENPsk589r"
+  }
+]

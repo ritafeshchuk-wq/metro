@@ -15,3 +15,16 @@ These are not original operator announcements.
   Only generated audio, not the models, is shipped in this project.
 - Recordings are bundled as mono audio with an index. A compatible on-device
   voice is an optional fallback for unavailable audio or an unrecorded story.
+
+Обновлённые русские названия, короткие фрагменты и рассказы Лондона и
+Сеула, а также русские заметки о новых парках и стадионах:
+Silero Models, голос Xenia, v5.4. Лицензия модели CC BY-NC-SA 4.0:
+https://github.com/snakers4/silero-models
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Записи созданы для личного, некоммерческого использования.
+
+Китайские заметки о новых парках и стадионах: Matcha через sherpa-onnx,
+модель matcha-icefall-zh-baker, голос DataBaker.
+https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html
+https://www.data-baker.com/open_source_en.html (некоммерческое использование).
+Английские заметки Нью-Йорка и корейские заметки Сеула: Supertonic 3.
