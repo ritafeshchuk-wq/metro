@@ -1,0 +1,39 @@
+name: Publish Metro Atlas
+on:
+  push:
+    branches: [main]
+    paths: ['metro-atlas-*.zip', '.github/workflows/metro-atlas.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: metro-atlas-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack the three atlas archives
+        run: |
+          sha256sum --check <<'HASHES'
+          f45926d606e79ab835ef5b5e2d32f8796e81a7e7f12ca0916074991744a49edf  metro-atlas-1.zip
+          4a81106717613abbdbb3964a0573e74673a9aaaf9bf0cbfdd4ed60599b8d3325  metro-atlas-2.zip
+          819715a978271d50c36bed6e01a03d57e3f3b95f108d4440ec5fb6e8a84d24e0  metro-atlas-3.zip
+          HASHES
+          mkdir unpacked
+          for n in 1 2 3; do unzip -q "metro-atlas-$n.zip" -d unpacked; done
+          test -f unpacked/docs/index.html
+          python unpacked/tests/verify-station-history.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: unpacked/docs
+      - uses: actions/deploy-pages@v4
+        id: deploy
