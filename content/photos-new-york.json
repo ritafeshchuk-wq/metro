@@ -1,0 +1,153 @@
+{
+  "times": {
+    "file": "photos/times.webp",
+    "author": "Terabass",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+    "alt": "Таймс-сквер",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "central": {
+    "file": "photos/central.webp",
+    "author": "Anthony Quintano from Hillsborough, NJ, United States",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg",
+    "alt": "Центральный парк на Манхэттене, вид с воздуха",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "met": {
+    "file": "photos/met.webp",
+    "author": "Hugo Schneider",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+    "alt": "Метрополитен-музей",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "amnh": {
+    "file": "photos/amnh.webp",
+    "author": "Ingfbruno",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:USA-NYC-American_Museum_of_Natural_History.JPG",
+    "alt": "Музей естественной истории",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "empire": {
+    "file": "photos/empire.webp",
+    "author": "Sam Valadi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+    "alt": "Эмпайр-стейт-билдинг",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "brooklyn-bridge": {
+    "file": "photos/brooklyn-bridge.webp",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+    "alt": "Бруклинский мост",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "memorial": {
+    "file": "photos/memorial.webp",
+    "author": "Paul Sableman",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:9-11_Memorial_and_Museum_(28815276064).jpg",
+    "alt": "Водный бассейн мемориала 11 сентября",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "liberty": {
+    "file": "photos/liberty.webp",
+    "author": "AskALotl",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg",
+    "alt": "Статуя Свободы на острове Либерти",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "rockefeller": {
+    "file": "photos/rockefeller.webp",
+    "author": "Kai Pilger",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:30_Rockefeller_Plaza.jpg",
+    "alt": "Рокфеллер-центр",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "chrysler": {
+    "file": "photos/chrysler.webp",
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_-_Midtown_-_Manhattan_-_New_York_City_-_USA_(25032684565).jpg",
+    "alt": "Крайслер-билдинг",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "high-line": {
+    "file": "photos/high-line.webp",
+    "author": "Saggittarius A",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:High_Line_Park.jpg",
+    "alt": "Хай-Лайн",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "vessel": {
+    "file": "photos/vessel.webp",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hudson_Yards_Plaza_March_2019_53.jpg",
+    "alt": "Вессел на площади Хадсон-Ярдс",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "library": {
+    "file": "photos/library.webp",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Public_Library_-_Main_Branch_(51396225599).jpg",
+    "alt": "Нью-Йоркская публичная библиотека",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "flatiron": {
+    "file": "photos/flatiron.webp",
+    "author": "Imelenchon (original work)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg",
+    "alt": "Флэтайрон-билдинг",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "guggenheim": {
+    "file": "photos/guggenheim.webp",
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_(48059131351).jpg",
+    "alt": "Музей Гуггенхайма",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "yankee": {
+    "file": "photos/yankee.webp",
+    "author": "vtravelled.com",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_overhead_2010.jpg",
+    "alt": "Стадион «Янки»",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "wall": {
+    "file": "photos/wall.webp",
+    "author": "TomasEE",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg",
+    "alt": "Фасад Нью-Йоркской фондовой биржи",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Уменьшено и преобразовано в WebP"
+  }
+}

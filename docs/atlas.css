@@ -1,0 +1,24 @@
+html,body.atlas-app{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none}
+body.atlas-app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.atlas-bar{color:#fff;background:#193450;display:flex;align-items:center;gap:24px;padding:calc(7px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 7px max(12px,env(safe-area-inset-left))}
+.atlas-brand{display:flex;align-items:center;gap:9px;white-space:nowrap;font-size:clamp(17px,2.4vw,22px);font-weight:750;letter-spacing:-.03em}
+.atlas-bar nav{display:flex;align-items:center;gap:5px;padding:0;overscroll-behavior:contain}
+.atlas-bar nav a{min-height:44px;display:grid;place-items:center;padding:0 13px;border-radius:10px;color:#ebf4ff;font-size:.95rem;font-weight:650;text-align:center;text-decoration:none;white-space:nowrap}
+.atlas-bar nav a[aria-current]{background:#e5efff;color:#172e47;box-shadow:inset 0 -3px #8fb8ee}
+.atlas-bar nav a:hover:not([aria-current]){background:#2c4b6c}
+.atlas-bar nav a:focus-visible{outline:2px solid #ffc8bf;outline-offset:-2px}
+.atlas-app>main{height:auto;min-height:0;padding-top:0;overflow:hidden;overscroll-behavior:none}
+.atlas-app #map{overscroll-behavior:none}
+.atlas-app #surface{touch-action:none;overscroll-behavior:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.atlas-app .tour-menu,.atlas-app #station,.atlas-app #results,.atlas-app main>nav{overscroll-behavior:contain}
+@media(max-width:520px){.atlas-bar{gap:4px;flex-direction:column;align-items:stretch;padding-top:calc(4px + env(safe-area-inset-top));padding-bottom:5px}.atlas-brand{justify-content:center;gap:5px}.atlas-brand svg{width:24px;height:24px}.atlas-bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.atlas-bar nav a{padding:0 5px}}
+@media(max-height:500px) and (max-width:520px){.atlas-brand{display:none}}
+/* All map navigation has tap controls; pan remains accessible without swiping. */
+.atlas-app #map .zoom{z-index:2;align-items:start;justify-items:end}
+.atlas-app #map .zoom .pan-toggle{font-size:25px;line-height:1;touch-action:manipulation}
+.atlas-app #map .zoom .pan-toggle[aria-expanded=true]{background:#e5efff;border-color:#94badf}
+.atlas-app #map .zoom .pan-pad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,44px);gap:3px;padding:4px;background:#fffdf5f2;border:1px solid #d5e0e9;border-radius:12px;box-shadow:0 3px 12px #16365325}
+.atlas-app #map .zoom .pan-pad[hidden]{display:none}
+.atlas-app #map .zoom .pan-pad button{height:44px;width:44px;font-size:23px;touch-action:manipulation}
+.pan-up{grid-area:1/2}.pan-left{grid-area:2/1}.pan-down{grid-area:2/2}.pan-right{grid-area:2/3}
+@media(max-height:500px){.atlas-app #map .zoom .pan-pad{grid-template-columns:repeat(3,38px);grid-template-rows:repeat(2,38px)}.atlas-app #map .zoom .pan-pad button{height:38px;width:38px}}

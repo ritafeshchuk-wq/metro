@@ -1,0 +1,7 @@
+The station pronunciations are synthesized locally with Piper. They are not official transport announcements.
+
+American English: Lessac (en_US-lessac-medium).
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium
+
+Mandarin Chinese: Huayan (zh_CN-huayan-medium).
+https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/huayan/medium

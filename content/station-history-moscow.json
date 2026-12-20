@@ -1,0 +1,1588 @@
+{
+  "1": {
+    "opening": "1990-08-01",
+    "fact": "При открытии станция называлась «Улица Подбельского».",
+    "source": "https://en.wikipedia.org/wiki/Bulvar_Rokossovskogo_(Sokolnicheskaya_line)"
+  },
+  "2": {
+    "opening": "1990-08-01",
+    "fact": "Отсюда можно дойти до стадиона футбольного клуба «Локомотив».",
+    "source": "https://en.wikipedia.org/wiki/Cherkizovskaya"
+  },
+  "3": {
+    "opening": "1965-12-31",
+    "fact": "До продления линии в Черкизово станция была конечной.",
+    "source": "https://en.wikipedia.org/wiki/Preobrazhenskaya_Ploshchad"
+  },
+  "4": {
+    "opening": "1935-05-15",
+    "fact": "С этой станции отправился поезд в день открытия московского метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/109567"
+  },
+  "5": {
+    "opening": "1935-05-15",
+    "fact": "Посередине этой неглубокой станции тянется всего один ряд колонн.",
+    "source": "https://en.wikipedia.org/wiki/Krasnoselskaya"
+  },
+  "6": {
+    "opening": "1935-05-15",
+    "fact": "Отсюда можно выйти сразу к трём железнодорожным вокзалам на одной площади.",
+    "source": "https://en.wikipedia.org/wiki/Komsomolskaya_(Sokolnicheskaya_line)"
+  },
+  "7": {
+    "opening": "1935-05-15",
+    "fact": "Вход в южный вестибюль похож на арку из вложенных друг в друга колец.",
+    "source": "https://en.wikipedia.org/wiki/Krasnye_Vorota_(Moscow_Metro)"
+  },
+  "8": {
+    "opening": "1935-05-15",
+    "fact": "При открытии станция называлась «Кировская», а современное имя получила в девяностые.",
+    "source": "https://en.wikipedia.org/wiki/Chistye_Prudy_(Moscow_Metro)"
+  },
+  "9": {
+    "opening": "1935-05-15",
+    "fact": "Первое название станции было «Дзержинская», по тогдашнему названию площади.",
+    "source": "https://en.wikipedia.org/wiki/Lubyanka_(Moscow_Metro)"
+  },
+  "10": {
+    "opening": "1935-05-15",
+    "fact": "Эта станция стояла на развилке первой линии московского метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/112183"
+  },
+  "11": {
+    "opening": "1935-05-15",
+    "fact": "Название напоминает о библиотеке, которая сегодня называется Российской государственной библиотекой.",
+    "source": "https://en.wikipedia.org/wiki/Biblioteka_Imeni_Lenina"
+  },
+  "12": {
+    "opening": "1935-05-15",
+    "fact": "Колонны расширяются к потолку, напоминая формы древнеегипетских храмов.",
+    "source": "https://transport.mos.ru/mostrans/all_news/112183"
+  },
+  "13": {
+    "opening": "1935-05-15",
+    "fact": "Станция была южной конечной первоначального маршрута московского метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/112183"
+  },
+  "14": {
+    "opening": "1957-05-01",
+    "fact": "Платформа расположена под землёй на глубине около 42 метров.",
+    "source": "https://en.wikipedia.org/wiki/Frunzenskaya_(Moscow_Metro)"
+  },
+  "15": {
+    "opening": "1957-05-01",
+    "fact": "От станции можно выйти к стадиону «Лужники» через улицу Хамовнический Вал.",
+    "source": "https://en.wikipedia.org/wiki/Sportivnaya_(Moscow_Metro)"
+  },
+  "16": {
+    "opening": "1959-01-12",
+    "fact": "Платформа находится внутри моста через Москву-реку, под автомобильной дорогой.",
+    "source": "https://en.wikipedia.org/wiki/Vorobyovy_Gory_(Moscow_Metro)",
+    "openingNote": "Первое открытие под названием «Ленинские горы»; после реконструкции станция вновь открылась в 2002 году."
+  },
+  "17": {
+    "opening": "1959-01-12",
+    "fact": "Станция названа в честь Московского государственного университета на Воробьёвых горах.",
+    "source": "https://en.wikipedia.org/wiki/Universitet_(Moscow_Metro)"
+  },
+  "18": {
+    "opening": "1963-12-30",
+    "fact": "Проспект, давший имя станции, назван в честь учёного Владимира Вернадского.",
+    "source": "https://en.wikipedia.org/wiki/Prospekt_Vernadskogo_(Sokolnicheskaya_line)"
+  },
+  "19": {
+    "opening": "1963-12-30",
+    "fact": "До открытия «Тропарёва» здесь была южная конечная Сокольнической линии.",
+    "source": "https://en.wikipedia.org/wiki/Yugo-Zapadnaya_(Moscow_Metro)"
+  },
+  "20": {
+    "opening": "2014-12-08",
+    "fact": "Светильники в зале станции напоминают деревья с раскидистыми кронами.",
+    "source": "https://en.wikipedia.org/wiki/Troparyovo"
+  },
+  "21": {
+    "opening": "2016-01-18",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Rumyantsevo_(Moscow_Metro)"
+  },
+  "22": {
+    "opening": "2016-02-15",
+    "fact": "Станцию назвали по бывшей деревне Саларьево в Новой Москве.",
+    "source": "https://en.wikipedia.org/wiki/Salaryevo_(Moscow_Metro)"
+  },
+  "23": {
+    "opening": "2019-06-20",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Filatov_Lug_(Moscow_Metro)"
+  },
+  "24": {
+    "opening": "2019-06-20",
+    "fact": "Станция получила имя от соседней деревни Прокшино.",
+    "source": "https://en.wikipedia.org/wiki/Prokshino_(Moscow_Metro)"
+  },
+  "25": {
+    "opening": "2019-06-20",
+    "fact": "Зал станции расположен неглубоко и не разделён рядами колонн.",
+    "source": "https://en.wikipedia.org/wiki/Olkhovaya_(Moscow_Metro)"
+  },
+  "26": {
+    "opening": "2019-09-05",
+    "fact": "Станцию открыли как «Коммунарку», а позже переименовали в «Новомосковскую».",
+    "source": "https://transport.mos.ru/mostrans/all_news/123018"
+  },
+  "27": {
+    "opening": "2024-09-05",
+    "fact": "Это первая в Москве наземная станция метро с отоплением.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121357"
+  },
+  "28": {
+    "opening": "2017-12-31",
+    "fact": "Конечная зелёной линии связана с городским вокзалом и автовокзалом «Северные Ворота».",
+    "source": "https://en.wikipedia.org/wiki/Khovrino_(Moscow_Metro)"
+  },
+  "29": {
+    "opening": "2018-12-20",
+    "fact": "Имя станции дала Беломорская улица, названная в честь Белого моря.",
+    "source": "https://en.wikipedia.org/wiki/Belomorskaya_(Moscow_Metro)"
+  },
+  "30": {
+    "opening": "1964-12-31",
+    "fact": "От станции можно дойти до знаменитого Северного речного вокзала.",
+    "source": "https://en.wikipedia.org/wiki/Rechnoy_Vokzal_(Moscow_Metro)"
+  },
+  "31": {
+    "opening": "1964-12-31",
+    "fact": "Станция названа по водному спортивному комплексу у Химкинского водохранилища.",
+    "source": "https://en.wikipedia.org/wiki/Vodny_Stadion_(Moscow_Metro)"
+  },
+  "32": {
+    "opening": "1964-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Voykovskaya_(Moscow_Metro)"
+  },
+  "33": {
+    "opening": "1938-09-11",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Sokol_(Moscow_Metro)"
+  },
+  "34": {
+    "opening": "1938-09-11",
+    "fact": "Название напоминает о Центральном аэродроме, который раньше находился на Ходынском поле.",
+    "source": "https://en.wikipedia.org/wiki/Aeroport_(Moscow_Metro)"
+  },
+  "35": {
+    "opening": "1938-09-11",
+    "fact": "Со станции можно выйти к стадиону «Динамо» и Петровскому парку.",
+    "source": "https://en.wikipedia.org/wiki/Dinamo_(Moscow_Metro)"
+  },
+  "36": {
+    "opening": "1938-09-11",
+    "fact": "Площадь у входа делит имя с Белорусским железнодорожным вокзалом.",
+    "source": "https://en.wikipedia.org/wiki/Belorusskaya_(Zamoskvoretskaya_line)"
+  },
+  "37": {
+    "opening": "1938-09-11",
+    "fact": "В круглых углублениях потолка спрятаны мозаики с картинами советского неба.",
+    "source": "https://en.wikipedia.org/wiki/Mayakovskaya_(Moscow_Metro)"
+  },
+  "38": {
+    "opening": "1979-07-20",
+    "fact": "Станцию построили на участке между двумя уже действовавшими станциями метро.",
+    "source": "https://en.wikipedia.org/wiki/Tverskaya_(Moscow_Metro)"
+  },
+  "39": {
+    "opening": "1938-09-11",
+    "fact": "Рельефы на потолке показывают танцоров и музыкантов в национальных костюмах.",
+    "source": "https://en.wikipedia.org/wiki/Teatralnaya_(Moscow_Metro)"
+  },
+  "40": {
+    "opening": "1943-11-20",
+    "fact": "Мозаики на своде выполнили в блокадном Ленинграде по эскизам Александра Дейнеки.",
+    "source": "https://en.wikipedia.org/wiki/Novokuznetskaya"
+  },
+  "41": {
+    "opening": "1943-11-20",
+    "fact": "Название станции связано с Павелецким железнодорожным вокзалом рядом с ней.",
+    "source": "https://en.wikipedia.org/wiki/Paveletskaya_(Zamoskvoretskaya_line)"
+  },
+  "42": {
+    "opening": "1943-01-01",
+    "fact": "При открытии станция носила название соседнего завода имени Сталина.",
+    "source": "https://en.wikipedia.org/wiki/Avtozavodskaya_(Zamoskvoretskaya_line)"
+  },
+  "43": {
+    "opening": "2015-12-28",
+    "fact": "Станцию построили между уже действовавшими «Автозаводской» и «Коломенской».",
+    "source": "https://en.wikipedia.org/wiki/Tekhnopark_(Zamoskvoretskaya_line)"
+  },
+  "44": {
+    "opening": "1969-08-11",
+    "fact": "От станции можно дойти до исторического музея-заповедника «Коломенское».",
+    "source": "https://en.wikipedia.org/wiki/Kolomenskaya_(Moscow_Metro)"
+  },
+  "45": {
+    "opening": "1969-08-11",
+    "fact": "Здесь расположены два зала, позволяющие пересесть между линиями через платформу.",
+    "source": "https://en.wikipedia.org/wiki/Kashirskaya"
+  },
+  "46": {
+    "opening": "1984-12-30",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Kantemirovskaya_(Moscow_Metro)"
+  },
+  "47": {
+    "opening": "1984-12-30",
+    "fact": "Станция ведёт к музею-заповеднику с дворцами и старинным парком.",
+    "source": "https://en.wikipedia.org/wiki/Tsaritsyno_(Moscow_Metro)"
+  },
+  "48": {
+    "opening": "1984-12-30",
+    "fact": "Один из выходов расположен у парка музея-заповедника «Царицыно».",
+    "source": "https://en.wikipedia.org/wiki/Orekhovo_(Moscow_Metro)"
+  },
+  "49": {
+    "opening": "1985-09-07",
+    "fact": "Станции дало название Домодедово, но сама она не находится в аэропорту.",
+    "source": "https://en.wikipedia.org/wiki/Domodedovskaya"
+  },
+  "50": {
+    "opening": "1985-09-07",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Krasnogvardeyskaya_(Moscow_Metro)"
+  },
+  "51": {
+    "opening": "2012-12-24",
+    "fact": "Название станции напоминает об Алма-Ате, крупнейшем городе Казахстана.",
+    "source": "https://en.wikipedia.org/wiki/Alma-Atinskaya_(Moscow_Metro)"
+  },
+  "52": {
+    "opening": "2012-12-28",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Pyatnitskoye_Shosse"
+  },
+  "53": {
+    "opening": "2009-12-26",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Mitino_(Moscow_Metro)"
+  },
+  "54": {
+    "opening": "2009-12-26",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Volokolamskaya_(Moscow_Metro)"
+  },
+  "55": {
+    "opening": "2009-12-26",
+    "fact": "Станция находится за МКАД, в подмосковном городе Красногорске.",
+    "source": "https://en.wikipedia.org/wiki/Myakinino_(Moscow_Metro)"
+  },
+  "56": {
+    "opening": "2008-01-07",
+    "fact": "Строгино было конечной станцией синей линии до её продления в Митино.",
+    "source": "https://en.wikipedia.org/wiki/Strogino_(Arbatsko-Pokrovskaya_line)"
+  },
+  "57": {
+    "opening": "1989-12-31",
+    "fact": "Станция открылась на Филёвской линии, а затем перешла на Арбатско-Покровскую.",
+    "source": "https://en.wikipedia.org/wiki/Krylatskoye_(Moscow_Metro)"
+  },
+  "58": {
+    "opening": "1965-07-05",
+    "fact": "Станция много лет была конечной Филёвской линии.",
+    "source": "https://en.wikipedia.org/wiki/Molodyozhnaya_(Moscow_Metro)"
+  },
+  "59": {
+    "opening": "2008-01-07",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Kuntsevskaya_(Arbatsko-Pokrovskaya_and_Filyovskaya_lines)",
+    "openingNote": "Начало работы на Арбатско-Покровской линии. Станцию Филёвской линии открыли в 1965 году."
+  },
+  "60": {
+    "opening": "2008-09-07",
+    "fact": "На платформе стоят фонари, напоминающие уличные светильники парижского метро.",
+    "source": "https://en.wikipedia.org/wiki/Slavyansky_Bulvar"
+  },
+  "61": {
+    "opening": "2003-05-06",
+    "fact": "Тематические панно в залах посвящены Отечественной войне и Великой Отечественной войне.",
+    "source": "https://en.wikipedia.org/wiki/Park_Pobedy_(Moscow_Metro)"
+  },
+  "62": {
+    "opening": "1953-04-05",
+    "fact": "Выходы станции связаны с Киевским вокзалом на площади Европы.",
+    "source": "https://en.wikipedia.org/wiki/Kiyevskaya_(Arbatsko-Pokrovskaya_line)"
+  },
+  "63": {
+    "opening": "1953-04-05",
+    "fact": "Это отдельная глубокая станция, а не соседняя «Смоленская» Филёвской линии.",
+    "source": "https://en.wikipedia.org/wiki/Smolenskaya_(Arbatsko-Pokrovskaya_line)"
+  },
+  "64": {
+    "opening": "1953-04-05",
+    "fact": "Длинный зал станции украшен лепниной и крупными подвесными светильниками.",
+    "source": "https://en.wikipedia.org/wiki/Arbatskaya_(Arbatsko-Pokrovskaya_line)"
+  },
+  "65": {
+    "opening": "1938-03-13",
+    "fact": "В арках зала стоят бронзовые скульптуры, в том числе пограничник с собакой.",
+    "source": "https://en.wikipedia.org/wiki/Ploshchad_Revolyutsii_(Moscow_Metro)"
+  },
+  "66": {
+    "opening": "1938-03-13",
+    "fact": "Массивные опоры отделяют центральный зал от путей с обеих сторон.",
+    "source": "https://en.wikipedia.org/wiki/Kurskaya_(Arbatsko-Pokrovskaya_line)"
+  },
+  "67": {
+    "opening": "1944-01-18",
+    "fact": "В нишах вдоль платформы стоят скульптуры времени Великой Отечественной войны.",
+    "source": "https://en.wikipedia.org/wiki/Baumanskaya_(Moscow_Metro)"
+  },
+  "68": {
+    "opening": "1944-05-15",
+    "fact": "Потолок зала освещают круглые светильники, собранные в длинные ряды.",
+    "source": "https://en.wikipedia.org/wiki/Elektrozavodskaya_(Arbatsko-Pokrovskaya_line)"
+  },
+  "69": {
+    "opening": "1944-01-18",
+    "fact": "Платформа расположена под землёй на глубине около 40 метров.",
+    "source": "https://en.wikipedia.org/wiki/Semyonovskaya_(Moscow_Metro)"
+  },
+  "70": {
+    "opening": "1944-01-18",
+    "fact": "У станции три пути и две пассажирские платформы вместо обычной одной.",
+    "source": "https://en.wikipedia.org/wiki/Partizanskaya_(Moscow_Metro)"
+  },
+  "71": {
+    "opening": "1961-10-21",
+    "fact": "Открытая платформа станции находится рядом с Измайловским лесопарком.",
+    "source": "https://en.wikipedia.org/wiki/Izmaylovskaya_(Moscow_Metro)"
+  },
+  "72": {
+    "opening": "1961-10-21",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Pervomayskaya_(Moscow_Metro)"
+  },
+  "73": {
+    "opening": "1963-07-22",
+    "fact": "Станция названа по Щёлковскому шоссе, а не по месту в городе Щёлково.",
+    "source": "https://en.wikipedia.org/wiki/Shchyolkovskaya"
+  },
+  "74": {
+    "opening": "1965-08-31",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Kuntsevskaya_(Arbatsko-Pokrovskaya_and_Filyovskaya_lines)",
+    "openingNote": "Первое открытие исходной станции Филёвской линии; пересадка на Арбатско-Покровскую появилась позже."
+  },
+  "75": {
+    "opening": "1961-10-13",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Pionerskaya_(Moscow_Metro)"
+  },
+  "76": {
+    "opening": "1961-10-13",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Filyovsky_Park_(Moscow_Metro)"
+  },
+  "77": {
+    "opening": "1961-10-13",
+    "fact": "Название станции напоминает о полководце Петре Багратионе.",
+    "source": "https://en.wikipedia.org/wiki/Bagrationovskaya"
+  },
+  "78": {
+    "opening": "1959-11-07",
+    "fact": "Станция метро находится рядом с одноимённой железнодорожной платформой.",
+    "source": "https://en.wikipedia.org/wiki/Fili_(Moscow_Metro)"
+  },
+  "79": {
+    "opening": "1958-11-07",
+    "fact": "Платформа находится на поверхности, а не в подземном тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/Kutuzovskaya_(Filyovskaya_line)"
+  },
+  "80": {
+    "opening": "1958-11-07",
+    "fact": "Между боковыми платформами этой станции лежат два открытых пути.",
+    "source": "https://en.wikipedia.org/wiki/Studencheskaya_(Moscow_Metro)"
+  },
+  "81": {
+    "opening": "2006-08-30",
+    "fact": "Станция в деловом квартале прежде называлась «Международная».",
+    "source": "https://en.wikipedia.org/wiki/Moskva-City_(Filyovskaya_line)"
+  },
+  "82": {
+    "opening": "2005-09-10",
+    "fact": "Эта станция Филёвской линии долго носила название «Выставочная».",
+    "source": "https://en.wikipedia.org/wiki/Delovoy_Tsentr_(Filyovskaya_line)"
+  },
+  "83": {
+    "opening": "1937-03-20",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Kiyevskaya_(Filyovskaya_line)"
+  },
+  "84": {
+    "opening": "1935-05-15",
+    "fact": "Эта «Смоленская» входила в первую очередь метро как конечная ответвления.",
+    "source": "https://en.wikipedia.org/wiki/Smolenskaya_(Filyovskaya_line)"
+  },
+  "85": {
+    "opening": "1935-05-15",
+    "fact": "Наземный вестибюль этой станции выполнен в форме пятиконечной звезды.",
+    "source": "https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line)"
+  },
+  "86": {
+    "opening": "1935-05-15",
+    "fact": "Пути и боковые платформы этой конечной станции заметно изгибаются.",
+    "source": "https://en.wikipedia.org/wiki/Aleksandrovsky_Sad_(Moscow_Metro)"
+  },
+  "87": {
+    "opening": "1954-03-14",
+    "fact": "Мозаики станции рассказывают об исторических связях России и Украины.",
+    "source": "https://en.wikipedia.org/wiki/Kiyevskaya_(Koltsevaya_line)"
+  },
+  "88": {
+    "opening": "1954-03-14",
+    "fact": "От выхода можно дойти до Московского зоопарка на Большой Грузинской улице.",
+    "source": "https://en.wikipedia.org/wiki/Krasnopresnenskaya"
+  },
+  "89": {
+    "opening": "1952-01-30",
+    "fact": "Зал украшают потолочные мозаики, посвящённые жизни и культуре Белоруссии.",
+    "source": "https://en.wikipedia.org/wiki/Belorusskaya_(Koltsevaya_line)"
+  },
+  "90": {
+    "opening": "1952-01-30",
+    "fact": "Среди колонн станции светятся витражи из цветного стекла.",
+    "source": "https://en.wikipedia.org/wiki/Novoslobodskaya"
+  },
+  "91": {
+    "opening": "1952-01-30",
+    "fact": "Эта станция сначала носила имя соседнего Ботанического сада университета.",
+    "source": "https://en.wikipedia.org/wiki/Prospekt_Mira_(Koltsevaya_line)"
+  },
+  "92": {
+    "opening": "1952-01-30",
+    "fact": "На жёлтом потолке станции можно рассмотреть большие исторические мозаики.",
+    "source": "https://en.wikipedia.org/wiki/Komsomolskaya_(Koltsevaya_line)"
+  },
+  "93": {
+    "opening": "1950-01-01",
+    "fact": "Платформа расположена под землёй на глубине около 40 метров.",
+    "source": "https://en.wikipedia.org/wiki/Kurskaya_(Koltsevaya_line)"
+  },
+  "94": {
+    "opening": "1950-01-01",
+    "fact": "Керамические панно станции посвящены родам войск и украшены голубым фоном.",
+    "source": "https://en.wikipedia.org/wiki/Taganskaya_(Koltsevaya_line)"
+  },
+  "95": {
+    "opening": "1950-01-01",
+    "fact": "Павелецкий вокзал и станция получили имя по одному железнодорожному направлению.",
+    "source": "https://en.wikipedia.org/wiki/Paveletskaya_(Koltsevaya_line)"
+  },
+  "96": {
+    "opening": "1950-01-01",
+    "fact": "При открытии кольцевая станция называлась «Серпуховская», как соседняя площадь.",
+    "source": "https://en.wikipedia.org/wiki/Dobryninskaya"
+  },
+  "97": {
+    "opening": "1950-01-01",
+    "fact": "Торец станции напоминает торжественный портал с голубой подсветкой.",
+    "source": "https://en.wikipedia.org/wiki/Oktyabrskaya_(Koltsevaya_line)"
+  },
+  "98": {
+    "opening": "1950-01-01",
+    "fact": "На круглых барельефах станции показаны занятия спортом, музыкой и танцами.",
+    "source": "https://en.wikipedia.org/wiki/Park_Kultury_(Koltsevaya_line)"
+  },
+  "99": {
+    "opening": "1978-09-30",
+    "fact": "Путь к станции проходит под рекой Яузой в закрытом метромосту.",
+    "source": "https://en.wikipedia.org/wiki/Medvedkovo_(Moscow_Metro)"
+  },
+  "100": {
+    "opening": "1978-09-30",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Babushkinskaya"
+  },
+  "101": {
+    "opening": "1978-09-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Sviblovo_(Moscow_Metro)"
+  },
+  "102": {
+    "opening": "1978-09-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Botanichesky_Sad_(Kaluzhsko-Rizhskaya_line)"
+  },
+  "103": {
+    "opening": "1958-05-01",
+    "fact": "Имя станции связано с Выставкой достижений народного хозяйства рядом.",
+    "source": "https://en.wikipedia.org/wiki/VDNKh_(Moscow_Metro)"
+  },
+  "104": {
+    "opening": "1958-05-01",
+    "fact": "Платформа расположена под землёй на глубине около 51 метра.",
+    "source": "https://en.wikipedia.org/wiki/Alekseyevskaya_(Moscow_Metro)"
+  },
+  "105": {
+    "opening": "1958-05-01",
+    "fact": "Станция выводит к Рижскому вокзалу и площади перед его зданием.",
+    "source": "https://en.wikipedia.org/wiki/Rizhskaya_(Kaluzhsko-Rizhskaya_line)"
+  },
+  "106": {
+    "opening": "1958-05-01",
+    "fact": "Станция начинала работу под названием «Ботанический сад».",
+    "source": "https://en.wikipedia.org/wiki/Prospekt_Mira_(Kaluzhsko-Rizhskaya_line)"
+  },
+  "107": {
+    "opening": "1972-01-05",
+    "fact": "Станция носит имя площади, на которой раньше стояла Сухарева башня.",
+    "source": "https://en.wikipedia.org/wiki/Sukharevskaya_(Moscow_Metro)"
+  },
+  "108": {
+    "opening": "1972-01-05",
+    "fact": "Платформа расположена под землёй на глубине около 49 метров.",
+    "source": "https://en.wikipedia.org/wiki/Turgenevskaya"
+  },
+  "109": {
+    "opening": "1971-01-03",
+    "fact": "Здесь можно пересесть между двумя линиями, просто перейдя через платформу.",
+    "source": "https://en.wikipedia.org/wiki/Kitay-gorod_(Moscow_Metro)"
+  },
+  "110": {
+    "opening": "1971-01-03",
+    "fact": "Отсюда можно дойти пешком до знаменитой Третьяковской галереи.",
+    "source": "https://en.wikipedia.org/wiki/Tretyakovskaya_(Moscow_Metro)"
+  },
+  "111": {
+    "opening": "1962-10-13",
+    "fact": "Платформа расположена под землёй на глубине около 50 метров.",
+    "source": "https://en.wikipedia.org/wiki/Oktyabrskaya_(Kaluzhsko-Rizhskaya_line)"
+  },
+  "112": {
+    "opening": "1980-11-06",
+    "fact": "Эта станция открылась позже остальных на уже действовавшем участке.",
+    "source": "https://en.wikipedia.org/wiki/Shabolovskaya_(Moscow_Metro)"
+  },
+  "113": {
+    "opening": "1962-10-13",
+    "fact": "С этой станции есть пересадка на подземную платформу Московского центрального кольца.",
+    "source": "https://en.wikipedia.org/wiki/Leninsky_Prospekt_(Moscow_Metro)"
+  },
+  "114": {
+    "opening": "1962-10-13",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Akademicheskaya_(Kaluzhsko-Rizhskaya_line)"
+  },
+  "115": {
+    "opening": "1962-10-13",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Profsoyuznaya_(Moscow_Metro)"
+  },
+  "116": {
+    "opening": "1962-10-13",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Novye_Cheryomushki_(Moscow_Metro)"
+  },
+  "117": {
+    "opening": "1974-08-12",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Kaluzhskaya_(Moscow_Metro)"
+  },
+  "118": {
+    "opening": "1974-08-12",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Belyayevo_(Moscow_Metro)"
+  },
+  "119": {
+    "opening": "1987-11-06",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Konkovo_(Moscow_Metro)"
+  },
+  "120": {
+    "opening": "1987-11-06",
+    "fact": "Название района перешло на станцию Калужско-Рижской линии.",
+    "source": "https://en.wikipedia.org/wiki/Tyoply_Stan_(Moscow_Metro)"
+  },
+  "121": {
+    "opening": "1990-01-17",
+    "fact": "Два ряда колонн разделяют неглубокий подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Yasenevo_(Moscow_Metro)"
+  },
+  "122": {
+    "opening": "1990-01-17",
+    "fact": "До переименования станция называлась «Битцевский парк», как нынешняя соседняя станция.",
+    "source": "https://en.wikipedia.org/wiki/Novoyasenevskaya_(Moscow_Metro)"
+  },
+  "123": {
+    "opening": "1975-12-30",
+    "fact": "Станция названа по улице, имя которой связано с планёрным спортом.",
+    "source": "https://en.wikipedia.org/wiki/Planernaya_(Moscow_Metro)"
+  },
+  "124": {
+    "opening": "1975-12-30",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Skhodnenskaya"
+  },
+  "125": {
+    "opening": "1975-12-30",
+    "fact": "Станция связывает фиолетовую линию с железной дорогой Рижского направления.",
+    "source": "https://en.wikipedia.org/wiki/Tushinskaya_(Moscow_Metro)"
+  },
+  "126": {
+    "opening": "2014-08-27",
+    "fact": "Готовую станцию открыли для пассажиров десятилетия спустя, рядом с футбольным стадионом.",
+    "source": "https://en.wikipedia.org/wiki/Spartak_(Moscow_Metro)",
+    "openingNote": "Открытие для пассажиров; платформы построили существенно раньше."
+  },
+  "127": {
+    "opening": "1975-12-30",
+    "fact": "Станция получила имя от местности Щукино на северо-западе Москвы.",
+    "source": "https://en.wikipedia.org/wiki/Shchukinskaya"
+  },
+  "128": {
+    "opening": "1972-12-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Oktyabrskoye_Pole"
+  },
+  "129": {
+    "opening": "1972-12-30",
+    "fact": "У станции три пути и две платформы вместо обычной одной.",
+    "source": "https://en.wikipedia.org/wiki/Polezhayevskaya"
+  },
+  "130": {
+    "opening": "1972-12-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Begovaya_(Moscow_Metro)"
+  },
+  "131": {
+    "opening": "1972-12-30",
+    "fact": "Медные панно станции напоминают о событиях революции тысяча девятьсот пятого года.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_1905_Goda"
+  },
+  "132": {
+    "opening": "1972-12-30",
+    "fact": "От станции ведёт переход на Кольцевую линию к «Краснопресненской».",
+    "source": "https://en.wikipedia.org/wiki/Barrikadnaya"
+  },
+  "133": {
+    "opening": "1975-12-17",
+    "fact": "В оформлении станции встречаются мотивы из жизни и творчества Александра Пушкина.",
+    "source": "https://en.wikipedia.org/wiki/Pushkinskaya_(Moscow_Metro)"
+  },
+  "134": {
+    "opening": "1975-12-17",
+    "fact": "Станция носит название старинной улицы, где когда-то был мост через Неглинную.",
+    "source": "https://en.wikipedia.org/wiki/Kuznetsky_Most_(Moscow_Metro)"
+  },
+  "135": {
+    "opening": "1971-01-03",
+    "fact": "Две линии сходятся здесь так, что пересадка возможна через одну платформу.",
+    "source": "https://en.wikipedia.org/wiki/Kitay-gorod_(Moscow_Metro)"
+  },
+  "136": {
+    "opening": "1966-12-31",
+    "fact": "Фиолетовая «Таганская» связана переходами с двумя другими станциями узла.",
+    "source": "https://en.wikipedia.org/wiki/Taganskaya_(Tagansko-Krasnopresnenskaya_line)"
+  },
+  "137": {
+    "opening": "1966-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Proletarskaya_(Moscow_Metro)"
+  },
+  "138": {
+    "opening": "1966-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Volgogradsky_Prospekt_(Moscow_Metro)"
+  },
+  "139": {
+    "opening": "1966-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Tekstilshchiki_(Tagansko-Krasnopresnenskaya_line)"
+  },
+  "140": {
+    "opening": "1966-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Kuzminki_(Moscow_Metro)"
+  },
+  "141": {
+    "opening": "1966-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Ryazansky_Prospekt"
+  },
+  "142": {
+    "opening": "1966-12-31",
+    "fact": "Платформы станции находятся на поверхности рядом с железной дорогой.",
+    "source": "https://en.wikipedia.org/wiki/Vykhino_(Moscow_Metro)"
+  },
+  "143": {
+    "opening": "2013-11-09",
+    "fact": "Имя станции дал проспект, названный в честь поэта Михаила Лермонтова.",
+    "source": "https://en.wikipedia.org/wiki/Lermontovsky_Prospekt"
+  },
+  "144": {
+    "opening": "2013-11-09",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Zhulebino_(Moscow_Metro)"
+  },
+  "145": {
+    "opening": "2015-09-21",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Kotelniki_(Moscow_Metro)"
+  },
+  "146": {
+    "opening": "1986-01-25",
+    "fact": "Калининская линия использует один из двух подземных залов пересадочного узла.",
+    "source": "https://en.wikipedia.org/wiki/Tretyakovskaya_(Moscow_Metro)",
+    "openingNote": "Открытие для движения по Калининской линии; первый зал станции открылся в 1971 году."
+  },
+  "147": {
+    "opening": "1979-12-30",
+    "fact": "Платформа расположена под землёй на глубине около 60 метров.",
+    "source": "https://en.wikipedia.org/wiki/Marksistskaya_(Moscow_Metro)"
+  },
+  "148": {
+    "opening": "1979-12-30",
+    "fact": "Переход ведёт на «Римскую» Люблинско-Дмитровской линии.",
+    "source": "https://en.wikipedia.org/wiki/Ploshchad_Ilyicha"
+  },
+  "149": {
+    "opening": "1979-12-30",
+    "fact": "Платформа расположена под землёй на глубине около 53 метров.",
+    "source": "https://en.wikipedia.org/wiki/Aviamotornaya_(Kalininsko-Solntsevskaya_line)"
+  },
+  "150": {
+    "opening": "1979-12-30",
+    "fact": "Платформа расположена под землёй на глубине около 53 метров.",
+    "source": "https://en.wikipedia.org/wiki/Shosse_Entuziastov_(Moscow_Metro)"
+  },
+  "151": {
+    "opening": "1979-12-30",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Perovo_(Moscow_Metro)"
+  },
+  "152": {
+    "opening": "1979-12-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Novogireyevo_(Moscow_Metro)"
+  },
+  "153": {
+    "opening": "2012-08-30",
+    "fact": "У станции есть выходы в Москву и в подмосковный Реутов.",
+    "source": "https://en.wikipedia.org/wiki/Novokosino_(Moscow_Metro)"
+  },
+  "154": {
+    "opening": "2023-09-06",
+    "fact": "Из метро по подземному переходу можно сразу попасть в терминал аэропорта.",
+    "source": "https://transport.mos.ru/mostrans/all_news/116407"
+  },
+  "155": {
+    "opening": "2023-09-06",
+    "fact": "Над эскалаторами подвесили уменьшенную модель сверхзвукового самолёта Ту-144.",
+    "source": "https://transport.mos.ru/mostrans/all_news/116453"
+  },
+  "156": {
+    "opening": "2018-08-30",
+    "fact": "В путевых стенах сделали декоративные шкафы, похожие на полки библиотеки.",
+    "source": "https://en.wikipedia.org/wiki/Rasskazovka"
+  },
+  "157": {
+    "opening": "2018-08-30",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Novoperedelkino"
+  },
+  "158": {
+    "opening": "2018-08-30",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Borovskoye_Shosse"
+  },
+  "159": {
+    "opening": "2018-08-30",
+    "fact": "Интерьер станции задуман так, чтобы передавать игру солнечного света.",
+    "source": "https://en.wikipedia.org/wiki/Solntsevo_(Moscow_Metro)"
+  },
+  "160": {
+    "opening": "2018-08-30",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Govorovo"
+  },
+  "161": {
+    "opening": "2018-08-30",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Ozyornaya_(Moscow_Metro)"
+  },
+  "162": {
+    "opening": "2018-08-30",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Michurinsky_Prospekt_(Kalininsko-Solntsevskaya_line)"
+  },
+  "163": {
+    "opening": "2017-03-16",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Ramenki_(Moscow_Metro)"
+  },
+  "164": {
+    "opening": "2017-03-16",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Lomonosovsky_Prospekt_(Moscow_Metro)"
+  },
+  "165": {
+    "opening": "2017-03-16",
+    "fact": "Декор станции напоминает о находящемся рядом Музее Победы.",
+    "source": "https://en.wikipedia.org/wiki/Minskaya_(Moscow_Metro)"
+  },
+  "166": {
+    "opening": "2003-05-06",
+    "fact": "Платформа Солнцевской линии расположена глубоко под Поклонной горой.",
+    "source": "https://en.wikipedia.org/wiki/Park_Pobedy_(Moscow_Metro)"
+  },
+  "167": {
+    "opening": "2014-01-31",
+    "fact": "Из этого пересадочного узла можно выйти к высоткам делового квартала.",
+    "source": "https://en.wikipedia.org/wiki/Delovoy_Tsentr_(Kalininsko-Solntsevskaya_line)"
+  },
+  "168": {
+    "opening": "1994-07-15",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Altufyevo_(Moscow_Metro)"
+  },
+  "169": {
+    "opening": "1992-12-31",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Bibirevo_(Moscow_Metro)"
+  },
+  "170": {
+    "opening": "1991-03-01",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Otradnoye_(Moscow_Metro)"
+  },
+  "171": {
+    "opening": "1991-03-01",
+    "fact": "Переход от метро ведёт к наземной станции Московского центрального кольца.",
+    "source": "https://en.wikipedia.org/wiki/Vladykino_(Serpukhovsko-Timiryazevskaya_line)"
+  },
+  "172": {
+    "opening": "1991-03-01",
+    "fact": "Залы соседних линий расположены так, что можно пересесть через платформу.",
+    "source": "https://en.wikipedia.org/wiki/Petrovsko-Razumovskaya_(Moscow_Metro)"
+  },
+  "173": {
+    "opening": "1991-03-01",
+    "fact": "Глубоко под землёй здесь построили общий свод над путями и платформой.",
+    "source": "https://en.wikipedia.org/wiki/Timiryazevskaya_(Serpukhovsko-Timiryazevskaya_line)"
+  },
+  "174": {
+    "opening": "1991-03-01",
+    "fact": "Платформа расположена под землёй на глубине около 59 метров.",
+    "source": "https://en.wikipedia.org/wiki/Dmitrovskaya_(Moscow_Metro)"
+  },
+  "175": {
+    "opening": "1988-12-31",
+    "fact": "Рядом находится Савёловский вокзал, давший станции её имя.",
+    "source": "https://en.wikipedia.org/wiki/Savyolovskaya_(Serpukhovsko-Timiryazevskaya_line)"
+  },
+  "176": {
+    "opening": "1988-12-31",
+    "fact": "Колонны вдоль центрального зала поддерживают несколько параллельных сводов.",
+    "source": "https://en.wikipedia.org/wiki/Mendeleyevskaya"
+  },
+  "177": {
+    "opening": "1988-12-31",
+    "fact": "Отсюда удобно выйти к цирку Юрия Никулина на Цветном бульваре.",
+    "source": "https://en.wikipedia.org/wiki/Tsvetnoy_Bulvar"
+  },
+  "178": {
+    "opening": "1987-12-31",
+    "fact": "Путевые стены станции украшают мозаики по мотивам произведений Антона Чехова.",
+    "source": "https://en.wikipedia.org/wiki/Chekhovskaya"
+  },
+  "179": {
+    "opening": "1986-01-23",
+    "fact": "Массивные опоры отделяют центральный зал от путей с обеих сторон.",
+    "source": "https://en.wikipedia.org/wiki/Borovitskaya_(Moscow_Metro)"
+  },
+  "180": {
+    "opening": "1986-01-23",
+    "fact": "Колонны вдоль центрального зала поддерживают несколько параллельных сводов.",
+    "source": "https://en.wikipedia.org/wiki/Polyanka_(Moscow_Metro)"
+  },
+  "181": {
+    "opening": "1983-11-08",
+    "fact": "Платформа расположена под землёй на глубине около 43 метров.",
+    "source": "https://en.wikipedia.org/wiki/Serpukhovskaya"
+  },
+  "182": {
+    "opening": "1983-11-08",
+    "fact": "Названием станция обязана Большой Тульской улице, а не городу Туле.",
+    "source": "https://en.wikipedia.org/wiki/Tulskaya_(Moscow_Metro)"
+  },
+  "183": {
+    "opening": "1983-11-08",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Nagatinskaya"
+  },
+  "184": {
+    "opening": "1983-11-08",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Nagornaya_(Moscow_Metro)"
+  },
+  "185": {
+    "opening": "1983-11-08",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Nakhimovsky_Prospekt_(Moscow_Metro)"
+  },
+  "186": {
+    "opening": "1983-11-08",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Sevastopolskaya_(Moscow_Metro)"
+  },
+  "187": {
+    "opening": "1983-11-08",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Chertanovskaya"
+  },
+  "188": {
+    "opening": "1983-11-08",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Yuzhnaya_(Moscow_Metro)"
+  },
+  "189": {
+    "opening": "1985-11-06",
+    "fact": "Оформление этой станции разработали при участии архитекторов из Чехословакии.",
+    "source": "https://en.wikipedia.org/wiki/Prazhskaya"
+  },
+  "190": {
+    "opening": "2000-08-31",
+    "fact": "Станция названа по улице в честь конструктора ракет Михаила Янгеля.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_Akademika_Yangelya"
+  },
+  "191": {
+    "opening": "2001-12-12",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Annino_(Moscow_Metro)"
+  },
+  "192": {
+    "opening": "2002-12-26",
+    "fact": "С этого терминала серой линии можно перейти на Бутовскую линию.",
+    "source": "https://en.wikipedia.org/wiki/Bulvar_Dmitriya_Donskogo"
+  },
+  "193": {
+    "opening": "2023-09-07",
+    "fact": "Имя станции связано с Московским физико-техническим институтом неподалёку.",
+    "source": "https://en.wikipedia.org/wiki/Fiztekh_(Moscow_Metro)"
+  },
+  "194": {
+    "opening": "2023-09-07",
+    "fact": "Здесь можно пересесть с метро на поезда первого Московского центрального диаметра.",
+    "source": "https://en.wikipedia.org/wiki/Lianozovo_(Moscow_Metro)"
+  },
+  "195": {
+    "opening": "2023-09-07",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Yakhromskaya"
+  },
+  "196": {
+    "opening": "2018-03-22",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Seligerskaya"
+  },
+  "197": {
+    "opening": "2018-03-22",
+    "fact": "Платформа расположена под землёй на глубине около 65 метров.",
+    "source": "https://en.wikipedia.org/wiki/Verkhniye_Likhobory"
+  },
+  "198": {
+    "opening": "2018-03-22",
+    "fact": "Пересадочный узел соединяет метро, Московское центральное кольцо и первый диаметр.",
+    "source": "https://en.wikipedia.org/wiki/Okruzhnaya_(Lyublinsko-Dmitrovskaya_line)"
+  },
+  "199": {
+    "opening": "1991-03-01",
+    "fact": "На этой станции можно перейти на серую линию по той же платформе.",
+    "source": "https://en.wikipedia.org/wiki/Petrovsko-Razumovskaya_(Moscow_Metro)"
+  },
+  "200": {
+    "opening": "2016-09-16",
+    "fact": "Платформа расположена под землёй на глубине около 65 метров.",
+    "source": "https://en.wikipedia.org/wiki/Fonvizinskaya_(Moscow_Metro)"
+  },
+  "201": {
+    "opening": "2016-09-16",
+    "fact": "Платформа расположена под землёй на глубине около 60 метров.",
+    "source": "https://en.wikipedia.org/wiki/Butyrskaya_(Moscow_Metro)"
+  },
+  "202": {
+    "opening": "2010-06-19",
+    "fact": "Платформа расположена под землёй на глубине около 60 метров.",
+    "source": "https://en.wikipedia.org/wiki/Maryina_Roshcha_(Lyublinsko-Dmitrovskaya_line)"
+  },
+  "203": {
+    "opening": "2010-06-19",
+    "fact": "На стенах есть чёрно-белые панно по мотивам произведений Фёдора Достоевского.",
+    "source": "https://en.wikipedia.org/wiki/Dostoyevskaya_(Moscow_Metro)"
+  },
+  "204": {
+    "opening": "2007-08-30",
+    "fact": "Зал станции украшен витражами с изображениями старинных русских городов.",
+    "source": "https://en.wikipedia.org/wiki/Trubnaya_(Moscow_Metro)"
+  },
+  "205": {
+    "opening": "2007-12-29",
+    "fact": "Платформа расположена под землёй на глубине около 60 метров.",
+    "source": "https://en.wikipedia.org/wiki/Sretensky_Bulvar"
+  },
+  "206": {
+    "opening": "1995-12-28",
+    "fact": "Оформление станции посвящено авиации и связано с именем лётчика Валерия Чкалова.",
+    "source": "https://en.wikipedia.org/wiki/Chkalovskaya_(Moscow_Metro)"
+  },
+  "207": {
+    "opening": "1995-12-28",
+    "fact": "Станцию украшает фонтан со скульптурой малышей Ромула и Рема.",
+    "source": "https://en.wikipedia.org/wiki/Rimskaya"
+  },
+  "208": {
+    "opening": "1995-12-28",
+    "fact": "Платформа расположена под землёй на глубине около 47 метров.",
+    "source": "https://en.wikipedia.org/wiki/Krestyanskaya_Zastava"
+  },
+  "209": {
+    "opening": "1999-12-11",
+    "fact": "В торце зала можно рассмотреть большую мозаику художника Зураба Церетели.",
+    "source": "https://en.wikipedia.org/wiki/Dubrovka_(Lyublinsko-Dmitrovskaya_line)"
+  },
+  "210": {
+    "opening": "1995-12-28",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Kozhukhovskaya"
+  },
+  "211": {
+    "opening": "1995-12-28",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Pechatniki_(Lyublinsko-Dmitrovskaya_line)"
+  },
+  "212": {
+    "opening": "1995-12-28",
+    "fact": "Крыша над залом перекрывает его без ряда колонн посередине.",
+    "source": "https://en.wikipedia.org/wiki/Volzhskaya_(Moscow_Metro)"
+  },
+  "213": {
+    "opening": "1996-12-25",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Lyublino_(Moscow_Metro)"
+  },
+  "214": {
+    "opening": "1996-12-25",
+    "fact": "Названием станция напоминает о столице Словакии, городе Братиславе.",
+    "source": "https://en.wikipedia.org/wiki/Bratislavskaya_(Moscow_Metro)"
+  },
+  "215": {
+    "opening": "1996-12-25",
+    "fact": "Именно на «Марьино» долго заканчивалась Люблинско-Дмитровская линия.",
+    "source": "https://en.wikipedia.org/wiki/Maryino_(Moscow_Metro)"
+  },
+  "216": {
+    "opening": "2011-12-02",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Borisovo_(Moscow_Metro)"
+  },
+  "217": {
+    "opening": "2011-12-02",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Shipilovskaya"
+  },
+  "218": {
+    "opening": "2011-12-02",
+    "fact": "Станция связана переходом с «Красногвардейской» на Замоскворецкой линии.",
+    "source": "https://en.wikipedia.org/wiki/Zyablikovo_(Moscow_Metro)"
+  },
+  "219": {
+    "opening": "2023-03-01",
+    "fact": "В сводах станции видны отражающие свет зеркальные шары.",
+    "source": "https://transport.mos.ru/mostrans/all_news/114032"
+  },
+  "220": {
+    "opening": "2023-03-01",
+    "fact": "Яркие светящиеся арки в зале напоминают въездные городские ворота.",
+    "source": "https://transport.mos.ru/mostrans/all_news/114032"
+  },
+  "221": {
+    "opening": "2023-03-01",
+    "fact": "Плакаты и портреты в зале посвящены первым строителям московского метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/114032"
+  },
+  "222": {
+    "opening": "2020-12-31",
+    "fact": "Большое панно этой станции посвящено истории создания московского метрополитена.",
+    "source": "https://transport.mos.ru/mostrans/all_news/116434"
+  },
+  "223": {
+    "opening": "2020-03-27",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Lefortovo_(Moscow_Metro)"
+  },
+  "224": {
+    "opening": "2020-03-27",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Aviamotornaya_(Bolshaya_Koltsevaya_line)"
+  },
+  "225": {
+    "opening": "2020-03-27",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Nizhegorodskaya_(Moscow_Metro)"
+  },
+  "226": {
+    "opening": "2023-03-01",
+    "fact": "На этой станции можно перейти на фиолетовую линию метро и второй диаметр.",
+    "source": "https://en.wikipedia.org/wiki/Tekstilshchiki_(Bolshaya_Koltsevaya_line)"
+  },
+  "227": {
+    "opening": "2023-03-01",
+    "fact": "С Большой кольцевой здесь можно пересесть на Люблинско-Дмитровскую линию.",
+    "source": "https://en.wikipedia.org/wiki/Pechatniki_(Bolshaya_Koltsevaya_line)"
+  },
+  "228": {
+    "opening": "2023-03-01",
+    "fact": "На стенах станции можно рассмотреть мозаики с крупными речными рыбами.",
+    "source": "https://transport.mos.ru/mostrans/all_news/114032"
+  },
+  "229": {
+    "opening": "2023-03-01",
+    "fact": "Станция на Большом кольце получила имя от соседнего Кленового бульвара.",
+    "source": "https://en.wikipedia.org/wiki/Klenovy_Bulvar_(Moscow_Metro)"
+  },
+  "230": {
+    "opening": "1969-08-11",
+    "fact": "Станция начинала работу на зелёной линии, а позже стала частью БКЛ.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121948",
+    "openingNote": "Первое открытие станции. Движение по Большой кольцевой линии началось позже."
+  },
+  "231": {
+    "opening": "1969-08-11",
+    "fact": "До Большого кольца станция успела поработать на короткой Каховской линии.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121948",
+    "openingNote": "Первое открытие станции. Движение по Большой кольцевой линии началось позже."
+  },
+  "232": {
+    "opening": "1969-08-11",
+    "fact": "Станция открылась на зелёной линии, затем дала имя отдельной Каховской линии.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121948",
+    "openingNote": "Первое открытие станции. Движение по Большой кольцевой линии началось позже."
+  },
+  "233": {
+    "opening": "2021-12-07",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Zyuzino_(Moscow_Metro)"
+  },
+  "234": {
+    "opening": "2021-12-07",
+    "fact": "Название станции связано с находящимся рядом историческим Воронцовским парком.",
+    "source": "https://en.wikipedia.org/wiki/Vorontsovskaya_(Moscow_Metro)"
+  },
+  "235": {
+    "opening": "2021-12-07",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Novatorskaya_(Bolshaya_Koltsevaya_line)"
+  },
+  "236": {
+    "opening": "2021-12-07",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Prospekt_Vernadskogo_(Bolshaya_Koltsevaya_line)"
+  },
+  "237": {
+    "opening": "2021-12-07",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Michurinsky_Prospekt_(Bolshaya_Koltsevaya_line)"
+  },
+  "238": {
+    "opening": "2021-12-07",
+    "fact": "Платформа расположена под землёй на глубине около 33 метров.",
+    "source": "https://en.wikipedia.org/wiki/Aminyevskaya_(Moscow_Metro)"
+  },
+  "239": {
+    "opening": "2021-12-07",
+    "fact": "Платформа расположена под землёй на глубине около 33 метров.",
+    "source": "https://en.wikipedia.org/wiki/Davydkovo_(Moscow_Metro)"
+  },
+  "240": {
+    "opening": "2021-12-07",
+    "fact": "Платформа расположена под землёй на глубине около 31 метра.",
+    "source": "https://en.wikipedia.org/wiki/Kuntsevskaya_(Bolshaya_Koltsevaya_line)"
+  },
+  "241": {
+    "opening": "2021-12-07",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Terekhovo_(Moscow_Metro)"
+  },
+  "242": {
+    "opening": "2021-04-01",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Mnyovniki_(Moscow_Metro)"
+  },
+  "243": {
+    "opening": "2021-04-01",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Narodnoye_Opolcheniye_(Bolshaya_Koltsevaya_line)"
+  },
+  "244": {
+    "opening": "2018-02-26",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Khoroshyovskaya_(Moscow_Metro)"
+  },
+  "245": {
+    "opening": "2018-02-26",
+    "fact": "На платформе стоят бронзовые фигуры спортсменов, в том числе футболиста.",
+    "source": "https://en.wikipedia.org/wiki/CSKA_(Moscow_Metro)"
+  },
+  "246": {
+    "opening": "2018-02-26",
+    "fact": "Станция выводит к историческому Петровскому парку и стадиону «Динамо».",
+    "source": "https://en.wikipedia.org/wiki/Petrovsky_Park_(Moscow_Metro)"
+  },
+  "247": {
+    "opening": "2018-12-30",
+    "fact": "В отделке станции оставили видимыми металлические кольца тоннельной обделки.",
+    "source": "https://en.wikipedia.org/wiki/Savyolovskaya_(Bolshaya_Koltsevaya_line)"
+  },
+  "248": {
+    "opening": "2014-02-27",
+    "fact": "Бутовская линия соединяется здесь с «Новоясеневской» на оранжевой линии.",
+    "source": "https://en.wikipedia.org/wiki/Bittsevsky_Park_(Moscow_Metro)"
+  },
+  "249": {
+    "opening": "2014-02-27",
+    "fact": "Над платформой тянется единый свод без рядов колонн.",
+    "source": "https://en.wikipedia.org/wiki/Lesoparkovaya"
+  },
+  "250": {
+    "opening": "2003-12-27",
+    "fact": "Станция вошла в один из пусковых участков Бутовской линии метро.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_Starokachalovskaya"
+  },
+  "251": {
+    "opening": "2003-12-27",
+    "fact": "Поезда встречают пассажиров на открытой платформе над уровнем улицы.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_Skobelevskaya"
+  },
+  "252": {
+    "opening": "2003-12-27",
+    "fact": "Поезда встречают пассажиров на открытой платформе над уровнем улицы.",
+    "source": "https://en.wikipedia.org/wiki/Bulvar_Admirala_Ushakova"
+  },
+  "253": {
+    "opening": "2003-12-27",
+    "fact": "Поезда встречают пассажиров на открытой платформе над уровнем улицы.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_Gorchakova"
+  },
+  "254": {
+    "opening": "2003-12-27",
+    "fact": "Поезда встречают пассажиров на открытой платформе над уровнем улицы.",
+    "source": "https://en.wikipedia.org/wiki/Buninskaya_Alleya"
+  },
+  "255": {
+    "opening": "2016-09-10",
+    "fact": "Отсюда можно пересесть на первый диаметр или метро с тем же названием.",
+    "source": "https://en.wikipedia.org/wiki/Okruzhnaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "256": {
+    "opening": "2016-09-10",
+    "fact": "С платформы можно перейти на одноимённую станцию Серпуховско-Тимирязевской линии метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131558",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "257": {
+    "opening": "2016-09-10",
+    "fact": "От платформы можно пройти к Главному ботаническому саду.",
+    "source": "https://en.wikipedia.org/wiki/Botanichesky_Sad_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "258": {
+    "opening": "2016-09-10",
+    "fact": "Недалеко от станции над долиной Яузы сохранился старинный Ростокинский акведук.",
+    "source": "https://en.wikipedia.org/wiki/Rostokino_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "259": {
+    "opening": "2016-09-10",
+    "fact": "Платформа находится у границы национального парка «Лосиный остров».",
+    "source": "https://en.wikipedia.org/wiki/Belokamennaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "260": {
+    "opening": "2016-09-10",
+    "fact": "Платформу Московского центрального кольца связали пересадкой с красной линией метро.",
+    "source": "https://en.wikipedia.org/wiki/Bulvar_Rokossovskogo_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "261": {
+    "opening": "2016-09-10",
+    "fact": "Станция носит имя расположенного поблизости стадиона футбольного клуба «Локомотив».",
+    "source": "https://en.wikipedia.org/wiki/Lokomotiv_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "262": {
+    "opening": "2016-09-10",
+    "fact": "Отсюда можно дойти до Измайловского кремля и гостиничного комплекса.",
+    "source": "https://en.wikipedia.org/wiki/Izmaylovo_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "263": {
+    "opening": "2016-10-11",
+    "fact": "Станцию открыли через месяц после начала пассажирского движения на кольце.",
+    "source": "https://transport.mos.ru/mostrans/all_news/17794",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "264": {
+    "opening": "2016-09-10",
+    "fact": "У станции можно перейти с наземного кольца на Калининскую линию метро.",
+    "source": "https://en.wikipedia.org/wiki/Shosse_Entuziastov_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "265": {
+    "opening": "2016-09-10",
+    "fact": "Поезда кольца останавливаются здесь на платформе на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/Andronovka_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "266": {
+    "opening": "2016-09-10",
+    "fact": "Платформа этой станции расположена на эстакаде выше уровня улицы.",
+    "source": "https://en.wikipedia.org/wiki/Nizhegorodskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "267": {
+    "opening": "2016-09-10",
+    "fact": "Платформа Московского центрального кольца связана с остановкой второго диаметра.",
+    "source": "https://en.wikipedia.org/wiki/Novokhokhlovskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "268": {
+    "opening": "2016-09-10",
+    "fact": "Поезда кольца останавливаются здесь на платформе на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/Ugreshskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "269": {
+    "opening": "2016-10-11",
+    "fact": "Эта остановка кольца открылась позже одноимённой станции подземного метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/17794",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "270": {
+    "opening": "2016-09-10",
+    "fact": "Наземная платформа носит то же имя, что и станция зелёной линии.",
+    "source": "https://en.wikipedia.org/wiki/Avtozavodskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "271": {
+    "opening": "2016-09-10",
+    "fact": "Название напоминает о заводе имени Лихачёва, выпускавшем автомобили.",
+    "source": "https://en.wikipedia.org/wiki/ZIL_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "272": {
+    "opening": "2016-09-10",
+    "fact": "Отсюда можно пересесть на поезд до аэропорта Домодедово.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131558",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "273": {
+    "opening": "2016-09-10",
+    "fact": "Одноимённая станция Троицкой линии связана с этой платформой пересадкой.",
+    "source": "https://en.wikipedia.org/wiki/Krymskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "274": {
+    "opening": "2016-09-10",
+    "fact": "Это подземная станция на преимущественно наземном Московском центральном кольце.",
+    "source": "https://en.wikipedia.org/wiki/Ploshchad_Gagarina_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "275": {
+    "opening": "2016-09-10",
+    "fact": "От платформы можно дойти до большого спортивного комплекса «Лужники».",
+    "source": "https://en.wikipedia.org/wiki/Luzhniki_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "276": {
+    "opening": "2016-09-10",
+    "fact": "Платформа соединяет Московское центральное кольцо с Филёвской линией метро.",
+    "source": "https://en.wikipedia.org/wiki/Kutuzovskaya_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "277": {
+    "opening": "2016-09-10",
+    "fact": "При открытии эта платформа называлась «Деловой центр».",
+    "source": "https://en.wikipedia.org/wiki/Moskva-City_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "278": {
+    "opening": "2016-09-10",
+    "fact": "Платформа этой станции расположена на эстакаде выше уровня улицы.",
+    "source": "https://en.wikipedia.org/wiki/Shelepikha_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "279": {
+    "opening": "2016-09-10",
+    "fact": "Поезда кольца останавливаются здесь на платформе на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/Khoroshyovo_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "280": {
+    "opening": "2016-11-04",
+    "fact": "Имя станции связано с улицей, названной в честь разведчика Рихарда Зорге.",
+    "source": "https://en.wikipedia.org/wiki/Zorge_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "281": {
+    "opening": "2016-11-08",
+    "fact": "Это последняя остановка кольца, которая начала принимать пассажиров.",
+    "source": "https://transport.mos.ru/mostrans/all_news/18047",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "282": {
+    "opening": "2016-09-10",
+    "fact": "Платформа связана с одноимённой остановкой второго Московского центрального диаметра.",
+    "source": "https://en.wikipedia.org/wiki/Streshnevo_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "283": {
+    "opening": "2016-09-10",
+    "fact": "Один из выходов ведёт к улице Адмирала Макарова.",
+    "source": "https://transport.mos.ru/mostrans/all_news/10588",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "284": {
+    "opening": "2016-11-01",
+    "fact": "Один из выходов станции ведёт в сторону исторической усадьбы Михалково.",
+    "source": "https://transport.mos.ru/mostrans/all_news/17794",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "285": {
+    "opening": "2016-09-10",
+    "fact": "Поезда кольца останавливаются здесь на платформе на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/Likhobory_(Moscow_Central_Circle)",
+    "openingNote": "Начало пассажирской работы именно на Московском центральном кольце."
+  },
+  "286": {
+    "opening": "2020-03-27",
+    "fact": "Через эту станцию можно пересесть между Некрасовской линией и Большим кольцом.",
+    "source": "https://en.wikipedia.org/wiki/Nizhegorodskaya_(Moscow_Metro)"
+  },
+  "287": {
+    "opening": "2020-03-27",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Stakhanovskaya"
+  },
+  "288": {
+    "opening": "2020-03-27",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Okskaya"
+  },
+  "289": {
+    "opening": "2020-03-27",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Yugo-Vostochnaya_(Moscow_Metro)"
+  },
+  "290": {
+    "opening": "2019-06-03",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Kosino_(Moscow_Metro)"
+  },
+  "291": {
+    "opening": "2019-06-03",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Ulitsa_Dmitriyevskogo"
+  },
+  "292": {
+    "opening": "2019-06-03",
+    "fact": "Два ряда колонн делят подземный зал на три части.",
+    "source": "https://en.wikipedia.org/wiki/Lukhmanovskaya"
+  },
+  "293": {
+    "opening": "2019-06-03",
+    "fact": "Один ряд колонн делит подземный зал на две части.",
+    "source": "https://en.wikipedia.org/wiki/Nekrasovka_(Moscow_Metro)"
+  },
+  "294": {
+    "opening": "2025-09-13",
+    "fact": "Отсюда устроена пересадка на одноимённую платформу Московского центрального кольца.",
+    "source": "https://transport.mos.ru/mostrans/all_news/126351"
+  },
+  "295": {
+    "opening": "2025-09-13",
+    "fact": "Троицкую линию здесь связали с одноимённой остановкой Московского центрального кольца.",
+    "source": "https://transport.mos.ru/mostrans/all_news/126351"
+  },
+  "296": {
+    "opening": "2025-09-13",
+    "fact": "Подземный переход соединяет эту станцию с «Академической» оранжевой линии.",
+    "source": "https://transport.mos.ru/mostrans/all_news/128290"
+  },
+  "297": {
+    "opening": "2025-09-13",
+    "fact": "Имя станции связано с улицей Вавилова, названной в честь учёного.",
+    "source": "https://transport.mos.ru/mostrans/all_news/126335"
+  },
+  "298": {
+    "opening": "2024-09-07",
+    "fact": "С одноимённой станции Большого кольца можно пересесть на Троицкую линию.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121389"
+  },
+  "299": {
+    "opening": "2024-09-07",
+    "fact": "Название станции получилось от расположенного рядом Российского университета дружбы народов.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121389"
+  },
+  "300": {
+    "opening": "2024-09-07",
+    "fact": "Станцию назвали по улице в честь советского генерала Ивана Тюленева.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121389"
+  },
+  "301": {
+    "opening": "2024-09-07",
+    "fact": "Название напоминает о русском поэте Фёдоре Тютчеве.",
+    "source": "https://transport.mos.ru/mostrans/all_news/121389"
+  },
+  "302": {
+    "opening": "2024-12-28",
+    "fact": "Станция вошла во второй участок Троицкой линии вместе с «Коммунаркой».",
+    "source": "https://transport.mos.ru/mostrans/all_news/122833"
+  },
+  "303": {
+    "opening": "2024-12-28",
+    "fact": "Эта «Коммунарка» находится на Троицкой линии, а не на Сокольнической.",
+    "source": "https://transport.mos.ru/mostrans/all_news/122833"
+  },
+  "304": {
+    "opening": "2024-12-28",
+    "fact": "Переход связывает две одноимённые «Новомосковские» на разных линиях метро.",
+    "source": "https://transport.mos.ru/mostrans/all_news/123018"
+  },
+  "305": {
+    "opening": "2018-02-26",
+    "fact": "Станцию сначала использовала Большая кольцевая, а затем Рублёво-Архангельская линия.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131519",
+    "openingNote": "Первое открытие станции на Большой кольцевой; на Рублёво-Архангельской движение с 5 сентября 2026 года."
+  },
+  "306": {
+    "opening": "2018-02-26",
+    "fact": "Прежде здесь ходили поезда Большого кольца, теперь работает другая линия.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131519",
+    "openingNote": "Первое открытие станции на Большой кольцевой; на Рублёво-Архангельской движение с 5 сентября 2026 года."
+  },
+  "307": {
+    "opening": "2026-09-05",
+    "fact": "Станция вошла в первый пусковой участок Рублёво-Архангельской линии.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131519"
+  },
+  "308": {
+    "opening": "2026-09-05",
+    "fact": "На этой станции можно перейти на одноимённую станцию Большой кольцевой линии.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131498"
+  },
+  "309": {
+    "opening": "2026-09-05",
+    "fact": "Станция названа по бульвару в честь военного инженера Дмитрия Карбышева.",
+    "source": "https://transport.mos.ru/mostrans/all_news/131519"
+  }
+}

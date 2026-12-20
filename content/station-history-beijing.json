@@ -1,0 +1,2159 @@
+{
+  "BV10013454": {
+    "opening": "1973-04-23",
+    "fact": "После реконструкции здесь снова можно пересесть между первой линией, шестой и маглевом.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260516_4653696.html",
+    "openingNote": "Первое открытие платформы линии 1; после реконструкции она вернулась в строй в мае 2026 года."
+  },
+  "BV11494889": {
+    "opening": "2017-12-30",
+    "fact": "Здесь надземный маглев встречается с двумя подземными линиями обычного метро.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1",
+    "openingNote": "Дата открытия платформы маглева."
+  },
+  "BV10813547": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Сыдаоцяо» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10813541": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Цяохуин» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10813543": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Шанъань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10813544": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Лиюаньчжуан» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10813542": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Сяоюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10813546": {
+    "opening": "2017-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Сяоюань.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_S1"
+  },
+  "BV10000295": {
+    "opening": "1971-11-07",
+    "fact": "Станция входит в западный участок первой линии, старейшей в стране.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260516_4653696.html"
+  },
+  "BV10013455": {
+    "opening": "1971-11-07",
+    "fact": "Между станциями «Гучэн» и «Бабаошань» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10000302": {
+    "opening": "1971-11-07",
+    "fact": "Вместе с двумя соседями станцию закрывали и снова открыли после реконструкции участка.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260516_4653696.html"
+  },
+  "BV10013456": {
+    "opening": "1971-08-05",
+    "fact": "Между станциями «Бабаошань» и «Укэсун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013457": {
+    "opening": "1971-08-05",
+    "fact": "Между станциями «Юйцюаньлу» и «Ваньшоулу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013458": {
+    "opening": "1971-08-05",
+    "fact": "Между станциями «Укэсун» и «Гунчжуфэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10000306": {
+    "opening": "1971-01-15",
+    "fact": "У платформ станции «Гунчжуфэнь» на линии номер 10 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10000188": {
+    "opening": "1971-01-15",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 1 и номер 9.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10013459": {
+    "opening": "1971-01-15",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 1 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10000309": {
+    "opening": "1971-01-15",
+    "fact": "Между станциями «Мусиди» и «Фусинмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10007375": {
+    "opening": "1984-09-20",
+    "fact": "После открытия пересадки первая линия и кольцевая стали работать раздельно.",
+    "source": "https://www.bjjt.edu.cn/info/2005/19963.htm",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10006791": {
+    "opening": "1992-12-12",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 1 и номер 4.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата открытия платформы линии 1."
+  },
+  "BV10005941": {
+    "opening": "1999-09-28",
+    "fact": "Между станциями «Сидань» и «Тяньаньмэнь-Восток» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10006499": {
+    "opening": "1999-09-28",
+    "fact": "Между станциями «Тяньаньмэнь-Запад» и «Ванфуцзин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10006496": {
+    "opening": "1999-09-28",
+    "fact": "Станция находится у знаменитой торговой улицы, где есть большой пешеходный участок.",
+    "source": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line1/202206/t20220624_2750302.html",
+    "openingNote": "Дата открытия платформы линии 1."
+  },
+  "BV10013440": {
+    "opening": "1999-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 1 и номер 5.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата открытия платформы линии 1."
+  },
+  "BV10013432": {
+    "opening": "1984-09-20",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 2 и номер 1.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10013460": {
+    "opening": "1999-09-28",
+    "fact": "На новой платформе ввели многоязычные подсказки для гостей соседнего посольского района.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370880.html"
+  },
+  "BV10013461": {
+    "opening": "1999-09-28",
+    "fact": "У платформ станции «Гомао» на линии номер 10 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата открытия платформы линии 1."
+  },
+  "BV10013364": {
+    "opening": "1999-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 1 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line",
+    "openingNote": "Дата открытия платформы линии 1."
+  },
+  "BV10000275": {
+    "opening": "1999-09-28",
+    "fact": "Поезда на станции «Сыхуй» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10007589": {
+    "opening": "1999-09-28",
+    "fact": "Поезда на станции «Сыхуйдун» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013517": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Гаобэйдянь» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013518": {
+    "opening": "2003-12-27",
+    "fact": "Поезда на станции «Чуаньмэйдасюэ» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013519": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Шуанцяо» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10004294": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Гуаньчжуан» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10001118": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Балицяо» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10004143": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Тунчжоу-Бэйюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10004141": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Гоюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10001298": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Цзюкэшу» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10002455": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Лиюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013520": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Линьхэли» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10004138": {
+    "opening": "2003-12-27",
+    "fact": "На эстакаде станции «Туцяо» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV11253781": {
+    "opening": "2019-12-28",
+    "fact": "На станции «Хуачжуан» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10850689": {
+    "opening": "2021-08-26",
+    "fact": "Здесь заканчиваются две линии, которые привозят гостей в парк Юнивёрсал.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_1_and_Batong_Line"
+  },
+  "BV10013430": {
+    "opening": "1984-09-20",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 2 и номер 19.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10013431": {
+    "opening": "1984-09-20",
+    "fact": "Отсюда можно дойти до старинных башен, которыми пекинцам сообщали время.",
+    "source": "https://english.beijing.gov.cn/specials/strollthroughbeijing/ajourneyalongthecentralaxis/202611/t20261109_4938357.html",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10001936": {
+    "opening": "1984-09-20",
+    "fact": "Между станциями «Гулоу-дацзе» и «Юнхэгун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2"
+  },
+  "BV10006563": {
+    "opening": "1984-09-20",
+    "fact": "Рядом со станцией находится буддийский храм, который раньше служил княжеской резиденцией.",
+    "source": "https://english.beijing.gov.cn/specials/strollthroughbeijing/templesandancientpagodas/202611/t20261110_4940048.html",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10002731": {
+    "opening": "1984-09-20",
+    "fact": "На станции «Дунчжимэнь» можно пересесть между тремя линиями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10001047": {
+    "opening": "1984-09-20",
+    "fact": "Между запуском второй и третьей линий на этой станции прошло сорок лет.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10004298": {
+    "opening": "1984-09-20",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 2 и номер 6.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10006813": {
+    "opening": "1971-01-15",
+    "fact": "Между станциями «Цзяньгомэнь» и «Чунвэньмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10013433": {
+    "opening": "1971-01-15",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 2 и номер 5.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10005884": {
+    "opening": "1971-01-15",
+    "fact": "Отсюда можно выйти к старым городским воротам и пешеходной торговой улице.",
+    "source": "https://english.beijing.gov.cn/travellinginbeijing/commercialareas/202603/t20260324_4564399.html",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10013434": {
+    "opening": "1971-01-15",
+    "fact": "Между станциями «Цяньмэнь» и «Сюаньумэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10013415": {
+    "opening": "1971-01-15",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 2 и номер 4.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10013435": {
+    "opening": "1971-01-15",
+    "fact": "Между станциями «Сюаньумэнь» и «Фусинмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата начала пробной эксплуатации для пассажиров по специальным билетам."
+  },
+  "BV10001036": {
+    "opening": "1984-09-20",
+    "fact": "Между станциями «Фусинмэнь» и «Чэгунчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2"
+  },
+  "BV10013437": {
+    "opening": "1984-09-20",
+    "fact": "У платформ станции «Чэгунчжуан» на линии номер 6 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10001595": {
+    "opening": "1984-09-20",
+    "fact": "На платформе линии 13 двери поезда могут открываться по обе стороны для входа и выхода.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_2",
+    "openingNote": "Дата открытия платформы линии 2."
+  },
+  "BV10701089": {
+    "opening": "2023-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 17 и номер 3.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17",
+    "openingNote": "Дата открытия платформы линии 17."
+  },
+  "BV10011994": {
+    "opening": "2008-07-19",
+    "fact": "У платформ станции «Туаньцзеху» на линии номер 10 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10416593": {
+    "opening": "2016-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 14 и номер 3.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14",
+    "openingNote": "Дата открытия платформы линии 14."
+  },
+  "BV10701092": {
+    "opening": "2024-12-15",
+    "fact": "Одна из соседних остановок на этой линии носит название «Чжаоянгунюань».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV09319999": {
+    "opening": "2024-12-15",
+    "fact": "Одна из соседних остановок на этой линии носит название «Шифуин».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV09093467": {
+    "opening": "2024-12-15",
+    "fact": "Одна из соседних остановок на этой линии носит название «Чжаоянчжань».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV09269670": {
+    "opening": "2024-12-15",
+    "fact": "Одна из соседних остановок на этой линии носит название «Яоцзяюань».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV09269671": {
+    "opening": "2024-12-15",
+    "fact": "Одна из соседних остановок на этой линии носит название «Дунбанань».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV09179852": {
+    "opening": "2024-12-15",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 3 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_3"
+  },
+  "BV10003869": {
+    "opening": "2010-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Шэнъуияоцзиди.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013422": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Тяньгунюань» и «Ихэчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10010394": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Шэнъуияоцзиди» и «Хуанцуньхочэчжань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000372": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Ихэчжуан» и «Хуанцуньсидацзе» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10002783": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Хуанцуньхочэчжань» и «Цинюаньлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013275": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Хуанцуньсидацзе» и «Цзаоюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013421": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Цинюаньлу» и «Гаомидяньнань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013420": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Цзаоюань» и «Гаомидяньбэй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013419": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Гаомидяньнань» и «Сихунмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000383": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Сихунмэнь» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013418": {
+    "opening": "2010-12-30",
+    "fact": "На станции «Синьгун» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10008170": {
+    "opening": "2009-09-28",
+    "fact": "На станции «Гунисицяо» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013417": {
+    "opening": "2009-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 4 и номер 10.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10009949": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Цзяомэньси» и «Южный вокзал» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10006454": {
+    "opening": "2009-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 4 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10013416": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Южный вокзал» и «Цайшикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013379": {
+    "opening": "2009-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 4 и номер 7.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10008400": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Сидань» и «Сисы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013414": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Линцзинхутун» и «Пинъаньли» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013413": {
+    "opening": "2009-09-28",
+    "fact": "На станции «Пинъаньли» можно пересесть между тремя линиями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10013412": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Пинъаньли» и «Сичжимэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10006771": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Сичжимэнь» и «Национальная библиотека» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000252": {
+    "opening": "2009-09-28",
+    "fact": "Между четвёртой и девятой линиями можно пересесть, просто перейдя на другую сторону платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10000255": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Национальная библиотека» и «Народный университет» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000258": {
+    "opening": "2009-09-28",
+    "fact": "У платформ станции «Народный университет» на линии номер 12 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10013411": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 4.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10013410": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Хайдяньхуанчжуан» и «Пекинский университет, восточные ворота» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013409": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Чжунгуаньцунь» и «Юаньминъюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013408": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Пекинский университет, восточные ворота» и «Сиюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000920": {
+    "opening": "2009-09-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 4 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line",
+    "openingNote": "Дата открытия платформы линии 4."
+  },
+  "BV10013407": {
+    "opening": "2009-09-28",
+    "fact": "Между станциями «Сиюань» и «Аньхэцяобэй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10013406": {
+    "opening": "2009-09-28",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Бэйгунмэнь.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_4_and_Daxing_Line"
+  },
+  "BV10000743": {
+    "opening": "2007-10-07",
+    "fact": "На платформе линии Ичжуан двери поезда могут открываться по обе стороны для входа и выхода.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10013438": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Сунцзячжуан» и «Пухуанюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10006603": {
+    "opening": "2007-10-07",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 5 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10013439": {
+    "opening": "2007-10-07",
+    "fact": "Станция ведёт к восточным воротам парка, где стоит знаменитый круглый Храм Неба.",
+    "source": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/"
+  },
+  "BV10013383": {
+    "opening": "2007-10-07",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 5 и номер 7.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10013441": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Дундань» и «Дунсы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10013442": {
+    "opening": "2007-10-07",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 5 и номер 6.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10001045": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Дунсы» и «Бэйсиньцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10013443": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Чжанцзычжунлу» и «Юнхэгун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10006616": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Юнхэгун» и «Хэпинсицяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10001221": {
+    "opening": "2007-10-07",
+    "fact": "У платформ станции «Хэпинсицяо» на линии номер 12 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10005412": {
+    "opening": "2007-10-07",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 5 и номер 10.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10006707": {
+    "opening": "2007-10-07",
+    "fact": "Между станциями «Хуйсиньсицзенанькоу» и «Датуньлудун» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10013376": {
+    "opening": "2007-10-07",
+    "fact": "У станции «Датуньлудун» одни пути идут под землёй, а другие по поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5",
+    "openingNote": "Дата открытия платформы линии 5."
+  },
+  "BV10013444": {
+    "opening": "2007-10-07",
+    "fact": "На эстакаде станции «Бэйюаньлубэй» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10004309": {
+    "opening": "2007-10-07",
+    "fact": "На эстакаде станции «Лишуйцяонань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10000461": {
+    "opening": "2003-01-09",
+    "fact": "На этом узле встречаются линии с платформами на разных уровнях над землёй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10013445": {
+    "opening": "2007-10-07",
+    "fact": "На эстакаде станции «Тяньтунюаньнань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10013446": {
+    "opening": "2007-10-07",
+    "fact": "На эстакаде станции «Тяньтунюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV10013447": {
+    "opening": "2007-10-07",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Тяньтунюань.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_5"
+  },
+  "BV09373669": {
+    "opening": "2025-12-27",
+    "fact": "Стены станции оставили из открытого бетона, чтобы сэкономить отделочные материалы.",
+    "source": "https://www.beijing.gov.cn/ywdt/gzdt/202512/t20251222_4355512.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV10416639": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Луян» и «Дунсяюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416641": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Лучэн» и «Хаоцзяфу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416644": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Дунсяюань» и «Бэйюньхэдун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416651": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Хаоцзяфу» и «Бэйюньхэси» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416648": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Бэйюньхэдун» и «Тунюньмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416649": {
+    "opening": "2026-07-30",
+    "fact": "На станции «Тунюньмэнь» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416643": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Тунюньмэнь» и «Уцзысюэюаньлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10416645": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Тунчжоубэйгуань» и «Цаофан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10006882": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Уцзысюэюаньлу» и «Чанин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10006429": {
+    "opening": "2012-12-30",
+    "fact": "На станции «Чанин» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013505": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Чанин» и «Даляньпо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013506": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Хуанцюй» и «Цинняньлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013507": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Даляньпо» и «Шилипу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10000481": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цинняньлу» и «Цзиньтайлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10008284": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 6 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6",
+    "openingNote": "Дата открытия платформы линии 6."
+  },
+  "BV10013489": {
+    "opening": "2008-07-19",
+    "fact": "У платформ станции «Хуцзялоу» на линии номер 10 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10000548": {
+    "opening": "2012-12-30",
+    "fact": "В зале семнадцатой линии установили скульптуру, вдохновлённую образом китайского феникса.",
+    "source": "https://www.beijing.gov.cn/ywdt/gzdt/202512/t20251222_4355512.html"
+  },
+  "BV10013392": {
+    "opening": "2012-12-30",
+    "fact": "Отсюда можно выйти к одному из самых известных старинных переулков Пекина.",
+    "source": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line6/202206/t20220624_2750389.html",
+    "openingNote": "Дата открытия платформы линии 6."
+  },
+  "BV10013508": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Наньлогусян» и «Пинъаньли» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10000051": {
+    "opening": "2012-12-30",
+    "fact": "На станции «Чэгунчжуанси» у встречных поездов отдельные платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10000063": {
+    "opening": "2023-03-18",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 6 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10000061": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 6 и номер 9.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013509": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Байшицяонань» и «Цышоусы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013496": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 6 и номер 10.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10013510": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цышоусы» и «Тяньцунь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV11103939": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Хайдяньулуцзюй» и «Ляогунчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV11103937": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Тяньцунь» и «Сихуанцунь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV11103938": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Ляогунчжуан» и «Янчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV10827741": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Сихуанцунь» и «Пингоюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_6"
+  },
+  "BV11303297": {
+    "opening": "2019-12-28",
+    "fact": "На станции «Гаолоуцзинь» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303300": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Гаолоуцзинь» и «Ваньшэндун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303302": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Цюньфан» и «Ваньшэнси» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303299": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Ваньшэндун» и «Хэйчжуанху» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303296": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Ваньшэнси» и «Лансиньчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303301": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Хэйчжуанху» и «Хуанчан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV11303298": {
+    "opening": "2019-12-28",
+    "fact": "Между станциями «Лансиньчжуан» и «Цзяохуачан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013391": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Хуанчан» и «Шуанхэ» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10416577": {
+    "opening": "2014-12-28",
+    "fact": "На станции «Шуанхэ» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10007127": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Шуанхэ» и «Хуаньлэгуцзинцюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013389": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Фатоу» и «Наньлоуцзычжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013388": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Хуаньлэгуцзинцюй» и «Хуагун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013387": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Наньлоуцзычжуан» и «Байцзывань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10000647": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Хуагун» и «Дацзяотин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013386": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Байцзывань» и «Цзюлуншань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10006224": {
+    "opening": "2014-12-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 7 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7",
+    "openingNote": "Дата открытия платформы линии 7."
+  },
+  "BV10013385": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 7.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10013384": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Шуанцзин» и «Гуанцюймэньнэй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10006633": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Гуанцюймэньвай» и «Цыцикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10396213": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Цыцикоу» и «Чжушикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10013381": {
+    "opening": "2014-12-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 7 и номер 8.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7",
+    "openingNote": "Дата открытия платформы линии 7."
+  },
+  "BV10013380": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Чжушикоу» и «Цайшикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10396212": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Цайшикоу» и «Дагуаньин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10005975": {
+    "opening": "2014-12-28",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 7 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7",
+    "openingNote": "Дата открытия платформы линии 7."
+  },
+  "BV10006599": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Дагуаньин» и «Западный вокзал» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_7"
+  },
+  "BV10000102": {
+    "opening": "2011-12-31",
+    "fact": "На этом пересадочном узле пассажиры метро могут пересесть на поезда дальнего следования.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9",
+    "openingNote": "Дата открытия платформы линии 9."
+  },
+  "BV11640690": {
+    "opening": "2018-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Дэмао.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640696": {
+    "opening": "2018-12-30",
+    "fact": "На эстакаде станции «Дэмао» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640691": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Дэмао» и «Хоцзяньваньюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640693": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Уфутан» и «Дунгаоди» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640698": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Хоцзяньваньюань» и «Хэи» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640697": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Дунгаоди» и «Дахунмэньнань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640689": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Хэи» и «Дахунмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10000737": {
+    "opening": "2012-12-30",
+    "fact": "На восьмой линии поезда проезжали мимо, пока строился переход на десятую.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202511/t20251109_4266635.html",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV11640692": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Дахунмэнь» и «Мусиюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640699": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Хайхутунь» и «Юндинмэньвай» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013368": {
+    "opening": "2015-12-26",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 14 и номер 8.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14",
+    "openingNote": "Дата открытия платформы линии 14."
+  },
+  "BV11640688": {
+    "opening": "2018-12-30",
+    "fact": "Между станциями «Юндинмэньвай» и «Чжушикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11640695": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Ванфуцзин» и «Национальный художественный музей» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV11095929": {
+    "opening": "2018-12-30",
+    "fact": "На станции «Национальный художественный музей» у встречных поездов отдельные платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013462": {
+    "opening": "2013-12-28",
+    "fact": "Между станциями «Наньлогусян» и «Гулоу-дацзе» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013463": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Гулоу-дацзе» и «Аньхуацяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013464": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 8 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8",
+    "openingNote": "Дата открытия платформы линии 8."
+  },
+  "BV10013465": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 8 и номер 10.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013466": {
+    "opening": "2008-10-10",
+    "fact": "Между станциями «Бэйтучэн» и «Олимпийский парк» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013375": {
+    "opening": "2008-07-19",
+    "fact": "Во время летних Олимпийских игр эта станция принимала зрителей главного спортивного парка.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8",
+    "openingNote": "Дата открытия платформы линии 8."
+  },
+  "BV10009724": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Олимпийский парк» и «Линьцуйцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013467": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Лесопарк, южные ворота» и «Юнтайчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10000769": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Линьцуйцяо» и «Сисяокоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013468": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Юнтайчжуан» и «Юйсинь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013469": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Сисяокоу» и «Хоин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10007658": {
+    "opening": "2002-09-28",
+    "fact": "У станции «Хоин» одни пути идут под землёй, а другие по поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10004378": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Хоин» и «Пинсифу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10000887": {
+    "opening": "2013-12-28",
+    "fact": "Между станциями «Хуйлунгуаньдундацзе» и «Юйчжилу» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10013470": {
+    "opening": "2013-12-28",
+    "fact": "Между станциями «Пинсифу» и «Чжусиньчжуан» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_8"
+  },
+  "BV10000571": {
+    "opening": "2010-12-30",
+    "fact": "Для пересадки здесь не всегда нужна лестница: достаточно перейти на другую сторону платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line",
+    "openingNote": "Дата открытия платформы линии Чанпин."
+  },
+  "BV10007779": {
+    "opening": "2011-12-31",
+    "fact": "На станции «Гогунчжуан» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10013471": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Гогунчжуан» и «Кэилу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10013472": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Фэнтайкэцзиюань» и «Фэнтайнаньлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10013473": {
+    "opening": "2011-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 9 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9",
+    "openingNote": "Дата открытия платформы линии 9."
+  },
+  "BV10013474": {
+    "opening": "2012-10-12",
+    "fact": "Между станциями «Фэнтайнаньлу» и «Циличжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10000636": {
+    "opening": "2011-12-31",
+    "fact": "На линии 14 платформы встречных поездов расположены раздельно.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9",
+    "openingNote": "Дата открытия платформы линии 9."
+  },
+  "BV10013475": {
+    "opening": "2011-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 9 и номер 10.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9",
+    "openingNote": "Дата открытия платформы линии 9."
+  },
+  "BV10000269": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Люлицяо» и «Западный вокзал» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10013476": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Военный музей» и «Байшицяонань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_9"
+  },
+  "BV10013394": {
+    "opening": "2008-07-19",
+    "fact": "Чтобы пересесть с метро на западный трамвай, нужно выйти из платной зоны.",
+    "source": "https://jtw.beijing.gov.cn/xxgk/xwfbh/201912/t20191209_1007565.html",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10013485": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10001215": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Хайдяньхуанчжуан» и «Чжичуньлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10001218": {
+    "opening": "2002-09-28",
+    "fact": "У платформ станции «Чжичуньлу» на линии номер 10 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10013486": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Чжичуньлу» и «Муданьюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10000017": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 19.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10004058": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Муданьюань» и «Бэйтучэн» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013487": {
+    "opening": "2008-07-19",
+    "fact": "На станции «Аньчжэньмэнь» есть платформы сбоку от путей и между ними.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10006575": {
+    "opening": "2003-01-09",
+    "fact": "У станции «Шаояоцзюй» одни пути идут под землёй, а другие по поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10013488": {
+    "opening": "2008-07-19",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 17.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10000199": {
+    "opening": "2008-07-19",
+    "fact": "На станции «Саньюаньцяо» можно пересесть между тремя линиями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10000196": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Саньюаньцяо» и «Нунечжаньланьгуань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10001223": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Лянмацяо» и «Туаньцзеху» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013490": {
+    "opening": "2008-07-19",
+    "fact": "На станции «Цзиньтайсичжао» у встречных поездов отдельные платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10007162": {
+    "opening": "2008-07-19",
+    "fact": "Между станциями «Шуанцзин» и «Паньцзяюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10000543": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цзинсун» и «Шилихэ» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013367": {
+    "opening": "2012-12-30",
+    "fact": "На станции «Шилихэ» можно пересесть между тремя линиями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10007166": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Шилихэ» и «Чэншоусы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013491": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Фэньчжунсы» и «Сунцзячжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013492": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Сунцзячжуан» и «Дахунмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013493": {
+    "opening": "2013-05-05",
+    "fact": "Между станциями «Дахунмэнь» и «Цзяомэньси» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10000222": {
+    "opening": "2012-12-30",
+    "fact": "На станции «Цаоцяо» можно пересесть между тремя линиями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10006086": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цаоцяо» и «Шоуцзинмао» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10013494": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цзицзямяо» и «Фэнтайчжань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10013495": {
+    "opening": "2013-05-05",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10003566": {
+    "opening": "2013-05-05",
+    "fact": "Между станциями «Фэнтайчжань» и «Сицзюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10000215": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10002829": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Люлицяо» и «Гунчжуфэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10002778": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Гунчжуфэнь» и «Цышоусы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10012405": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Цышоусы» и «Чанчуньцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV10007535": {
+    "opening": "2012-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 10 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10",
+    "openingNote": "Дата открытия платформы линии 10."
+  },
+  "BV10007538": {
+    "opening": "2012-12-30",
+    "fact": "Между станциями «Чанчуньцяо» и «Багоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_10"
+  },
+  "BV11494887": {
+    "opening": "2023-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Цзиньаньцяо.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_11"
+  },
+  "BV11494890": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Цзиньаньцяо» и «Синьшоуган» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_11"
+  },
+  "BV11494888": {
+    "opening": "2021-12-31",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Бэйсиньань.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_11"
+  },
+  "BV09226310": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Дунбабэй» и «Тофанин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV09179853": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Дунбаси» и «Гаоцзяюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV10416589": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Тофанин» и «Цзянтайси» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV09179857": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Гаоцзяюань» и «Саньюаньцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV10874512": {
+    "opening": "2023-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 17 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17",
+    "openingNote": "Дата открытия платформы линии 17."
+  },
+  "BV10013512": {
+    "opening": "2003-01-09",
+    "fact": "У станции «Гуансимэнь» одни пути идут под землёй, а другие по поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10874514": {
+    "opening": "2024-12-15",
+    "fact": "Для каждого направления здесь устроена своя отделённая от соседней платформа.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV09174589": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Аньхуацяо» и «Бэйтайпинчжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV10874516": {
+    "opening": "2022-07-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 19 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_19",
+    "openingNote": "Дата открытия платформы линии 19."
+  },
+  "BV10847817": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Бэйтайпинчжуан» и «Дачжунсы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV10001016": {
+    "opening": "2002-09-28",
+    "fact": "У платформ станции «Дачжунсы» на линии номер 12 раздельное размещение.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10007288": {
+    "opening": "2020-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 16 и номер 12.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16",
+    "openingNote": "Дата открытия платформы линии 16."
+  },
+  "BV09179856": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Чанчуньцяо» и «Сыцзицинцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV09179854": {
+    "opening": "2024-12-15",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Ланьдяньчан.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_12"
+  },
+  "BV10006886": {
+    "opening": "2002-09-28",
+    "fact": "На эстакаде станции «Удаокоу» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV10013516": {
+    "opening": "2002-09-28",
+    "fact": "Поезда на станции «Шанди» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV11467455": {
+    "opening": "2019-12-30",
+    "fact": "На этой станции наземные пути метро соседствуют с большим железнодорожным вокзалом.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10007027": {
+    "opening": "2010-12-25",
+    "fact": "Когда открыли новую станцию, пассажиры тринадцатой линии переехали сюда со старой платформы.",
+    "source": "https://jtgl.beijing.gov.cn/jgj/jgxx/94246/mtlj/141398/index.html",
+    "openingNote": "Дата открытия нынешней станции линии 13; до неё действовала другая станция с тем же названием."
+  },
+  "BV10013515": {
+    "opening": "2002-09-28",
+    "fact": "На эстакаде станции «Лунцзэ» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV10013514": {
+    "opening": "2002-09-28",
+    "fact": "Поезда на станции «Хуйлунгуань» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV10000150": {
+    "opening": "2003-01-09",
+    "fact": "Поезда на станции «Бэйюань» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV10013377": {
+    "opening": "2003-01-09",
+    "fact": "Новый пересадочный узел соединил три линии метро и автобусный терминал.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202602/t20260201_4482100.html",
+    "openingNote": "Дата открытия платформы линии 13."
+  },
+  "BV10013511": {
+    "opening": "2003-01-09",
+    "fact": "Поезда на станции «Люфан» останавливаются на уровне земли, а не в тоннеле.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_13"
+  },
+  "BV10416596": {
+    "opening": "2014-12-28",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Лайгуанин.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416588": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Шаньгэчжуан» и «Дунхуцюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416590": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Лайгуанин» и «Ванцзин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10013356": {
+    "opening": "2010-12-30",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 15 и номер 14.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15",
+    "openingNote": "Дата открытия платформы линии 15."
+  },
+  "BV10416592": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Ванцзин» и «Ванцзиннань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416591": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Футун» и «Цзянтай» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416595": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Ванцзиннань» и «Дунфэнбэйцяо» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416594": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Цзянтай» и «Цзаоин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10416587": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Дунфэнбэйцяо» и «Чжаоянгунюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10007475": {
+    "opening": "2017-12-30",
+    "fact": "Между станциями «Цзюлуншань» и «Бэйгундасимэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10590953": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Пинлэюань» и «Шилихэ» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10012561": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Шилихэ» и «Пухуанюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10590951": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Пухуанюй» и «Юндинмэньвай» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10590952": {
+    "opening": "2021-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 14 и номер 19.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14",
+    "openingNote": "Дата открытия платформы линии 14."
+  },
+  "BV10013370": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Цзинфэнмэнь» и «Цайхуин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10013371": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Ситеин» и «Лицзэшанъуцюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10013372": {
+    "opening": "2021-12-31",
+    "fact": "Под землёй здесь можно пересесть между линиями номер 14 и номер 16.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14",
+    "openingNote": "Дата открытия платформы линии 14."
+  },
+  "BV10013373": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Лицзэшанъуцюй» и «Сицзюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10006219": {
+    "opening": "2013-05-05",
+    "fact": "Между станциями «Циличжуан» и «Гочжуанцзы» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10013400": {
+    "opening": "2013-05-05",
+    "fact": "Между станциями «Дацзин» и «Даваяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10007072": {
+    "opening": "2013-05-05",
+    "fact": "Между станциями «Гочжуанцзы» и «Юаньбоюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10013401": {
+    "opening": "2013-05-05",
+    "fact": "На эстакаде станции «Юаньбоюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10006917": {
+    "opening": "2013-05-05",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Юаньбоюань.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_14"
+  },
+  "BV10002186": {
+    "opening": "2011-12-31",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Шуньи.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10013405": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Фэнбо» и «Шимэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10013404": {
+    "opening": "2011-12-31",
+    "fact": "Между станциями «Шуньи» и «Наньфасинь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10002190": {
+    "opening": "2011-12-31",
+    "fact": "Станция заглублена лишь частично, поэтому не вся она находится под землёй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10009387": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Хоушаюй» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10002223": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Хуаликань» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10013403": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Гочжань» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10002193": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Суньхэ» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10011274": {
+    "opening": "2010-12-30",
+    "fact": "На станции «Мацюаньин» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10000963": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Мацюаньин» и «Ванцзиндун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10013402": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Цуйгэчжуан» и «Ванцзин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10416640": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Ванцзинси» и «Датуньлудун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10416647": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Датуньлудун» и «Олимпийский парк» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10416650": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Олимпийский парк» и «Людаокоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10416642": {
+    "opening": "2014-12-28",
+    "fact": "Между станциями «Бэйшатань» и «Цинхуа-Дунлу-Сикоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15",
+    "openingNote": "Дата открытия платформы линии 15."
+  },
+  "BV10416646": {
+    "opening": "2014-12-28",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Людаокоу.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_15"
+  },
+  "BV10740312": {
+    "opening": "2016-12-31",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Вэньянлу.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740317": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Бэйаньхэ» и «Даосянхулу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10711029": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Вэньянлу» и «Туньдянь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740314": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Даосянхулу» и «Юнфэн» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740319": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Туньдянь» и «Юнфэннань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740315": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Юнфэн» и «Сибэйван» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740313": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Юнфэннань» и «Маляньва» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740318": {
+    "opening": "2016-12-31",
+    "fact": "Между станциями «Сибэйван» и «Нундананьлу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10740316": {
+    "opening": "2017-12-30",
+    "fact": "Между станциями «Маляньва» и «Сиюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10531973": {
+    "opening": "2020-12-31",
+    "fact": "Между станциями «Сиюань» и «Сучжоуцзе» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10000208": {
+    "opening": "2020-12-31",
+    "fact": "Между станциями «Сучжоуцяо» и «Национальная библиотека» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10013501": {
+    "opening": "2020-12-31",
+    "fact": "Между станциями «Эрлигоу» и «Юйюаньтаньдунмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11409822": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Ганьцзякоу» и «Мусиди» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV09063366": {
+    "opening": "2022-12-31",
+    "fact": "Между станциями «Дагуаньин» и «Лицзэшанъуцюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV10562654": {
+    "opening": "2020-12-31",
+    "fact": "Поезда в двух направлениях останавливаются у разных краёв одной платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line",
+    "openingNote": "Дата открытия платформы линии Фаншань."
+  },
+  "BV11409820": {
+    "opening": "2022-12-31",
+    "fact": "Между станциями «Фэнтайнаньлу» и «Каньдань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11409819": {
+    "opening": "2022-12-31",
+    "fact": "Между станциями «Фуфэнцяо» и «Юйшучжуан» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11409818": {
+    "opening": "2022-12-31",
+    "fact": "Между станциями «Каньдань» и «Хунтайчжуан» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11624885": {
+    "opening": "2023-12-30",
+    "fact": "Между станциями «Юйшучжуан» и «Ваньпинчэн» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11409823": {
+    "opening": "2023-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Хунтайчжуан.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_16"
+  },
+  "BV11031726": {
+    "opening": "2021-12-31",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Цыцюй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV10011266": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Цыцюйнань» и «Ичжуанхочэчжань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line",
+    "openingNote": "Дата открытия платформы линии Ичжуан."
+  },
+  "BV11031725": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Цыцюй» и «Бэйшэньшу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV11031728": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Цыцюйбэй» и «Шибалидянь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV11031727": {
+    "opening": "2021-12-31",
+    "fact": "На станции «Шибалидянь» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV11031729": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Шибалидянь» и «Шилихэ» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV11031730": {
+    "opening": "2025-12-27",
+    "fact": "Над дверями платформы можно увидеть сине-белый фарфор и узоры, похожие на оконные решётки.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370880.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09159467": {
+    "opening": "2023-12-30",
+    "fact": "Между станциями «Гунжэньтиюйчан» и «Сибахэ» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV09159779": {
+    "opening": "2023-12-30",
+    "fact": "Между станциями «Ванцзинси» и «Цинхэин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV10840913": {
+    "opening": "2023-12-30",
+    "fact": "Между станциями «Хунцзюньин» и «Тяньтунюаньдун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV10840912": {
+    "opening": "2023-12-30",
+    "fact": "На станции «Тяньтунюаньдун» две платформы, и каждая расположена между путями.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV09159778": {
+    "opening": "2023-12-30",
+    "fact": "Между станциями «Тяньтунюаньдун» и «Вэйлайкэсюэчэнбэй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV10840911": {
+    "opening": "2023-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Вэйлайкэсюэчэн.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_17"
+  },
+  "BV09429536": {
+    "opening": "2025-12-27",
+    "fact": "Со станции можно выйти к технологическому парку, где работают разработчики программ.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370880.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09404981": {
+    "opening": "2025-12-27",
+    "fact": "Отсюда можно пересесть на автобус к бывшим императорским садам.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370880.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09467619": {
+    "opening": "2025-12-27",
+    "fact": "В первый день работы новой ветки жители приехали сюда специально посмотреть станцию.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370880.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09420233": {
+    "opening": "2025-12-27",
+    "fact": "Станционный зал шириной восемнадцать метров построили без колонн посередине.",
+    "source": "https://www.beijing.gov.cn/ywdt/gzdt/202512/t20251222_4355512.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV11670524": {
+    "opening": "2025-12-27",
+    "fact": "На этой станции закончили возводить основные конструкции раньше всех на новом участке.",
+    "source": "https://zdb.beijing.gov.cn/zdxmjs/gdjtjs/202504/t20250401_4052328.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09416017": {
+    "opening": "2025-12-27",
+    "fact": "На первый поезд новой линии любители метро пришли сюда ещё до рассвета.",
+    "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251228_4370895.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV09407910": {
+    "opening": "2025-12-27",
+    "fact": "Эта станция вошла в первую очередь восемнадцатой линии, соединившей жилые районы с северо-западом.",
+    "source": "https://www.beijing.gov.cn/ywdt/gzdt/202512/t20251222_4355512.html",
+    "openingNote": "Дата начала пробной эксплуатации с пассажирами."
+  },
+  "BV10881788": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Синьгун» и «Цаоцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_19"
+  },
+  "BV10881789": {
+    "opening": "2021-12-31",
+    "fact": "Между станциями «Цзинфэнмэнь» и «Тайпинцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_19"
+  },
+  "BV10881790": {
+    "opening": "2022-07-30",
+    "fact": "Между станциями «Нюцзе» и «Пинъаньли» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Line_19"
+  },
+  "BV10550714": {
+    "opening": "2015-12-26",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Шисаньлинцзинцюй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10013483": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Чанпин-Сишанькоу» и «Чанпин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10013482": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Шисаньлинцзинцюй» и «Чанпиндунгуань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10550716": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Чанпин» и «Бэйшаова» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10550715": {
+    "opening": "2015-12-26",
+    "fact": "Между станциями «Чанпиндунгуань» и «Наньшао» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10001633": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Бэйшаова» и «Шахэгаоцзяоюань» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10013477": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Шахэгаоцзяоюань» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10000338": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Шахэ» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10013478": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Гунхуачэн» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10000877": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Шэнминкэсюэюань» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV11570037": {
+    "opening": "2024-12-15",
+    "fact": "Между станциями «Цинхэчжань» и «Цинхэсяоинцяо» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10847815": {
+    "opening": "2023-02-04",
+    "fact": "Для пересадки здесь не всегда нужна лестница: достаточно перейти на другую сторону платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10847816": {
+    "opening": "2023-02-04",
+    "fact": "Между станциями «Цинхэсяоинцяо» и «Людаокоу» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10847814": {
+    "opening": "2023-02-04",
+    "fact": "Между станциями «Людаокоу» и «Ситучэн» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Changping_Line"
+  },
+  "BV10877516": {
+    "opening": "2019-09-26",
+    "fact": "Между станциями «Цаоцяо» и «Аэропорт Дасин» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Daxing_Airport_Express"
+  },
+  "BV11146181": {
+    "opening": "2019-09-26",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Дасинсиньчэн.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Daxing_Airport_Express"
+  },
+  "BV10561755": {
+    "opening": "2017-12-30",
+    "fact": "Чтобы пересесть на линию Яньфан, достаточно перейти на другую сторону платформы.",
+    "source": "https://bdatct.bjtu.edu.cn/docs/2022-08/20220816203729249646.pdf#page=52"
+  },
+  "BV10003977": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Сучжуан» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10013427": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Лянсяннаньгуань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10003994": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Лянсяндасюэчэнси» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10003965": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Лянсяндасюэчэн» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10003967": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Лянсяндасюэчэнбэй» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10013426": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Гуанянчэн» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10001096": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Либафан» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10013425": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Чжанян» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10013424": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Даотянь» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10013423": {
+    "opening": "2010-12-30",
+    "fact": "Станция заглублена лишь частично, поэтому не вся она находится под землёй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10563755": {
+    "opening": "2020-12-31",
+    "fact": "Между станциями «Гогунчжуан» и «Хуасяндунцяо» поезда подходят к боковым платформам.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10563754": {
+    "opening": "2020-12-31",
+    "fact": "Между станциями «Байпэньяо» и «Шоуцзинмао» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Fangshan_Line"
+  },
+  "BV10009415": {
+    "opening": "2008-07-19",
+    "fact": "У экспресса в аэропорт Шоуду двери могут открываться по обе стороны.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Capital_Airport_Express"
+  },
+  "BV10013428": {
+    "opening": "2008-07-19",
+    "fact": "Одна из соседних остановок на этой линии носит название «Саньюаньцяо».",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Capital_Airport_Express"
+  },
+  "BV10968850": {
+    "opening": "2017-12-30",
+    "fact": "Трамвай останавливается у западных ворот старинного императорского сада с большим озером.",
+    "source": "https://jtw.beijing.gov.cn/xxgk/xwfbh/201912/t20191209_1007565.html"
+  },
+  "BV10968847": {
+    "opening": "2017-12-30",
+    "fact": "На остановке «Чапэн» трамвай принимает пассажиров прямо на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Xijiao_Line"
+  },
+  "BV10968866": {
+    "opening": "2017-12-30",
+    "fact": "На остановке «Ваньань» трамвай принимает пассажиров прямо на поверхности.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Xijiao_Line"
+  },
+  "BV10968849": {
+    "opening": "2017-12-30",
+    "fact": "Выйти к ботаническому саду можно с наземной остановки западного трамвая.",
+    "source": "https://jtw.beijing.gov.cn/xxgk/xwfbh/201912/t20191209_1007565.html",
+    "openingNote": "Остановка открывалась под названием «Ботанический сад»."
+  },
+  "BV10968848": {
+    "opening": "2017-12-30",
+    "fact": "Западный трамвай заканчивает маршрут у парка на склоне Ароматных гор.",
+    "source": "https://jtgl.beijing.gov.cn/jgj/jgxx/94246/mtlj/447388/index.html"
+  },
+  "BV10420734": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Цзыцаоу» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420737": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Яньцунь» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420735": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Синчэн» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10881795": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Дашихэдун» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420736": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Магэчжуан» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420727": {
+    "opening": "2017-12-30",
+    "fact": "На станции «Жаоюэфу» есть платформы сбоку от путей и между ними.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420731": {
+    "opening": "2017-12-30",
+    "fact": "На эстакаде станции «Фаншаньчэнгуань» встречные поезда пользуются одной платформой.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10420733": {
+    "opening": "2017-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Фаншаньчэнгуань.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yanfang_Line"
+  },
+  "BV10011446": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Сунцзячжуан» и «Сяохунмэнь» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10012008": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Сяоцунь» и «Цзюгун» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10000335": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Цзюгун» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013453": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Ичжуанцяо» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013452": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Ичжуанвэньхуаюань» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013451": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Ваньюаньцзе» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10003511": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Жунцзиндунцзе» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013450": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Жунчандунцзе» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10007921": {
+    "opening": "2010-12-30",
+    "fact": "На станции «Тунцзинаньлу» есть платформы сбоку от путей и между ними.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013449": {
+    "opening": "2010-12-30",
+    "fact": "На эстакаде станции «Цзинхайлу» платформы находятся по краям путей.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013448": {
+    "opening": "2010-12-30",
+    "fact": "Между станциями «Цзинхайлу» и «Цыцюй» поезда останавливаются у общей платформы.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  },
+  "BV10013399": {
+    "opening": "2018-12-30",
+    "fact": "Здесь находится конечная, а ближайшая станция на этой линии — Цыцюй.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Beijing_Subway_stations#Yizhuang_Line"
+  }
+}

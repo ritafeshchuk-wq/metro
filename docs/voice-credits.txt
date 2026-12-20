@@ -1,0 +1,6 @@
+Русские рассказы о достопримечательностях, истории станций и русские названия станций Москвы:
+синтез речи Silero Models, голос xenia, v5.4 (https://github.com/snakers4/silero-models).
+Лицензия модели: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/). Записи синтезированы и
+подготовлены для личного, некоммерческого использования. Это не голосовые
+объявления транспортных операторов.

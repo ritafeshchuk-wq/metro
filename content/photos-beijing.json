@@ -1,0 +1,182 @@
+{
+  "forbidden": {
+    "file": "photos/forbidden.webp",
+    "author": "Peter K Burian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_2018._Forbidden_City.jpg",
+    "alt": "Зал Высшей гармонии в Запретном городе",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "tiananmen": {
+    "file": "photos/tiananmen.webp",
+    "author": "EditQ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_seen_from_the_Tiananmen.jpg",
+    "alt": "Площадь Тяньаньмэнь с высоты",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "heaven": {
+    "file": "photos/heaven.webp",
+    "author": "Saad Akhtar from New Delhi, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:TempleofHeaven-HallofPrayer.jpg",
+    "alt": "Храм Неба, павильон Молитвы об урожае",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "summer": {
+    "file": "photos/summer.webp",
+    "author": "storyvillegirl",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Summer_Palace_scene_1.jpg",
+    "alt": "Озеро Куньмин в парке Летнего дворца",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "bird": {
+    "file": "photos/bird.webp",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+    "alt": "Олимпийский стадион «Птичье гнездо»",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "beijing-zoo": {
+    "file": "photos/beijing-zoo.webp",
+    "author": "KQuhen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Zoo_front_gate_2011.jpg",
+    "alt": "Исторические ворота Пекинского зоопарка",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "lama": {
+    "file": "photos/lama.webp",
+    "author": "Balon Greyjoy",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20200109_Yonghe_Temple_gate.jpg",
+    "alt": "Южные ворота храма Юнхэгун",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "drum": {
+    "file": "photos/drum.webp",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Drum_Tower_and_Beijing_Bell_Tower_20160822.jpg",
+    "alt": "Барабанная и Колокольная башни Пекина",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "great-wall": {
+    "file": "photos/great-wall.webp",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+    "alt": "Великая Китайская стена на участке Бадалин",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "jingshan": {
+    "file": "photos/jingshan.webp",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jingshan_Park_Wanchun_Pavilion_%289869536083%29.jpg",
+    "alt": "Павильон Ваньчунь в парке Цзиншань",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "beihai": {
+    "file": "photos/beihai.webp",
+    "author": "pfctdayelise",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beihai_park_-_bridge_to_white_pagoda.JPG",
+    "alt": "Мост к Белой пагоде в парке Бэйхай",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "national-museum": {
+    "file": "photos/national-museum.webp",
+    "author": "そらみみ (Soramimi)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_China_from_Tiananmen_Square.jpg",
+    "alt": "Национальный музей Китая со стороны площади Тяньаньмэнь",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "ncpa": {
+    "file": "photos/ncpa.webp",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Centre_for_the_Performing_Arts-wide.jpg",
+    "alt": "Здание Национального центра исполнительских искусств",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "citic": {
+    "file": "photos/citic.webp",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:China_Zun_in_2020.jpg",
+    "alt": "Небоскрёб CITIC Tower, или China Zun",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "cctv": {
+    "file": "photos/cctv.webp",
+    "author": "Jakob Montrasio",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_CCTV_Headquarters.jpg",
+    "alt": "Здание штаб-квартиры CCTV",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "art798": {
+    "file": "photos/art798.webp",
+    "author": "Cory M. Grenier",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_District.jpg",
+    "alt": "Пекинский арт-квартал 798",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "qianmen": {
+    "file": "photos/qianmen.webp",
+    "author": "poeloq",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Qianmen_Street_1.jpg",
+    "alt": "Пешеходная улица Цяньмэнь",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "capital": {
+    "file": "photos/capital.webp",
+    "author": "PENG Yanan (Neo-Jay/鸟甲)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Capital_Museum_in_Beijing.jpg",
+    "alt": "Здание Столичного музея Пекина",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "wangfujing": {
+    "file": "photos/wangfujing.webp",
+    "author": "Anagoria",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-08-07_WangFuJing_Fu%C3%9Fg%C3%A4ngerzone_anagoria.jpg",
+    "alt": "Пешеходная улица Ванфуцзин",
+    "changes": "Уменьшено и преобразовано в WebP"
+  },
+  "hutong": {
+    "file": "photos/hutong.webp",
+    "author": "Anagoria",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-09-04_Beijing_Nanluoguxiang_anagoria_23.jpg",
+    "alt": "Хутун Наньлогусян",
+    "changes": "Уменьшено и преобразовано в WebP"
+  }
+}
