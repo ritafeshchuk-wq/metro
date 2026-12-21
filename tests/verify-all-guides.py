@@ -21,7 +21,7 @@ for city in ['moscow','new-york','beijing','seoul','london']:
             assert 0<=start<end and (path/file).is_file(),(city,k,file)
     for poi in p:
         if poi['id'] in extras:
-            assert poi['stations'] and poi['kind'] in ('park','stadium'),(city,poi['id'])
+            assert poi['stations'] and poi['kind'] in ('park','stadium','tower'),(city,poi['id'])
 
     ids={s[0] for s in m['stops']}
     assert ids==set(h) and all(0<len(h[id].get('fact',''))<750 for id in ids),(city,len(h),len(ids))

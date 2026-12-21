@@ -43,7 +43,8 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     airport:['Аэропорты',p=>p.kind==='airport'],
     city:['Москва-Сити',p=>p.id==='moscow-city'||p.local.startsWith('Москва-Сити')],
     sister:['7 высоток',p=>p.kind==='sister'],
-    tower:['Небоскрёбы',p=>p.kind==='tower'],
+    tower:['Высотки и башни',p=>p.kind==='tower'||p.kind==='sister'],
+    viewpoint:['Телебашни и смотровые',p=>p.subtype==='viewpoint'||p.id==='namsan-tower'],
     museum:['Музеи и театры',p=>p.kind==='museum']
   };
   const sets=make('div','','tour-groups');
@@ -177,7 +178,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
       clearStation();(isHelp(p)?helpButton:opening).focus({preventScroll:true});
     },'close');
     close.setAttribute('aria-label','Закрыть карточку места');
-    info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':isShop(p)?'ТОРГОВЫЙ ЦЕНТР':isExpo(p)?'ВЫСТАВОЧНАЯ ПЛОЩАДКА':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
+    info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':(p.subtype==='viewpoint'||p.id==='namsan-tower')?'СМОТРОВАЯ БАШНЯ':p.kind==='tower'||p.kind==='sister'?'ВЫСОТКА':isShop(p)?'ТОРГОВЫЙ ЦЕНТР':isExpo(p)?'ВЫСТАВОЧНАЯ ПЛОЩАДКА':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
       make('h2',p.name,'station-name'),make('p',p.local,'english'),close,
       make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+(p.mode==='DLR'?p.mode:p.mode.toLowerCase()),'tour-heading'));
     const opts=make('div','','tour-stations');

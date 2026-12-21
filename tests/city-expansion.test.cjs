@@ -25,8 +25,8 @@ for(const city of newCities)test(city+' has working station, place and guide loo
   assert.ok(m.stops.length>=({paris:320,istanbul:160,dubai:53}[city]));
   assert.equal(Object.keys(h).length,stops.size);
   assert.ok(Object.keys(m.tracks).length>1);
-  function cue(t,desc){
-    assert.ok(Array.isArray(t)&&t[0].startsWith('expansion-audio/')&&t[1]>=0&&t[2]>t[1],desc);
+  function cue(t,desc,isTower=false){
+    assert.ok(Array.isArray(t)&&(t[0].startsWith('expansion-audio/')||(isTower&&t[0].startsWith('tower-audio-')))&&t[1]>=0&&t[2]>t[1],desc);
     assert.ok(statSync(join(dir,t[0])).size>1000);
   }
   for(const [id,x,y,ru,local,lines] of m.stops){
@@ -48,7 +48,7 @@ for(const city of newCities)test(city+' has working station, place and guide loo
   for(const p of [...places,...help.places]){
     assert.ok(!pids.has(p.id)&&p.stations.every(id=>stops.has(id)),p.id);
     pids.add(p.id);
-    for(const l of locs)cue(pv[p.id]?.clips[l],p.id+' '+l);
+    for(const l of locs)cue(pv[p.id]?.clips[l],p.id+' '+l,p.kind==='tower');
   }
   assert.ok(Object.keys(d.stations).every(id=>stops.has(id)));
 });

@@ -61,7 +61,14 @@ def compile(city,wav,inp):
         flush()
         print(city,locale,len(required),'clips',serial+1,'files')
     js(dst/'guide-recordings.js','ATLAS_GUIDE_CLIPS',records)
-    js(dst/'park-voice-data.js','ATLAS_PARK_VOICE',places)
+    place_voices=dst/'park-voice-data.js'
+    if place_voices.exists():
+        prior=json.loads(place_voices.read_text().split('=',1)[1].strip().rstrip(';'))
+        for key,row in prior.items():
+            cues=row.get('clips',{})
+            if key not in places and cues and all(c[0].startswith('tower-audio-') for c in cues.values()):
+                places[key]=row
+    js(place_voices,'ATLAS_PARK_VOICE',places)
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--wav',required=True,type=Path)

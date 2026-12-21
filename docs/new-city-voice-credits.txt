@@ -37,3 +37,8 @@ https://www.data-baker.com/open_source_en.html (некоммерческое и�
 языки — Piper (fr_FR-siwis-medium, tr_TR-dfki-medium, ar_JO-kareem-medium);
 английская версия Дубая — Piper en_GB-alba-medium. Лицензии моделей:
 https://huggingface.co/rhasspy/piper-voices
+
+Высотки и башни: русский голос — Silero Xenia v5.4. Нью-Йорк и Сеул —
+Supertonic 3, Пекин — Matcha/DataBaker; Лондон, Париж, Стамбул и Дубай —
+те же локальные голоса Piper, что в карточках городов. Для каждой
+новой карточки записан отдельный рассказ на русском и языке города.

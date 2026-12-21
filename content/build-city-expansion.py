@@ -198,7 +198,18 @@ def compile_city(city,b,out):
     js(dest/'station-history-data.js','ATLAS_STATION_HISTORY',history)
     js(dest/'station-depth-data.js','ATLAS_STATION_DEPTH',{'stations':depth,'sources':depth_sources})
     js(dest/'short-guide-data.js','ATLAS_SHORT_GUIDE',sequences)
-    js(dest/'landmark-data.js','ATLAS_PLACES',landmarks)
+    # Tower catalogue is enriched with separately licensed pictures and rendered audio.
+    # Preserve these cards if regenerating an expansion city.
+    dst_land=dest/'landmark-data.js'
+    if dst_land.exists():
+        prior=json.loads(dst_land.read_text().split('=',1)[1].strip().rstrip(';'))
+        preserved={p['id']:p for p in prior if p.get('subtype') in ('tower','viewpoint')}
+        if city=='dubai':
+            preserved.update({p['id']:p for p in prior if p['id']=='al-yalayis' and '375' in p.get('hint','')})
+        matching={p['id'] for p in landmarks}
+        landmarks=[preserved.get(p['id'],p) for p in landmarks]
+        landmarks.extend(p for key,p in preserved.items() if key not in matching)
+    js(dst_land,'ATLAS_PLACES',landmarks)
     if help_places and helper.get('numbers'):js(dest/'help-data.js','ATLAS_HELP',helper)
     js(dest/'water-data.js','ATLAS_WATER',water)
     for loc,data in audio.items():
@@ -240,7 +251,7 @@ def shell(city,b,count,source):
     scope=f'<details class="city-scope"><summary>Что на схеме</summary><p>{esc(b["scope"])}</p></details>'
     foot=f'<footer><div>{count} линий метро · <a href="{esc(source)}" target="_blank" rel="noopener">данные сети</a>{scope}</div><a href="{esc(cfg["official"])}" target="_blank" rel="noopener">Официальная схема ↗</a></footer>'
     main=re.sub(r'<footer>.*?</footer>',lambda _:foot,main)
-    scripts=['data.js','expansion-config.js','landmark-data.js','photos-data.js','../../photo-card.js?v=2','../../landmarks.js?v=eight1','basemap-data.js','../../basemap.js?v=voice1','../../map-labels.js?v=1','water-data.js','../../water.js?v=eight1','../../map-buttons.js?v=water1','../../map-touch.js?v=1','station-history-data.js','guide-recordings.js','short-guide-data.js','../../atlas-guide.js?v=eight1','station-depth-data.js','../../station-depth.js?v=2','../../live-basemap.js?v=eight1','park-voice-data.js','help-data.js','../../park-voice.js?v=eight1','../../new-city-map.js?v=1']
+    scripts=['data.js','expansion-config.js','landmark-data.js','photos-data.js','../../photo-card.js?v=2','../../landmarks.js?v=towers3','basemap-data.js','../../basemap.js?v=voice1','../../map-labels.js?v=1','water-data.js','../../water.js?v=eight1','../../map-buttons.js?v=water1','../../map-touch.js?v=1','station-history-data.js','guide-recordings.js','short-guide-data.js','../../atlas-guide.js?v=eight1','station-depth-data.js','../../station-depth.js?v=2','../../live-basemap.js?v=eight1','park-voice-data.js','help-data.js','../../park-voice.js?v=eight1','../../new-city-map.js?v=1']
     optional={'basemap-data.js','photos-data.js','help-data.js'}
     markup=''.join(f'<script src="{x}"></script>' for x in scripts if x not in optional or (d/x).exists())
     (d/'index.html').write_text(head+header+main+markup+'</body></html>\n')

@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "one-world-trade-center",
+    "city": "new-york",
+    "name": "Башня Свободы",
+    "local": "One World Trade Center",
+    "lat": 40.713056,
+    "lon": -74.013333,
+    "stations": [
+      "138",
+      "E01"
+    ],
+    "url": "https://wtc.com/work-place/1wtc/",
+    "photos": [
+      "One World Trade Center (Freedom Tower).jpg"
+    ],
+    "hint": "На смотровую площадку One World Observatory отдельный вход со стороны Уэст-стрит. Мемориал находится рядом.",
+    "texts": {
+      "ru-RU": "Башня Свободы поднимается на тысячу семьсот семьдесят шесть футов, около пятисот сорока одного метра. Число напоминает о годе принятия Декларации независимости США.",
+      "en-US": "One World Trade Center rises to one thousand seven hundred seventy-six feet. The number recalls the year of the American Declaration of Independence."
+    },
+    "speak": {
+      "ru-RU": "Башня Свободы поднимается на тысячу семьсот семьдесят шесть футов, около пятисот сорока одного метра. Число напоминает о годе принятия Декларации независимости США.",
+      "en-US": "One World Trade Center rises to one thousand seven hundred seventy-six feet. The number recalls the year of the American Declaration of Independence."
+    },
+    "subtype": "tower",
+    "distance": {
+      "138": 170,
+      "E01": 300
+    }
+  },
+  {
+    "id": "woolworth-building",
+    "city": "new-york",
+    "name": "Вулворт-билдинг",
+    "local": "Woolworth Building",
+    "lat": 40.712222,
+    "lon": -74.008056,
+    "stations": [
+      "228",
+      "R24",
+      "A36"
+    ],
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/1273.pdf",
+    "photos": [
+      "The Woolworth Building.jpg"
+    ],
+    "hint": "Фасад удобно рассмотреть со стороны парка Сити-Холл.",
+    "texts": {
+      "ru-RU": "Когда Вулворт-билдинг достроили в тысяча девятьсот тринадцатом году, он был самым высоким зданием в мире. За готические украшения его прозвали собором торговли.",
+      "en-US": "When the Woolworth Building opened in nineteen thirteen, it was the tallest building in the world. Its Gothic details earned it the nickname Cathedral of Commerce."
+    },
+    "speak": {
+      "ru-RU": "Когда В+улворт-б+илдинг достроили в тысяча девятьсот тринадцатом году, он был самым высоким зданием в мире. За готические украшения его прозвали собором торговли.",
+      "en-US": "When the Woolworth Building opened in nineteen thirteen, it was the tallest building in the world. Its Gothic details earned it the nickname Cathedral of Commerce."
+    },
+    "subtype": "tower",
+    "distance": {
+      "228": 110,
+      "R24": 150,
+      "A36": 210
+    }
+  },
+  {
+    "id": "one-vanderbilt",
+    "city": "new-york",
+    "name": "Уан-Вандербилт",
+    "local": "One Vanderbilt · SUMMIT",
+    "lat": 40.753,
+    "lon": -73.9785,
+    "stations": [
+      "901",
+      "631",
+      "723"
+    ],
+    "url": "https://summitov.com/visit/",
+    "photos": [
+      "One Vanderbilt April 2023.jpg"
+    ],
+    "hint": "К смотровой площадке SUMMIT ведут указатели в переходе Гранд-Сентрал.",
+    "texts": {
+      "ru-RU": "Башня Уан-Вандербилт поднимается на четыреста двадцать семь метров рядом с вокзалом Гранд-Сентрал. На смотровой площадке зеркала отражают город сразу в нескольких направлениях.",
+      "en-US": "One Vanderbilt rises four hundred twenty-seven meters beside Grand Central Terminal. Mirrors in the SUMMIT observatory reflect the city in several directions."
+    },
+    "speak": {
+      "ru-RU": "Башня У+ан-В+андербилт поднимается на четыреста двадцать семь метров рядом с вокзалом Гранд-С+ентрал. На смотровой площадке зеркала отражают город сразу в нескольких направлениях.",
+      "en-US": "One Vanderbilt rises four hundred twenty-seven meters beside Grand Central Terminal. Mirrors in the SUMMIT observatory reflect the city in several directions."
+    },
+    "subtype": "tower",
+    "distance": {
+      "901": 60,
+      "631": 200,
+      "723": 270
+    }
+  },
+  {
+    "id": "central-park-tower",
+    "city": "new-york",
+    "name": "Сентрал-Парк-Тауэр",
+    "local": "Central Park Tower",
+    "lat": 40.7664,
+    "lon": -73.9809,
+    "stations": [
+      "R14",
+      "A24",
+      "125"
+    ],
+    "url": "https://extell.com/portfolio/central-park-tower",
+    "photos": [
+      "Central Park Tower at Dusk, May 2026.jpg"
+    ],
+    "hint": "Жилую башню осматривают с улицы.",
+    "texts": {
+      "ru-RU": "Сентрал-Парк-Тауэр — жилая башня высотой примерно четыреста семьдесят два метра. В её основании находится универмаг.",
+      "en-US": "Central Park Tower is a residential skyscraper about four hundred seventy-two meters tall. There is a department store at its base."
+    },
+    "speak": {
+      "ru-RU": "С+ентрал-Парк-Т+ауэр — жилая башня высотой примерно четыреста семьдесят два метра. В её основании находится универмаг.",
+      "en-US": "Central Park Tower is a residential skyscraper about four hundred seventy-two meters tall. There is a department store at its base."
+    },
+    "subtype": "tower",
+    "distance": {
+      "A24": 220,
+      "125": 220,
+      "R14": 190
+    }
+  },
+  {
+    "id": "steinway-tower",
+    "city": "new-york",
+    "name": "Башня Стейнвей",
+    "local": "Steinway Tower · 111 West 57th Street",
+    "lat": 40.7649,
+    "lon": -73.9775,
+    "stations": [
+      "B10",
+      "R14"
+    ],
+    "url": "https://www.shoparc.com/projects/111-west-57-street-2/",
+    "photos": [
+      "05 23 2022 Supertall Building 111 West 57th Street from Roof NYC.jpg"
+    ],
+    "hint": "Тонкий профиль жилой башни хорошо виден с 57-й улицы или из парка.",
+    "texts": {
+      "ru-RU": "Башня Стейнвей такая тонкая, что издалека похожа на карандаш. Её боковые стены украшены терракотой, обожжённой глиной.",
+      "en-US": "Steinway Tower is so slender that it can look like a pencil from afar. Its sides are clad with glazed terra-cotta."
+    },
+    "speak": {
+      "ru-RU": "Башня Ст+ейнвей такая тонкая, что издалека похожа на карандаш. Её боковые стены украшены терракотой, обожжённой глиной.",
+      "en-US": "Steinway Tower is so slender that it can look like a pencil from afar. Its sides are clad with glazed terra-cotta."
+    },
+    "subtype": "tower",
+    "distance": {
+      "B10": 100,
+      "R14": 270
+    }
+  },
+  {
+    "id": "432-park-avenue",
+    "city": "new-york",
+    "name": "432 Парк-авеню",
+    "local": "432 Park Avenue",
+    "lat": 40.761667,
+    "lon": -73.971944,
+    "stations": [
+      "F12",
+      "629",
+      "R11"
+    ],
+    "url": "https://www.vinoly.com/works/432-park-avenue/",
+    "photos": [
+      "432 Park Avenue, NY (cropped)2.jpg"
+    ],
+    "hint": "Это жилой небоскрёб. Для осмотра с улицы ориентир — Парк-авеню и 57-я улица.",
+    "texts": {
+      "ru-RU": "Башню на Парк-авеню, четыреста тридцать два, легко узнать по ровной сетке квадратных окон. Архитектор предложил повторить в фасаде прямоугольную сетку улиц Манхэттена.",
+      "en-US": "The tower at four thirty-two Park Avenue is easy to spot by its repeated square windows, a design that echoes Manhattan's street grid."
+    },
+    "speak": {
+      "ru-RU": "Башню на Парк-+авеню, четыреста тридцать два, легко узнать по ровной сетке квадратных окон. Архитектор предложил повторить в фасаде прямоугольную сетку улиц Манх+эттена.",
+      "en-US": "The tower at four thirty-two Park Avenue is easy to spot by its repeated square windows, a design that echoes Manhattan's street grid."
+    },
+    "subtype": "tower",
+    "distance": {
+      "F12": 320,
+      "629": 350,
+      "R11": 410
+    }
+  },
+  {
+    "id": "30-hudson-yards",
+    "city": "new-york",
+    "name": "30 Хадсон-Ярдс",
+    "local": "30 Hudson Yards · Edge",
+    "lat": 40.7541,
+    "lon": -74.0008,
+    "stations": [
+      "726"
+    ],
+    "url": "https://www.edgenyc.com/visit/",
+    "photos": [
+      "Hudson Yards from Hudson Commons (95131p) (30 Hudson Yards).jpg"
+    ],
+    "hint": "Линия 7 до 34 St–Hudson Yards. Для Edge следуйте указателям внутри торгового комплекса.",
+    "texts": {
+      "ru-RU": "У башни Хадсон-Ярдс на сотом этаже из стены выступает площадка Эдж. Часть пола сделана из стекла, и через него видно улицы внизу.",
+      "en-US": "On the hundredth floor of Thirty Hudson Yards, the Edge deck projects from the tower. Part of the floor is glass, so visitors can look straight down at the streets below."
+    },
+    "speak": {
+      "ru-RU": "У башни Х+адсон-Ярдс на сотом этаже из стены выступает площадка Эдж. Часть пола сделана из стекла, и через него видно улицы внизу.",
+      "en-US": "On the hundredth floor of Thirty Hudson Yards, the Edge deck projects from the tower. Part of the floor is glass, so visitors can look straight down at the streets below."
+    },
+    "subtype": "tower",
+    "distance": {
+      "726": 220
+    }
+  },
+  {
+    "id": "70-pine-street",
+    "city": "new-york",
+    "name": "70 Пайн-стрит",
+    "local": "70 Pine Street · Cities Service Building",
+    "lat": 40.706389,
+    "lon": -74.0075,
+    "stations": [
+      "230",
+      "419"
+    ],
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/2441.pdf",
+    "photos": [
+      "American International Building3 (cropped).JPG"
+    ],
+    "hint": "Ориентир на улице — угловая башня между Сидар-стрит и Пайн-стрит.",
+    "texts": {
+      "ru-RU": "У башни на Пайн-стрит есть ступенчатая верхушка и крыша-пирамида. Это пример ар-деко: здание становится всё уже, когда поднимается к шпилю.",
+      "en-US": "Seventy Pine Street is an Art Deco tower. Look up to see how its upper floors step back toward a pyramid-shaped roof and spire."
+    },
+    "speak": {
+      "ru-RU": "У башни на Пайн-стрит есть ступенчатая верхушка и крыша-пирамида. Это пример ар-дек+о: здание становится всё уже, когда поднимается к шпилю.",
+      "en-US": "Seventy Pine Street is an Art Deco tower. Look up to see how its upper floors step back toward a pyramid-shaped roof and spire."
+    },
+    "subtype": "tower",
+    "distance": {
+      "230": 140,
+      "419": 390
+    }
+  },
+  {
+    "id": "40-wall-street",
+    "city": "new-york",
+    "name": "40 Уолл-стрит",
+    "local": "40 Wall Street · Bank of Manhattan Trust Building",
+    "lat": 40.7069,
+    "lon": -74.0097,
+    "stations": [
+      "230",
+      "M23",
+      "419"
+    ],
+    "url": "https://a856-centre360.nyc.gov/LandmarkHunt",
+    "photos": [
+      "40 Wall Street.jpg"
+    ],
+    "hint": "Это не здание фондовой биржи: башня стоит между Нассо-стрит и Уильям-стрит.",
+    "texts": {
+      "ru-RU": "Небоскрёб на Уолл-стрит, сорок, можно узнать по зелёной верхушке. Чтобы увидеть её целиком, лучше отойти подальше от основания башни.",
+      "en-US": "The skyscraper at Forty Wall Street is recognizable by its green spire. It is easier to see the whole crown if you step back from the building."
+    },
+    "speak": {
+      "ru-RU": "Небоскрёб на Уолл-стрит, сорок, можно узнать по зелёной верхушке. Чтобы увидеть её целиком, лучше отойти подальше от основания башни.",
+      "en-US": "The skyscraper at Forty Wall Street is recognizable by its green spire. It is easier to see the whole crown if you step back from the building."
+    },
+    "subtype": "tower",
+    "distance": {
+      "419": 200,
+      "230": 50,
+      "M23": 120
+    }
+  },
+  {
+    "id": "brooklyn-tower",
+    "city": "new-york",
+    "name": "Бруклин-Тауэр",
+    "local": "The Brooklyn Tower · 9 DeKalb Avenue",
+    "lat": 40.690556,
+    "lon": -73.982222,
+    "stations": [
+      "R30",
+      "233"
+    ],
+    "url": "https://www.shoparc.com/projects/9-dekalb/",
+    "photos": [
+      "Brooklyn Tower (55268723550).jpg"
+    ],
+    "hint": "Выходите на DeKalb Av в Бруклине. Башня жилая; ориентир с улицы — Флэтбуш-авеню и Фултон-стрит.",
+    "texts": {
+      "ru-RU": "Бруклин-Тауэр вырос рядом со старым зданием сберегательного банка. Башня тёмная и ребристая, а у её основания сохранилось светлое историческое здание.",
+      "en-US": "The Brooklyn Tower rises beside the historic Dime Savings Bank. The skyscraper's dark ribs contrast with the pale stone of its landmark neighbor."
+    },
+    "speak": {
+      "ru-RU": "Бр+уклин-Т+ауэр вырос рядом со старым зданием сберегательного банка. Башня тёмная и ребристая, а у её основания сохранилось светлое историческое здание.",
+      "en-US": "The Brooklyn Tower rises beside the historic Dime Savings Bank. The skyscraper's dark ribs contrast with the pale stone of its landmark neighbor."
+    },
+    "subtype": "tower",
+    "distance": {
+      "R30": 40,
+      "233": 240
+    }
+  },
+  {
+    "id": "london-shard",
+    "city": "london",
+    "name": "Шард",
+    "local": "The Shard",
+    "lat": 51.5045,
+    "lon": -0.0865,
+    "stations": [
+      "940GZZLULNB"
+    ],
+    "url": "https://www.the-shard.com/about/",
+    "photos": [
+      "The Shard London 22.jpg"
+    ],
+    "hint": "На площадку ведёт отдельный вход; ориентир — London Bridge и Joiner Street.",
+    "texts": {
+      "ru-RU": "Стеклянный небоскрёб у Лондонского моста напоминает осколок, направленный вверх. Его спроектировал Ренцо Пьяно. На верхних этажах есть смотровая площадка.",
+      "en-GB": "This glass skyscraper by London Bridge looks like a shard of glass pointing into the sky. Renzo Piano designed it. There is a viewing gallery on the upper floors."
+    },
+    "speak": {
+      "ru-RU": "Стеклянный небоскрёб у Лондонского моста напоминает осколок, направленный вверх. Его спроектировал Р+енцо Пь+яно. На верхних этажах есть смотровая площадка.",
+      "en-GB": "This glass skyscraper by London Bridge looks like a shard of glass pointing into the sky. Renzo Piano designed it. There is a viewing gallery on the upper floors."
+    },
+    "subtype": "tower",
+    "distance": {
+      "940GZZLULNB": 210
+    }
+  },
+  {
+    "id": "london-bishopsgate22",
+    "city": "london",
+    "name": "Башня 22 Бишопсгейт",
+    "local": "22 Bishopsgate",
+    "lat": 51.5145,
+    "lon": -0.0829,
+    "stations": [
+      "940GZZLULVT",
+      "940GZZLUBNK"
+    ],
+    "url": "https://22bishopsgate.com/horizon-22",
+    "photos": [
+      "22 Bishopsgate, June 2022 03.jpg"
+    ],
+    "hint": "",
+    "texts": {
+      "ru-RU": "Этот офисный небоскрёб возвышается над лондонским Сити. На пятьдесят восьмом этаже работает смотровая площадка Хорайзон двадцать два.",
+      "en-GB": "This office skyscraper rises above the City of London. Its Horizon Twenty-Two viewing gallery is on level fifty-eight."
+    },
+    "speak": {
+      "ru-RU": "Этот офисный небоскрёб возвышается над лондонским С+ити. На пятьдесят восьмом этаже работает смотровая площадка Хор+айзон двадцать два.",
+      "en-GB": "This office skyscraper rises above the City of London. Its Horizon Twenty-Two viewing gallery is on level fifty-eight."
+    },
+    "subtype": "tower",
+    "short": "22 Бишопсгейт",
+    "distance": {
+      "940GZZLUBNK": 430,
+      "940GZZLULVT": 320
+    }
+  },
+  {
+    "id": "london-gherkin",
+    "city": "london",
+    "name": "Геркин",
+    "local": "The Gherkin · 30 St Mary Axe",
+    "lat": 51.51449,
+    "lon": -0.08029,
+    "stations": [
+      "940GZZLUALD",
+      "940GZZLULVT"
+    ],
+    "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/architecture",
+    "photos": [
+      "The Gherkin, 30 St Mary Axe.jpg"
+    ],
+    "hint": "Эту башню удобно рассмотреть с улицы.",
+    "texts": {
+      "ru-RU": "Лондонцы прозвали этот офисный небоскрёб огурцом. Закруглённую башню с диагональными полосами из стекла спроектировало бюро Нормана Фостера.",
+      "en-GB": "Londoners nicknamed this office skyscraper the Gherkin. Norman Foster’s practice designed its rounded shape and diagonal bands of glass."
+    },
+    "speak": {
+      "ru-RU": "Лондонцы прозвали этот офисный небоскрёб огурцом. Закруглённую башню с диагональными полосами из стекла спроектировало бюро Н+ормана Ф+остера.",
+      "en-GB": "Londoners nicknamed this office skyscraper the Gherkin. Norman Foster’s practice designed its rounded shape and diagonal bands of glass."
+    },
+    "subtype": "tower",
+    "distance": {
+      "940GZZLUALD": 320,
+      "940GZZLULVT": 380
+    }
+  },
+  {
+    "id": "london-sky-garden",
+    "city": "london",
+    "name": "Скай-Гарден",
+    "local": "20 Fenchurch Street · Sky Garden",
+    "lat": 51.5112,
+    "lon": -0.08353,
+    "stations": [
+      "940GZZLUMMT"
+    ],
+    "url": "https://skygarden.london/",
+    "photos": [
+      "20 Fenchurch Street from 22 Bishopsgate.jpg"
+    ],
+    "hint": "Условия посещения сада и доступность билетов проверяйте на сайте Sky Garden.",
+    "texts": {
+      "ru-RU": "Башню на Фенчерч-стрит прозвали рацией: верх у неё шире основания. Наверху находится Скай-Гарден, зимний сад со смотровой площадкой.",
+      "en-GB": "This tower on Fenchurch Street is nicknamed the Walkie Talkie because it widens towards the top. Sky Garden is the indoor garden and viewpoint high above the street."
+    },
+    "speak": {
+      "ru-RU": "Башню на Ф+енчерч-стрит прозвали рацией: верх у неё шире основания. Наверху находится Скай-Г+арден, зимний сад со смотровой площадкой.",
+      "en-GB": "This tower on Fenchurch Street is nicknamed the Walkie Talkie because it widens towards the top. Sky Garden is the indoor garden and viewpoint high above the street."
+    },
+    "subtype": "tower",
+    "distance": {
+      "940GZZLUMMT": 180
+    }
+  },
+  {
+    "id": "london-one-canada-square",
+    "city": "london",
+    "name": "Уан Канада-сквер",
+    "local": "One Canada Square",
+    "lat": 51.505,
+    "lon": -0.02,
+    "stations": [
+      "940GZZLUCYF"
+    ],
+    "url": "https://canarywharf.com/",
+    "photos": [
+      "One Canada Square - Canary Wharf.jpg",
+      "One Canada Square, Canary Wharf in London.jpg"
+    ],
+    "hint": "Ориентир — станция Canary Wharf линии Jubilee. Башню можно осмотреть с улицы.",
+    "texts": {
+      "ru-RU": "Офисная башня с крышей в форме пирамиды стала символом делового района Кэнэри-Уорф. Здание открылось в тысяча девятьсот девяносто первом году.",
+      "en-GB": "This office tower with a pyramid roof is a landmark of Canary Wharf. It opened in nineteen ninety-one."
+    },
+    "speak": {
+      "ru-RU": "Офисная башня с крышей в форме пирамиды стала символом делового района Кэн+эри-Уорф. Здание открылось в тысяча девятьсот девяносто первом году.",
+      "en-GB": "This office tower with a pyramid roof is a landmark of Canary Wharf. It opened in nineteen ninety-one."
+    },
+    "subtype": "tower",
+    "distance": {
+      "940GZZLUCYF": 210
+    }
+  },
+  {
+    "id": "paris-tour-montparnasse",
+    "city": "paris",
+    "name": "Башня Монпарнас",
+    "local": "Tour Montparnasse",
+    "lat": 48.84211,
+    "lon": 2.32194,
+    "stations": [
+      "IDFM:71139"
+    ],
+    "url": "https://www.paris.fr/pages/la-tour-montparnasse-fete-ses-50-ans-24034",
+    "photos": [
+      "Paris Tour Eiffel Blick von der 3. Ebene auf Montparnasse.jpg",
+      "Vue Tour Montparnasse depuis Basilique Sacré Cœur Montmartre Paris 4.jpg"
+    ],
+    "hint": "Ориентир от метро — выход к вокзалу Монпарнас; перед визитом уточните доступ на площадку.",
+    "texts": {
+      "ru-RU": "Башня Монпарнас высотой двести десять метров заметно выделяется над крышами центрального Парижа. Она открылась в тысяча девятьсот семьдесят третьем году.",
+      "fr-FR": "La tour Montparnasse, haute de deux cent dix mètres, domine les toits du centre de Paris. Elle a été inaugurée en mille neuf cent soixante-treize."
+    },
+    "speak": {
+      "ru-RU": "Башня Монпарн+ас высотой двести десять метров заметно выделяется над крышами центрального Парижа. Она открылась в тысяча девятьсот семьдесят третьем году.",
+      "fr-FR": "La tour Montparnasse, haute de deux cent dix mètres, domine les toits du centre de Paris. Elle a été inaugurée en mille neuf cent soixante-treize."
+    },
+    "subtype": "tower",
+    "distance": {
+      "IDFM:71139": 250
+    }
+  },
+  {
+    "id": "paris-tour-first",
+    "city": "paris",
+    "name": "Башня Фёрст",
+    "local": "Tour First",
+    "lat": 48.8889,
+    "lon": 2.2517,
+    "stations": [
+      "IDFM:71485"
+    ],
+    "url": "https://www.parisladefense.com/en/practical-informations/directions/pedestrian",
+    "photos": [
+      "La Défense depuis l’Arc de Triomphe Janvier 2023.jpg",
+      "La Défense depuis l'Arc de Triomphe Janvier 2023.jpg"
+    ],
+    "hint": "Это Ла-Дефанс, а не центр Парижа. Башню осматривают снаружи.",
+    "texts": {
+      "ru-RU": "Башня Фёрст высотой двести тридцать один метр стоит в деловом квартале Ла-Дефанс. Это офисный небоскрёб к западу от Парижа.",
+      "fr-FR": "La tour First mesure deux cent trente et un mètres. Cette tour de bureaux se trouve dans le quartier d’affaires de La Défense, à l’ouest de Paris."
+    },
+    "speak": {
+      "ru-RU": "Башня Фёрст высотой двести тридцать один метр стоит в деловом квартале Ла-Деф+анс. Это офисный небоскрёб к западу от Парижа.",
+      "fr-FR": "La tour First mesure deux cent trente et un mètres. Cette tour de bureaux se trouve dans le quartier d’affaires de La Défense, à l’ouest de Paris."
+    },
+    "subtype": "tower",
+    "photoAlt": "Башня Фёрст в панораме района Ла-Дефанс",
+    "distance": {
+      "IDFM:71485": 190
+    }
+  },
+  {
+    "id": "ist-sapphire-tower",
+    "city": "istanbul",
+    "name": "Сапфир Стамбула",
+    "local": "İstanbul Sapphire",
+    "lat": 41.085,
+    "lon": 29.00583,
+    "stations": [
+      "ist-7725394063"
+    ],
+    "url": "https://sapphireskydeck.com/en/observation-deck/",
+    "photos": [
+      "Istanbul Sapphire 2024.jpg"
+    ],
+    "hint": "Выходите на станции 4. Levent линии M2.",
+    "texts": {
+      "ru-RU": "Сапфир возвышается над деловым районом Левент. К смотровой площадке можно попасть через комплекс, соединённый со станцией Четвёртый Левент.",
+      "tr-TR": "İstanbul Sapphire, Levent iş bölgesinin üzerinde yükselir. Seyir terasının bulunduğu komplekse Dördüncü Levent metro istasyonundan doğrudan ulaşılabilir."
+    },
+    "speak": {
+      "ru-RU": "Сапф+ир возвышается над деловым районом Лев+ент. К смотровой площадке можно попасть через комплекс, соединённый со станцией Четвёртый Левент.",
+      "tr-TR": "İstanbul Sapphire, Levent iş bölgesinin üzerinde yükselir. Seyir terasının bulunduğu komplekse Dördüncü Levent metro istasyonundan doğrudan ulaşılabilir."
+    },
+    "subtype": "tower",
+    "distance": {
+      "ist-7725394063": 170
+    }
+  },
+  {
+    "id": "ist-camlica-tower",
+    "city": "istanbul",
+    "name": "Телебашня Чамлыджа",
+    "local": "Çamlıca Kulesi",
+    "lat": 41.01644,
+    "lon": 29.06547,
+    "stations": [
+      "ist-5286349759"
+    ],
+    "url": "https://camlicakule.istanbul/en/ticket/observation-deck",
+    "photos": [
+      "Camlica Tower.jpg"
+    ],
+    "hint": "От станции Kısıklı линии M5 путь идёт в гору.",
+    "texts": {
+      "ru-RU": "Чамлыджа — телебашня со смотровыми площадками, а не офисный небоскрёб. Она стоит на холме в азиатской части Стамбула.",
+      "tr-TR": "Çamlıca Kulesi bir ofis gökdeleni değil, seyir terasları olan bir televizyon ve radyo kulesidir. İstanbul’un Anadolu yakasında bir tepenin üzerindedir."
+    },
+    "speak": {
+      "ru-RU": "Чамлыдж+а — телебашня со смотровыми площадками, а не офисный небоскрёб. Она стоит на холме в азиатской части Стамбула.",
+      "tr-TR": "Çamlıca Kulesi bir ofis gökdeleni değil, seyir terasları olan bir televizyon ve radyo kulesidir. İstanbul’un Anadolu yakasında bir tepenin üzerindedir."
+    },
+    "subtype": "viewpoint",
+    "distance": {
+      "ist-5286349759": 700
+    }
+  },
+  {
+    "id": "burj-al-arab",
+    "city": "dubai",
+    "name": "Бурдж-эль-Араб",
+    "local": "برج العرب · Burj Al Arab",
+    "lat": 25.141389,
+    "lon": 55.185278,
+    "stations": [
+      "R32"
+    ],
+    "url": "https://www.visitdubai.com/en/places-to-visit/burj-al-arab",
+    "photos": [
+      "Dubai in January 2025 11.jpg",
+      "Burj Al Arab on the Beach (3250823544).jpg",
+      "Madinat Jumeirah-Dubai3303.JPG",
+      "Burj Al Arab, Dubai.jpg"
+    ],
+    "hint": "От метро Mall of the Emirates удобнее продолжить на такси. Башня стоит на острове; условия входа уточняйте у отеля.",
+    "texts": {
+      "ru-RU": "Этот отель похож на парус. Он стоит на собственном острове и поднимается на триста двадцать один метр.",
+      "ar-AE": "يشبه هذا الفندق شراعًا. ويقع على جزيرة خاصة، ويبلغ ارتفاعه ثلاثمئة وواحدًا وعشرين مترًا.",
+      "en-GB": "This hotel looks like a sail. It stands on its own island and rises three hundred and twenty-one metres."
+    },
+    "speak": {
+      "ru-RU": "Этот отель похож на парус. Он стоит на собственном острове и поднимается на триста двадцать один метр.",
+      "ar-AE": "يشبه هذا الفندق شراعًا. ويقع على جزيرة خاصة، ويبلغ ارتفاعه ثلاثمئة وواحدًا وعشرين مترًا.",
+      "en-GB": "This hotel looks like a sail. It stands on its own island and rises three hundred and twenty-one metres."
+    },
+    "subtype": "tower",
+    "mode": "Такси"
+  },
+  {
+    "id": "emirates-towers-landmark",
+    "city": "dubai",
+    "name": "Башни Эмирейтс",
+    "local": "أبراج الإمارات · Emirates Towers",
+    "lat": 25.217222,
+    "lon": 55.283056,
+    "stations": [
+      "R23"
+    ],
+    "url": "https://mediahub.jumeirah.com/reaching-for-the-sky/?lang=eng",
+    "photos": [
+      "Emirates Towers in Dubai at dawn.jpg",
+      "Emirates Towers (4128598985).jpg"
+    ],
+    "hint": "Выходите на станции Emirates Towers. В комплексе две отдельные башни.",
+    "texts": {
+      "ru-RU": "Башни Эмирейтс открылись в двухтысячном году. Их спроектировала архитектор Хейзел Вонг. Треугольные фасады напоминают паруса.",
+      "ar-AE": "افتُتح برجا الإمارات عام ألفين. صممتهما المعمارية هازل وونغ، وتوحي واجهاتهما المثلثة بأشرعة السفن.",
+      "en-GB": "Emirates Towers opened in the year two thousand. Architect Hazel Wong designed the pair, with triangular façades that recall sails."
+    },
+    "speak": {
+      "ru-RU": "Башни Эм+ирейтс открылись в двухтысячном году. Их спроектировала архитектор Хейзел Вонг. Треугольные фасады напоминают паруса.",
+      "ar-AE": "افتُتح برجا الإمارات عام ألفين. صممتهما المعمارية هازل وونغ، وتوحي واجهاتهما المثلثة بأشرعة السفن.",
+      "en-GB": "Emirates Towers opened in the year two thousand. Architect Hazel Wong designed the pair, with triangular façades that recall sails."
+    },
+    "subtype": "tower",
+    "distance": {
+      "R23": 330
+    }
+  },
+  {
+    "id": "cayan-tower",
+    "city": "dubai",
+    "name": "Башня Кайан",
+    "local": "برج كيان · Cayan Tower",
+    "lat": 25.086889,
+    "lon": 55.145247,
+    "stations": [
+      "R36"
+    ],
+    "url": "https://www.som.com/projects/cayan-tower/",
+    "photos": [
+      "The Tallest Block (29839279175).jpg",
+      "Dubai Marina Skyline.jpg"
+    ],
+    "hint": "Башню хорошо видно с набережной Дубай Марина. Это жилое здание.",
+    "texts": {
+      "ru-RU": "Каждый этаж этой башни чуть повёрнут относительно предыдущего. В итоге её верх развёрнут на девяносто градусов по отношению к основанию.",
+      "ar-AE": "يدور كل طابق قليلًا بالنسبة إلى الطابق الذي تحته. ومن القاعدة إلى القمة، يلتف البرج تسعين درجة.",
+      "en-GB": "Each floor turns a little compared with the one below. From bottom to top, Cayan Tower twists through ninety degrees."
+    },
+    "speak": {
+      "ru-RU": "Каждый этаж этой башни чуть повёрнут относительно предыдущего. В итоге её верх развёрнут на девяносто градусов по отношению к основанию.",
+      "ar-AE": "يدور كل طابق قليلًا بالنسبة إلى الطابق الذي تحته. ومن القاعدة إلى القمة، يلتف البرج تسعين درجة.",
+      "en-GB": "Each floor turns a little compared with the one below. From bottom to top, Cayan Tower twists through ninety degrees."
+    },
+    "subtype": "tower",
+    "photoAlt": "Изогнутая башня Кайан справа на панораме Дубай-Марины",
+    "distance": {
+      "R36": 790
+    }
+  },
+  {
+    "id": "princess-tower",
+    "city": "dubai",
+    "name": "Принсесс-Тауэр",
+    "local": "برج الأميرة · Princess Tower",
+    "lat": 25.088625,
+    "lon": 55.146858,
+    "stations": [
+      "R36"
+    ],
+    "url": "https://www.skyscrapercenter.com/building/id/206",
+    "photos": [
+      "Dubai Marina Skyline.jpg",
+      "The Tallest Block (29839279175).jpg"
+    ],
+    "hint": "Жилая башня; купол лучше рассматривать издалека, с набережной.",
+    "texts": {
+      "ru-RU": "Это жилая башня в районе Дубай Марина. Её высота — четыреста четырнадцать метров. На вершине легко заметить купол, похожий на корону.",
+      "ar-AE": "هذا برج سكني في دبي مارينا. يبلغ ارتفاعه أربعمئة وأربعة عشر مترًا، وتعلوه قبة تشبه التاج.",
+      "en-GB": "This residential tower in Dubai Marina rises four hundred and fourteen metres. Look for its crown-like dome."
+    },
+    "speak": {
+      "ru-RU": "Это жилая башня в районе Дубай Мар+ина. Её высота — четыреста четырнадцать метров. На вершине легко заметить купол, похожий на корону.",
+      "ar-AE": "هذا برج سكني في دبي مارينا. يبلغ ارتفاعه أربعمئة وأربعة عشر مترًا، وتعلوه قبة تشبه التاج.",
+      "en-GB": "This residential tower in Dubai Marina rises four hundred and fourteen metres. Look for its crown-like dome."
+    },
+    "subtype": "tower",
+    "photoAlt": "Небоскрёбы Дубай-Марины",
+    "distance": {
+      "R36": 930
+    }
+  },
+  {
+    "id": "almas-tower",
+    "city": "dubai",
+    "name": "Башня Алмас",
+    "local": "برج الماس · Almas Tower",
+    "lat": 25.0689,
+    "lon": 55.1412,
+    "stations": [
+      "R37"
+    ],
+    "url": "https://dmcc.ae/ecosystems/diamonds",
+    "photos": [
+      "Aerial View of Jumeirah Lakes Towers.jpg"
+    ],
+    "hint": "От станции DMCC идите в район Jumeirah Lakes Towers. Башня офисная.",
+    "texts": {
+      "ru-RU": "В башне Алмас работает Дубайская алмазная биржа. Её построили специально для торговли драгоценными камнями.",
+      "ar-AE": "يضم برج الماس بورصة دبي للألماس. وشُيّد البرج خصيصًا لخدمة تجارة الأحجار الكريمة.",
+      "en-GB": "Almas Tower houses the Dubai Diamond Exchange. The building was designed to support the trade in diamonds and other precious stones."
+    },
+    "speak": {
+      "ru-RU": "В башне Алм+ас работает Дубайская алмазная биржа. Её построили специально для торговли драгоценными камнями.",
+      "ar-AE": "يضم برج الماس بورصة دبي للألماس. وشُيّد البرج خصيصًا لخدمة تجارة الأحجار الكريمة.",
+      "en-GB": "Almas Tower houses the Dubai Diamond Exchange. The building was designed to support the trade in diamonds and other precious stones."
+    },
+    "subtype": "tower",
+    "photoAlt": "Башня Алмас в панораме района Джумейра-Лейкс-Тауэрс",
+    "distance": {
+      "R37": 340
+    }
+  },
+  {
+    "id": "marina-101",
+    "city": "dubai",
+    "name": "Марина 101",
+    "local": "مارينا ١٠١ · Marina 101",
+    "lat": 25.088981,
+    "lon": 55.148631,
+    "stations": [
+      "R35",
+      "R36"
+    ],
+    "url": "https://www.skyscrapercenter.com/building/marina-101/207",
+    "photos": [
+      "Dubai Marina 04 (cropped 2).jpg",
+      "Dubai Marina Skyline.jpg"
+    ],
+    "hint": "Высотку можно рассмотреть снаружи, на стороне Дубай Марина.",
+    "texts": {
+      "ru-RU": "Высота башни — четыреста двадцать пять метров. Число в названии подсказывает, сколько в ней этажей над землёй: сто один.",
+      "ar-AE": "يبلغ ارتفاع مارينا مئة وواحد أربعمئة وخمسة وعشرين مترًا. ويشير اسم البرج إلى عدد طوابقه فوق الأرض: مئة وطابق واحد.",
+      "en-GB": "Marina one-oh-one rises four hundred and twenty-five metres. Its name gives away the number of floors above ground: one hundred and one."
+    },
+    "speak": {
+      "ru-RU": "Высота башни — четыреста двадцать пять метров. Число в названии подсказывает, сколько в ней этажей над землёй: сто один.",
+      "ar-AE": "يبلغ ارتفاع مارينا مئة وواحد أربعمئة وخمسة وعشرين مترًا. ويشير اسم البرج إلى عدد طوابقه فوق الأرض: مئة وطابق واحد.",
+      "en-GB": "Marina one-oh-one rises four hundred and twenty-five metres. Its name gives away the number of floors above ground: one hundred and one."
+    },
+    "subtype": "tower",
+    "distance": {
+      "R35": 940,
+      "R36": 970
+    }
+  },
+  {
+    "id": "seoul-parc1",
+    "city": "seoul",
+    "name": "Башни Парк-Уан",
+    "local": "파크원 타워",
+    "lat": 37.52609444,
+    "lon": 126.92819722,
+    "stations": [
+      "SK2527"
+    ],
+    "url": "https://www.parc1.com/en/about/about.asp",
+    "photos": [
+      "Park1 Seoul from yeouido park.jpg"
+    ],
+    "hint": "У станции Ёыйдо ищите подземный переход к IFC и The Hyundai Seoul.",
+    "texts": {
+      "ru-RU": "У башен Парк-Уан внешние опоры выкрашены в красный цвет. К комплексу можно пройти под землёй от станции Ёыйдо через торговый центр Ай-Эф-Си.",
+      "ko-KR": "여의도의 파크원 타워는 건물 바깥쪽에 있는 붉은 기둥이 특징입니다. 여의도역에서 아이에프씨 몰을 거쳐 지하로 갈 수 있습니다."
+    },
+    "speak": {
+      "ru-RU": "У башен Парк-У+ан внешние опоры выкрашены в красный цвет. К комплексу можно пройти под землёй от станции Ёыйд+о через торговый центр Ай-Эф-Си.",
+      "ko-KR": "여의도의 파크원 타워는 건물 바깥쪽에 있는 붉은 기둥이 특징입니다. 여의도역에서 아이에프씨 몰을 거쳐 지하로 갈 수 있습니다."
+    },
+    "subtype": "tower",
+    "distance": {
+      "SK2527": 590
+    }
+  },
+  {
+    "id": "seoul-three-ifc",
+    "city": "seoul",
+    "name": "Башня Три Ай-Эф-Си",
+    "local": "쓰리 아이에프씨 · Three IFC",
+    "lat": 37.52498,
+    "lon": 126.92585,
+    "stations": [
+      "SK2527"
+    ],
+    "url": "https://www.ifcseoul.com/ko/IS_02_01.asp",
+    "photos": [
+      "IFC Seoul 3.jpg"
+    ],
+    "hint": "Торговый центр IFC уже отмечен на карте отдельно.",
+    "texts": {
+      "ru-RU": "Три Ай-Эф-Си высотой двести восемьдесят четыре метра — самая высокая из трёх офисных башен финансового центра Сеула. Торговый центр находится под землёй.",
+      "ko-KR": "쓰리 아이에프씨는 이백팔십사 미터로 서울국제금융센터의 세 오피스 타워 중 가장 높습니다. 쇼핑몰은 지하에 있습니다."
+    },
+    "speak": {
+      "ru-RU": "Три Ай-Эф-Си высотой двести восемьдесят четыре метра — самая высокая из трёх офисных башен финансового центра Сеула. Торговый центр находится под землёй.",
+      "ko-KR": "쓰리 아이에프씨는 이백팔십사 미터로 서울국제금융센터의 세 오피스 타워 중 가장 높습니다. 쇼핑몰은 지하에 있습니다."
+    },
+    "subtype": "tower",
+    "distance": {
+      "SK2527": 380
+    }
+  },
+  {
+    "id": "seoul-63-building",
+    "city": "seoul",
+    "name": "Здание 63",
+    "local": "63빌딩 · 63스퀘어",
+    "lat": 37.51972222,
+    "lon": 126.94,
+    "stations": [
+      "SK4116"
+    ],
+    "url": "https://english.visitseoul.net/attractions/63-Square_/210",
+    "photos": [
+      "63 Building.jpg",
+      "Seoul Building63.jpg"
+    ],
+    "hint": "Ориентир — золотой фасад на острове Ёыйдо у реки.",
+    "texts": {
+      "ru-RU": "Золотистый небоскрёб у реки Ханган поднимается на двести сорок девять метров. Число шестьдесят три включает три подземных этажа.",
+      "ko-KR": "한강가의 금빛 육삼빌딩은 높이가 이백사십구 미터입니다. 육십삼이라는 이름에는 지하 삼 층도 포함됩니다."
+    },
+    "speak": {
+      "ru-RU": "Золотистый небоскрёб у реки Ханг+ан поднимается на двести сорок девять метров. Число шестьдесят три включает три подземных этажа.",
+      "ko-KR": "한강가의 금빛 육삼빌딩은 높이가 이백사십구 미터입니다. 육십삼이라는 이름에는 지하 삼 층도 포함됩니다."
+    },
+    "subtype": "tower",
+    "distance": {
+      "SK4116": 1060
+    }
+  },
+  {
+    "id": "seoul-trade-tower",
+    "city": "seoul",
+    "name": "Трейд-тауэр",
+    "local": "무역센터 트레이드타워",
+    "lat": 37.51035,
+    "lon": 127.06104722,
+    "stations": [
+      "SK0219",
+      "SK4129"
+    ],
+    "url": "https://www.wtcseoul.com/en/office/trade-tower",
+    "photos": [
+      "World Trade Center Seoul.jpg",
+      "Samseong-dong skyline from Bongeunsa 2.jpg"
+    ],
+    "hint": "Станции по разные стороны комплекса COEX; выбирайте выход по нужному входу.",
+    "texts": {
+      "ru-RU": "Ступенчатый Трейд-тауэр — часть Всемирного торгового центра Сеула. Комплекс соединён со станциями Самсон и Понынса.",
+      "ko-KR": "계단 모양의 트레이드타워는 서울 무역센터의 일부입니다. 무역센터는 삼성역과 봉은사역에 연결됩니다."
+    },
+    "speak": {
+      "ru-RU": "Ступенчатый Трейд-т+ауэр — часть Всемирного торгового центра Сеула. Комплекс соединён со станциями Самс+он и Понынс+а.",
+      "ko-KR": "계단 모양의 트레이드타워는 서울 무역센터의 일부입니다. 무역센터는 삼성역과 봉은사역에 연결됩니다."
+    },
+    "subtype": "tower",
+    "distance": {
+      "SK0219": 250,
+      "SK4129": 440
+    }
+  },
+  {
+    "id": "beijing-world-trade-3a",
+    "city": "beijing",
+    "name": "Башня 3А Китайского центра международной торговли",
+    "local": "中国国际贸易中心三期A座",
+    "lat": 39.9109336,
+    "lon": 116.452176,
+    "stations": [
+      "BV10013461",
+      "BV10013490"
+    ],
+    "url": "https://www.som.com/projects/china-world-trade-center-3a/",
+    "photos": [
+      "China World Trade Center Tower III in October 2021.jpg"
+    ],
+    "hint": "Ищите башню на северной стороне комплекса China World; торговый центр отмечен отдельно.",
+    "texts": {
+      "ru-RU": "Эта башня высотой триста тридцать метров открылась в две тысячи десятом году. На верхних этажах находится отель.",
+      "zh-CN": "这座三百三十米高的摩天楼于二零一零年开业。大楼高层设有北京国贸大酒店。"
+    },
+    "speak": {
+      "ru-RU": "Эта башня высотой триста тридцать метров открылась в две тысячи десятом году. На верхних этажах находится отель.",
+      "zh-CN": "这座三百三十米高的摩天楼于二零一零年开业。大楼高层设有北京国贸大酒店。"
+    },
+    "subtype": "tower",
+    "short": "Башня 3А",
+    "distance": {
+      "BV10013461": 460,
+      "BV10013490": 590
+    }
+  },
+  {
+    "id": "beijing-yintai-tower",
+    "city": "beijing",
+    "name": "Башня центра Иньтай",
+    "local": "北京银泰中心主楼",
+    "lat": 39.90583333,
+    "lon": 116.45305556,
+    "stations": [
+      "BV10013461"
+    ],
+    "url": "https://s.visitbeijing.com.cn/attraction/119566",
+    "photos": [
+      "北京银泰中心in01 顶.jpg"
+    ],
+    "hint": "Ориентир от метро — южная сторона главного проспекта, напротив China World.",
+    "texts": {
+      "ru-RU": "Из трёх башен центра Иньтай центральная выше всех: около двухсот пятидесяти метров. В ней расположен отель Парк Хаятт.",
+      "zh-CN": "北京银泰中心有三座塔楼。中央主楼最高，约二百五十米，里面有北京柏悦酒店。"
+    },
+    "speak": {
+      "ru-RU": "Из трёх башен центра Иньт+ай центральная выше всех: около двухсот пятидесяти метров. В ней расположен отель Парк Х+аятт.",
+      "zh-CN": "北京银泰中心有三座塔楼。中央主楼最高，约二百五十米，里面有北京柏悦酒店。"
+    },
+    "subtype": "tower",
+    "distance": {
+      "BV10013461": 310
+    }
+  },
+  {
+    "id": "beijing-jing-guang",
+    "city": "beijing",
+    "name": "Башня Цзингуан",
+    "local": "京广中心",
+    "lat": 39.91888889,
+    "lon": 116.45444444,
+    "stations": [
+      "BV10013489"
+    ],
+    "url": "https://www.skyscrapercenter.com/building/jing-guang-center/1519",
+    "photos": [
+      "Jing Guang Centre (20200724111340).jpg",
+      "The Jingguang Center - panoramio.jpg"
+    ],
+    "hint": "Деловую башню удобно осмотреть с улицы.",
+    "texts": {
+      "ru-RU": "Башня Цзингуан высотой двести восемь метров появилась на рубеже восьмидесятых и девяностых. Её название объединяет названия Пекина и Гуанчжоу.",
+      "zh-CN": "京广中心高二百零八米，于二十世纪八十年代末九十年代初建成。京广两个字分别来自北京和广州。"
+    },
+    "speak": {
+      "ru-RU": "Башня Цзингу+ан высотой двести восемь метров появилась на рубеже восьмидесятых и девяностых. Её название объединяет названия Пекина и Гуанчж+оу.",
+      "zh-CN": "京广中心高二百零八米，于二十世纪八十年代末九十年代初建成。京广两个字分别来自北京和广州。"
+    },
+    "subtype": "tower",
+    "distance": {
+      "BV10013489": 360
+    }
+  },
+  {
+    "id": "beijing-broadcast-tower",
+    "city": "beijing",
+    "name": "Центральная телебашня Пекина",
+    "local": "中央广播电视塔",
+    "lat": 39.91806,
+    "lon": 116.30028,
+    "stations": [
+      "BV10002778",
+      "BV10000306"
+    ],
+    "url": "https://english.beijing.gov.cn/specials/ticketing/attractions/202409/t20240930_3910087.html",
+    "photos": [
+      "Central TV Tower from Yuyuantan (20211022095011).jpg"
+    ],
+    "hint": "Башня расположена у парка Юйюаньтань, на западной стороне города.",
+    "texts": {
+      "ru-RU": "Это вещательная башня высотой четыреста пять метров, а не штаб-квартира телеканала. Её открытая круговая площадка находится на высоте двухсот тридцати восьми метров.",
+      "zh-CN": "中央广播电视塔高四百零五米，不是中央电视台总部大楼。露天环形观景台位于二百三十八米高处。"
+    },
+    "speak": {
+      "ru-RU": "Это вещательная башня высотой четыреста пять метров, а не штаб-квартира телеканала. Её открытая круговая площадка находится на высоте двухсот тридцати восьми метров.",
+      "zh-CN": "中央广播电视塔高四百零五米，不是中央电视台总部大楼。露天环形观景台位于二百三十八米高处。"
+    },
+    "subtype": "viewpoint",
+    "distance": {
+      "BV10002778": 850,
+      "BV10000306": 1350
+    }
+  },
+  {
+    "id": "beijing-olympic-tower",
+    "city": "beijing",
+    "name": "Олимпийская смотровая башня",
+    "local": "北京奥林匹克塔",
+    "lat": 40.00651,
+    "lon": 116.38784,
+    "stations": [
+      "BV10009724",
+      "BV10013375"
+    ],
+    "url": "https://english.beijing.gov.cn/specials/cyclingroutes/route7/along/202306/t20230609_3128782.html",
+    "photos": [
+      "Olympic Park Observation Tower, Beijing.jpg"
+    ],
+    "hint": "Удобный ориентир — южные ворота Олимпийского лесопарка.",
+    "texts": {
+      "ru-RU": "Олимпийская башня похожа на букет: пять самостоятельных башен поднимаются на разную высоту. Самая высокая достигает почти двухсот сорока семи метров.",
+      "zh-CN": "北京奥林匹克塔像一束花，由五座高度不同的独立塔组成，最高的一座接近二百四十七米。"
+    },
+    "speak": {
+      "ru-RU": "Олимпийская башня похожа на букет: пять самостоятельных башен поднимаются на разную высоту. Самая высокая достигает почти двухсот сорока семи метров.",
+      "zh-CN": "北京奥林匹克塔像一束花，由五座高度不同的独立塔组成，最高的一座接近二百四十七米。"
+    },
+    "subtype": "viewpoint",
+    "distance": {
+      "BV10009724": 270,
+      "BV10013375": 660
+    }
+  }
+]
