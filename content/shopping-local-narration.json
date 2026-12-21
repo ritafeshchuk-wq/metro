@@ -1,0 +1,31 @@
+{
+  "new-york": {
+    "hudson-yards-shops": "This shopping center is next to the northern end of the High Line. Take the number seven train to Thirty-Fourth Street, Hudson Yards.",
+    "westfield-wtc": "The white pavilion called the Oculus is both a shopping center and a transit hub. If you're on the number one train, get off at World Trade Center Cortlandt.",
+    "columbus-circle-shops": "The shops overlook Columbus Circle, at the southwest corner of Central Park. It's an easy place to combine some shopping with a walk in the park.",
+    "macys-herald": "This is Macy's famous department store on Thirty-Fourth Street. Get off at Herald Square and follow the signs for Broadway.",
+    "queens-center": "Queens Center is an indoor mall in Elmhurst. Use the Woodhaven Boulevard stop on the Queens Boulevard line, not the station with the same name on the Jamaica line."
+  },
+  "beijing": {
+    "taikoo-li": "三里屯太古里不是一座封闭的商场。这里的店铺沿着露天步行街分布，逛起来就像在街区散步。",
+    "beijing-skp": "这家百货商场位于长安街东段附近，以时装和高端品牌闻名。附近的地铁站是大望路。",
+    "china-world-mall": "国贸商城位于北京的国贸商务区。这里有不少品牌店，也有餐厅。坐地铁可以在国贸站下车。",
+    "chaoyang-joy-city": "朝阳大悦城是北京东部的大型购物中心。除了店铺和餐厅，这里还有电影院和展览空间。",
+    "solana-beijing": "蓝色港湾坐落在朝阳公园湖畔。你可以沿露天街道逛商店，也可以在咖啡馆休息。",
+    "beijing-apm": "这座购物中心位于市中心的王府井大街。逛王府井时，可以顺路来这里看看。"
+  },
+  "seoul": {
+    "coex-mall": "코엑스 지하에 있는 쇼핑몰입니다. 안에는 높은 책장이 늘어선 별마당 도서관이 있습니다.",
+    "lotte-world-mall": "롯데월드타워 옆에 있는 쇼핑몰입니다. 안에는 아쿠아리움이 있고, 주변에는 석촌호수가 있습니다.",
+    "the-hyundai-seoul": "여의도에 있는 백화점입니다. 유리 지붕 아래에 실내 정원과 폭포가 있습니다.",
+    "ifc-mall-seoul": "여의도 국제금융센터에 있는 쇼핑몰입니다. 여의도역 삼 번 출구 방향 연결 통로를 이용할 수 있습니다.",
+    "seoul-times-square": "영등포 타임스퀘어에는 옷 가게와 식당, 서점, 영화관이 모여 있습니다. 뉴욕의 광장과는 다른 곳입니다."
+  },
+  "london": {
+    "westfield-london": "This is a large shopping centre in west London, with entrances on several sides. Take the Central line to Shepherd's Bush, or use Wood Lane on the other side.",
+    "westfield-stratford": "This east London shopping centre is next to Stratford station. You can walk through the shopping district to Queen Elizabeth Olympic Park.",
+    "battersea-shopping": "Shops and restaurants now fill the former power station, which is easy to spot by its four chimneys. On the Northern line, take a train for Battersea Power Station.",
+    "coal-drops-yard": "Coal used to arrive here by train. Today the old warehouses hold shops under their sweeping roofs. From King's Cross, head towards Granary Square.",
+    "harrods-london": "Harrods is a historic department store on Brompton Road. Its Food Halls are well worth a look. Knightsbridge is the nearest Tube station."
+  }
+}

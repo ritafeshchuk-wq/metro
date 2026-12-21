@@ -28,3 +28,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html
 https://www.data-baker.com/open_source_en.html (некоммерческое использование).
 Английские заметки Нью-Йорка и корейские заметки Сеула: Supertonic 3.
+
+Торговые центры: русские рассказы — Silero Xenia v5.4. На местном языке:
+Лондон — Piper en_GB-alba-medium, Нью-Йорк и Сеул — Supertonic 3,
+Пекин — Matcha с голосом DataBaker (некоммерческая модель).

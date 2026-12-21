@@ -4,6 +4,7 @@ const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const root=join(__dirname,'..','docs');
 const data=(name)=>JSON.parse(readFileSync(name,'utf8').trim().replace(/^window\.\w+\s*=\s*/,'').replace(/;$/,''));
+const local={'new-york':'en-US',beijing:'zh-CN',seoul:'ko-KR',london:'en-GB'};
 const expected={moscow:6,'new-york':5,beijing:6,seoul:5,london:5};
 for(const [city,count] of Object.entries(expected))test(city+' shopping pins resolve to stations, voice cues, and the city image',()=>{
   const base=join(root,'cities',city);
@@ -29,6 +30,15 @@ for(const [city,count] of Object.entries(expected))test(city+' shopping pins res
     assert.ok(start>=prev&&end-start>4&&end-start<32);
     prev=end;
     assert.ok(voices[p.id].texts['ru-RU']);
+    if(local[city]){
+      const [path,a,b]=voices[p.id].clips[local[city]];
+      assert.equal(path,'shopping-local.mp3');
+      assert.ok(a>=0&&b-a>3&&b-a<40);
+      assert.ok(statSync(join(base,path)).size>1000);
+      assert.ok(voices[p.id].texts[local[city]]);
+    }else{
+      assert.deepEqual(Object.keys(voices[p.id].clips),['ru-RU']);
+    }
   }
   if(city==='moscow')for(const id of ['europeisky','metropolis','columbus-moscow','tsum-moscow','cdm-lubyanka'])assert.ok(places.some(x=>x.id===id));
 });
