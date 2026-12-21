@@ -225,8 +225,15 @@ def shell(city,b,count,source):
     main=ref[ref.index('<main>'):ref.index('</main>')+7]
     main=main.replace('Метро Сеула',f'Метро {cfg["gen"]}')
     icon=cfg.get('icon')
+    photo=cfg.get('signPhoto')
     if icon and (DOCS/'metro-signs'/icon).is_file():
         main=main.replace('data-city="seoul"',f'data-city="{city}"').replace('metro-signs/seoul.svg',f'metro-signs/{icon}')
+    elif photo and (DOCS/'metro-signs'/photo).is_file():
+        alt=esc(cfg['signPhotoAlt'])
+        tag=(f'<a class="icon metro-sign sign-photo" data-city="{city}" href="../../metro-signs/credits.html#{city}-photo" '
+             f'aria-label="{alt}: фото и источник"><img src="../../metro-signs/{photo}" width="84" height="52" alt="{alt}"></a>')
+        main=re.sub(r'<a class="icon metro-sign"[^>]*>.*?</a>',lambda _:tag,main,count=1)
+        head=re.sub(r'atlas\.css\?v=[^"\s]+','atlas.css?v=signphotos4',head,count=1)
     else:
         main=re.sub(r'<a class="icon metro-sign"[^>]*>.*?</a>','',main,count=1)
     main=re.sub(r'<button data-area="L.*?</button>', '',main)
