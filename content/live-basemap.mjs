@@ -1,5 +1,5 @@
 import {VectorTile} from '@mapbox/vector-tile';
-import Pbf from 'pbf';
+import {PbfReader as Pbf} from 'pbf';
 const rad=Math.PI/180, cos=Math.cos(.25), sin=Math.sin(.25);
 function gcj(lat,lon){
  const x=lon-105,y=lat-35;
@@ -11,7 +11,9 @@ function gcj(lat,lon){
  const a=6378245,ee=.006693421622965943,k=1-ee*Math.sin(lat*rad)**2;
  return [lat+u/((a*(1-ee))/(k**1.5)*rad),lon+v/((a/Math.sqrt(k))*Math.cos(lat*rad)*rad)];
 }
+const extraProjection={paris:[1.95,49.12,2630,4000],istanbul:[27.92,41.55,3020,4000],dubai:[54.95,25.58,3630,4000]};
 export function project(city,lat,lon){
+ if(extraProjection[city]){const [w,n,sx,sy]=extraProjection[city];return [(lon-w)*sx,(n-lat)*sy];}
  if(city==='moscow')return [(lon-37.1)*2050,(56.02-lat)*3600];
  if(city==='london')return [(lon+.64)*2500,(51.75-lat)*4000];
  if(city==='seoul')return [(lon-126)*2600,(38.2-lat)*3300];
@@ -19,6 +21,7 @@ export function project(city,lat,lon){
  const [a,b]=gcj(lat,lon);return [(b-115.9)*2100,(40.36-a)*2700];
 }
 export function unproject(city,X,Y){
+ if(extraProjection[city]){const [w,n,sx,sy]=extraProjection[city];return [n-Y/sy,w+X/sx];}
  if(city==='moscow')return [56.02-Y/3600,37.1+X/2050];
  if(city==='london')return [51.75-Y/4000,X/2500-.64];
  if(city==='seoul')return [38.2-Y/3300,126+X/2600];

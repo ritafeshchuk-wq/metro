@@ -30,9 +30,9 @@ window.MetroWater=function({ctx,info,hint,stops,clearStation,openStation,center,
  if(!lines.some(x=>x.kind!=='seasonal'))all.hidden=true;
  if(!lines.length)hide.hidden=true;
  menu.append(el('h2','Водные маршруты'),close,msg,toggles,list);
- if(D.guide){const more=el('div','','tour-links');more.append(external('Прогулки и переправы на Великом канале',D.guide));menu.append(more);}
+ if(D.guide){const more=el('div','','tour-links');more.append(external(D.guideLabel||'Сайт перевозчика и расписание',D.guide));menu.append(more);}
  menu.addEventListener('keydown',e=>{if(e.key==='Escape'){hideMenu(true);redraw();}});
- const category=r=>r.kind==='seasonal'?'Сезонный прогулочный маршрут':'Регулярный маршрут';
+ const category=r=>r.kind==='seasonal'?'Сезонный прогулочный маршрут':r.kind==='tour'?'Прогулочный маршрут':r.kind==='Абра по запросу'?'Переправа по запросу':'Регулярный маршрут';
  const routeBadge=r=>{
   const tag=el('span',r.short||r.id,'water-id');tag.style.backgroundColor=r.color;return tag;
  };

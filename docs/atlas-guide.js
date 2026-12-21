@@ -8,7 +8,25 @@
 
  const shortGuide=window.ATLAS_SHORT_GUIDE??{};
  let context=null;
- const decoded=new Map();
+ const decoded=new Map(),pending=new Map();
+ async function loadBuffer(url){
+  if(decoded.has(url)){
+   const buffer=decoded.get(url);
+   decoded.delete(url);decoded.set(url,buffer);return buffer;
+  }
+  if(!pending.has(url)){
+   pending.set(url,(async()=>{
+    const result=await fetch(url);
+    if(!result.ok)throw Error('audio source unavailable');
+    const buffer=await context.decodeAudioData(await result.arrayBuffer());
+    decoded.set(url,buffer);
+    while(decoded.size>5)decoded.delete(decoded.keys().next().value);
+    return buffer;
+   })());
+  }
+  const task=pending.get(url);
+  try{return await task;}finally{if(pending.get(url)===task)pending.delete(url);}
+ }
  function orderedClips(locale,id){
   const bank=window.ATLAS_GUIDE_BANK?.[locale]??{};
   return (shortGuide[id]??[]).map(([family,key])=>family==='phrase'?bank[key]:((family==='station'?window.ATLAS_NAME_OVERRIDES?.[locale]?.[key]:null)??clips[family]?.[locale]?.[key])).filter(Boolean);
@@ -19,19 +37,12 @@
   try{
    context??=new Context();
    await context.resume();
-   if(active===job)status.textContent=brief?'Короткая запись':'';
    for(const [path,start,end] of list){
     if(active!==job)return;
     const url=new URL(path,document.baseURI).href;
-    let buffer=decoded.get(url);
-    if(!buffer){
-     const result=await fetch(url);
-     if(!result.ok)throw Error('audio source unavailable');
-     buffer=await context.decodeAudioData(await result.arrayBuffer());
-    }
-    decoded.delete(url);decoded.set(url,buffer);
-    while(decoded.size>5)decoded.delete(decoded.keys().next().value);
+    const buffer=await loadBuffer(url);
     if(active!==job)return;
+    status.textContent=brief?'Короткая запись':'';
     if(buffer.duration<start || end<=start)throw Error('invalid cue');
     const source=context.createBufferSource();
     source.buffer=buffer;source.connect(context.destination);job.source=source;
@@ -52,6 +63,7 @@
   const job=active;active=null;
   if(job.source){try{job.source.stop();}catch{}job.source.disconnect();}
   job.button.textContent=job.label;job.button.setAttribute('aria-pressed','false');
+  job.status.textContent='';
  }
  function makeRow(items,scope,id){
   const row=node('div','','say-row atlas-guide');
@@ -59,13 +71,13 @@
   for(const [language,text] of items){
    if(!text)continue;
    const label='♪ '+language.label;
-   const b=node('button',label,'say');b.type='button';
+   const b=node('button',label,'say');b.type='button';b.lang=language.locale;
    b.setAttribute('aria-label','Озвучить: '+language.label);
    b.setAttribute('aria-pressed','false');
    b.onclick=()=>{
     if(active?.button===b){stop();status.textContent='';return;}
     stop();status.textContent='';
-    const job={button:b,label};active=job;
+    const job={button:b,label,status};active=job;
     b.textContent='■ Остановить';b.setAttribute('aria-pressed','true');
     const fail=(msg)=>{
      if(active!==job)return;
@@ -105,7 +117,16 @@
   if(info.openingLabel)block.append(node('p',info.openingLabel,'hist-open'));
   if(info.fact)block.append(node('p',info.fact,'hist-fact'));
   const r=[ [primary,[info.openingLabel,info.fact].filter(Boolean).join(' ')] ];
-  if(info.localText)r.push([original,info.localText]);
+  for(const lang of list.filter(x=>x!==primary)){
+   const text=info.texts?.[lang.locale]??(lang===original?info.localText:null);
+   if(text)r.push([lang,text]);
+  }
+  if(info.texts){
+   const details=node('details','','hist-translations');
+   details.append(node('summary','Текст на других языках'));
+   for(const [lang,text] of r.slice(1)){const p=node('p',text,'hist-fact');p.lang=lang.locale;p.dir='auto';details.append(p);}
+   if(details.children.length>1)block.append(details);
+  }
   if(r.some(([,t])=>t))block.append(makeRow(r,'history',id));
   const links=node('div','','hist-links');
   for(const [url,label] of [[info.source,info.factSource?'Сведения о станции ↗':'Источник ↗'],[info.factSource,'Источник факта ↗']]){

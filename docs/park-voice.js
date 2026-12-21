@@ -4,7 +4,7 @@
  const records={...window.ATLAS_PARK_VOICE,...window.ATLAS_HELP?.voices,...window.ATLAS_SHOPPING?.voices,...window.ATLAS_EXHIBITIONS?.voices};
  let active=null,context=null;
  const cached=new Map();
- const labels={'ru-RU':'Русский','en-GB':'English','en-US':'English','zh-CN':'中文','ko-KR':'한국어'};
+ const labels={'ru-RU':'Русский','en-GB':'English','en-US':'English','zh-CN':'中文','ko-KR':'한국어','fr-FR':'Français','tr-TR':'Türkçe','ar-AE':'العربية'};
  const make=(tag,text,cls)=>{const el=document.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;};
  function stop(){
   original?.stop();

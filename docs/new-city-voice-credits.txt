@@ -32,3 +32,8 @@ https://www.data-baker.com/open_source_en.html (некоммерческое и�
 Торговые центры: русские рассказы — Silero Xenia v5.4. На местном языке:
 Лондон — Piper en_GB-alba-medium, Нью-Йорк и Сеул — Supertonic 3,
 Пекин — Matcha с голосом DataBaker (некоммерческая модель).
+
+Париж, Стамбул, Дубай: русская озвучка — Silero Xenia v5.4. Местные
+языки — Piper (fr_FR-siwis-medium, tr_TR-dfki-medium, ar_JO-kareem-medium);
+английская версия Дубая — Piper en_GB-alba-medium. Лицензии моделей:
+https://huggingface.co/rhasspy/piper-voices

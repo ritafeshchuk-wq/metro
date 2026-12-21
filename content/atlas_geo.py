@@ -11,7 +11,11 @@ def gcj(lat,lon):
     a,ee,phi=6378245,.006693421622965943,math.radians(lat)
     k=1-ee*math.sin(phi)**2
     return lat+math.degrees(u/((a*(1-ee))/(k**1.5))),lon+math.degrees(v/((a/math.sqrt(k))*math.cos(phi)))
+EXTRA={'paris':(1.95,49.12,2630,4000),'istanbul':(27.92,41.55,3020,4000),'dubai':(54.95,25.58,3630,4000)}
 def pos(city,lat,lon):
+    if city in EXTRA:
+        w,n,sx,sy=EXTRA[city]
+        return (lon-w)*sx,(n-lat)*sy
     if city=='moscow':return (lon-37.1)*2050,(56.02-lat)*3600
     if city=='london':return (lon+.64)*2500,(51.75-lat)*4000
     if city=='seoul':return (lon-126)*2600,(38.2-lat)*3300
@@ -21,6 +25,9 @@ def pos(city,lat,lon):
     a,b=gcj(lat,lon)
     return (b-115.9)*2100,(40.36-a)*2700
 def unpos(city,x,y):
+    if city in EXTRA:
+        w,n,sx,sy=EXTRA[city]
+        return n-y/sy,w+x/sx
     if city=='moscow':return 56.02-y/3600,37.1+x/2050
     if city=='london':return 51.75-y/4000,x/2500-.64
     if city=='seoul':return 38.2-y/3300,126+x/2600

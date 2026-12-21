@@ -10,8 +10,8 @@ class Element {
  setAttribute(key,value){this.attrs[key]=value;}
  addEventListener(){}
 }
-function setup(){
- let gesture=false,synthesized=0,resumed=0;
+function setup(fetcher){
+ let gesture=false,synthesized=0,resumed=0,decodes=0;
  const starts=[];
  const window={
   ATLAS_CITY_GUIDE:{languages:[{locale:'ru-RU',label:'Русский',column:3}]},
@@ -24,7 +24,7 @@ function setup(){
   speechSynthesis:{getVoices:()=>[{lang:'ru-RU'}],speak(){synthesized++;}},
   AudioContext:class {
    resume(){assert.ok(gesture,'must unlock directly from the user gesture');resumed++;return Promise.resolve();}
-   decodeAudioData(bytes){return Promise.resolve({duration:80,bytes});}
+   decodeAudioData(bytes){decodes++;return Promise.resolve({duration:80,bytes});}
    get destination(){return {};}
    createBufferSource(){
     const node={connect(){},disconnect(){},stop(){},start(...time){
@@ -37,11 +37,11 @@ function setup(){
  };
  const ctx={window,document:{baseURI:'https://test/cities/london/',createElement:()=>new Element()},
   Audio:class{constructor(){throw Error('Muted HTMLAudio must not be used by the recorded player');}},
-  URL,fetch:(url)=>Promise.resolve({ok:true,arrayBuffer:()=>Promise.resolve(url)})};
+  URL,fetch:fetcher??((url)=>Promise.resolve({ok:true,arrayBuffer:()=>Promise.resolve(url)}))};
  vm.runInNewContext(source,ctx);
  const panel=new Element();
  function click(button){gesture=true;button.onclick();gesture=false;}
- return {window,panel,starts,click,counts:()=>({resumed,synthesized})};
+ return {window,panel,starts,click,counts:()=>({resumed,synthesized}),decodes:()=>decodes};
 }
 const settle=()=>new Promise(resolve=>setImmediate(resolve));
 test('opens the audio context in the tap and seeks to the exact recorded name',async()=>{
@@ -64,4 +64,29 @@ test('uses the consistent recorded voice for the short history, even with device
  assert.deepEqual(x.counts(),{resumed:1,synthesized:0});
  assert.equal(x.starts.length,2);
  assert.match(x.starts[1].file,/guide-audio\/date\.mp3$/);
+});
+
+test('shares the cold name bank with the guide and keeps loading visible till it can play',async()=>{
+ let release;
+ const first=new Promise(ok=>{release=ok;});
+ const requested=[];
+ const x=setup(url=>{
+  requested.push(url);
+  const ready={ok:true,arrayBuffer:()=>Promise.resolve(url)};
+  return url.includes('new.mp3')?first.then(()=>ready):Promise.resolve(ready);
+ });
+ x.window.MetroVoice.mount(x.panel,['A',0,0,'Лестер-сквер','Leicester Square']);
+ x.window.MetroStationHistory.mount(x.panel,'A');
+ const nameRow=x.panel.children[0],guideRow=x.panel.children[1].children[2];
+ x.click(nameRow.children[0]);await settle();
+ assert.match(nameRow.children[1].textContent,/Загружаю/);
+ x.click(guideRow.children[0]);await settle();
+ assert.equal(nameRow.children[1].textContent,'');
+ assert.match(guideRow.children[1].textContent,/Загружаю/);
+ assert.equal(requested.length,1);
+ release();await settle();
+ assert.equal(x.decodes(),2);
+ assert.equal(x.starts.length,2);
+ assert.match(x.starts[0].file,/new\.mp3$/);
+ assert.match(x.starts[1].file,/date\.mp3$/);
 });

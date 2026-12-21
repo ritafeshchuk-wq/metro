@@ -123,7 +123,8 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     phrase.append(make('summary','Фраза, чтобы показать на месте'));
     const local=make('p',assist.phrase);local.lang=assist.lang;
     phrase.append(local);
-    if(assist.lang!=='ru')phrase.append(make('p','Мне нужна помощь. Я говорю по-русски. Можно вызвать переводчика?'));
+    if(assist.phraseEn)phrase.append(Object.assign(make('p',assist.phraseEn),{lang:'en'}));
+    if(assist.lang!=='ru')phrase.append(make('p',assist.phraseRu||'Мне нужна помощь. Я говорю по-русски. Можно вызвать переводчика?'));
     assistance.append(phrase);
   }
   const groupButtons=new Map();

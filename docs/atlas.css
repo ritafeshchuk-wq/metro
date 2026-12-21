@@ -42,3 +42,15 @@ body.atlas-app{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr)}
 .atlas-app .brand .metro-sign[data-city=london]{padding:0}
 .metro-sign[data-city=london] img{object-fit:cover}
 @media(max-width:390px){.atlas-app .brand .metro-sign{width:45px;height:40px;flex-basis:45px}}
+/* All eight cities stay reachable on narrow displays, without horizontal page scroll. */
+@media(max-width:620px){
+ .atlas-bar nav[data-count="8"]{grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+ .atlas-bar nav[data-count="8"] a{min-height:36px;font-size:clamp(.65rem,2.7vw,.86rem)}
+}
+@media(min-width:621px) and (max-width:980px){
+ .atlas-bar nav[data-count="8"]{overflow-x:auto;min-width:0}
+ .atlas-bar nav[data-count="8"] a{padding:0 6px}
+}
+.atlas-app .brand .metro-sign[data-city=paris],.atlas-app .brand .metro-sign[data-city=dubai]{padding:4px}
+.city-scope{position:relative;min-width:0;color:#435a6b;font-size:.73rem;padding:2px 0}
+.city-scope>p{position:absolute;z-index:4;bottom:100%;margin:0;padding:9px 10px;background:#fff;border:1px solid #d5e0e9;border-radius:10px;box-shadow:0 3px 12px #16365325;max-width:min(400px,100%);line-height:1.35}

@@ -61,3 +61,5 @@
 .tour-groups .tour-cat[data-kind=shopping][aria-pressed=true]{background:#f8e6ef;border-color:#ce91ac;color:#702148}
 .tour-groups .tour-cat[data-kind=exhibition]{border-color:#b3d2d3;color:#00595e}
 .tour-groups .tour-cat[data-kind=exhibition][aria-pressed=true]{background:#e2f4f4;border-color:#76b9bb;color:#00595e}
+.water-menu .tour-list button>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+.water-menu .water-id{max-width:5.5rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
