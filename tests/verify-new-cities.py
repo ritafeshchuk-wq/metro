@@ -28,7 +28,8 @@ for city in ('london','seoul'):
     guides=read(folder/'narration-data.js')
     photos=read(folder/'photos-data.js')
     other=read(folder/'park-voice-data.js') if (folder/'park-voice-data.js').exists() else {}
-    assert set(photos)<=set(guides)|set(other)<={p['id'] for p in poi}, city
+    shopping=read(folder/'shopping-data.js')['places'] if (folder/'shopping-data.js').exists() else []
+    assert set(photos)<={p['id'] for p in poi+shopping} and set(guides)|set(other)<={p['id'] for p in poi}, city
     for p in poi:
         assert all(str(k) in ids for k in p['stations']) and p.get('name') and p.get('local'),p
     for k,item in photos.items():
