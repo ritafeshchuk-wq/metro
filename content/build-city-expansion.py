@@ -223,12 +223,12 @@ def shell(city,b,count,source):
     header=ref[ref.index('<body'):ref.index('</header><main>')+9]
     header=re.sub(r'<nav aria-label="Город"[^>]*>.*?</nav>',lambda m:navbar(city),header)
     main=ref[ref.index('<main>'):ref.index('</main>')+7]
-    main=main.replace('data-city="seoul"',f'data-city="{city}"').replace('metro-signs/seoul.svg',f'metro-signs/{cfg["icon"]}').replace('Метро Сеула',f'Метро {cfg["gen"]}')
-    if not (DOCS/'metro-signs'/cfg['icon']).exists():
-        figure=('<a class="icon metro-sign" data-city="'+city+'" href="'+esc(cfg['official'])+'" '
-                'aria-label="Официальная схема метро"><span aria-hidden="true">Métro</span></a>')
-        if city=='dubai':figure=figure.replace('Métro','مترو')
-        main=re.sub(r'<a class="icon metro-sign".*?</a>',lambda _:figure,main,count=1)
+    main=main.replace('Метро Сеула',f'Метро {cfg["gen"]}')
+    icon=cfg.get('icon')
+    if icon and (DOCS/'metro-signs'/icon).is_file():
+        main=main.replace('data-city="seoul"',f'data-city="{city}"').replace('metro-signs/seoul.svg',f'metro-signs/{icon}')
+    else:
+        main=re.sub(r'<a class="icon metro-sign"[^>]*>.*?</a>','',main,count=1)
     main=re.sub(r'<button data-area="L.*?</button>', '',main)
     scope=f'<details class="city-scope"><summary>Что на схеме</summary><p>{esc(b["scope"])}</p></details>'
     foot=f'<footer><div>{count} линий метро · <a href="{esc(source)}" target="_blank" rel="noopener">данные сети</a>{scope}</div><a href="{esc(cfg["official"])}" target="_blank" rel="noopener">Официальная схема ↗</a></footer>'

@@ -5,6 +5,6 @@
   "seoul": {"label":"Сеул"},
   "london": {"label":"Лондон"},
   "paris": {"label":"Париж","gen":"Парижа","languages":[["fr-FR","Français",4]],"center":[48.860,2.347],"official":"https://www.ratp.fr/plan-metro","icon":"paris.svg"},
-  "istanbul": {"label":"Стамбул","gen":"Стамбула","languages":[["tr-TR","Türkçe",4]],"center":[41.025,28.974],"official":"https://www.metro.istanbul/YolcuHizmetleri/AgHaritalari","icon":"istanbul.svg"},
-  "dubai": {"label":"Дубай","gen":"Дубая","languages":[["ar-AE","العربية",4],["en-GB","English",10]],"center":[25.197,55.274],"official":"https://www.rta.ae/links/rail/rail-network-map.pdf","icon":"dubai.webp"}
+  "istanbul": {"label":"Стамбул","gen":"Стамбула","languages":[["tr-TR","Türkçe",4]],"center":[41.025,28.974],"official":"https://www.metro.istanbul/YolcuHizmetleri/AgHaritalari","icon":"metro-istanbul.svg"},
+  "dubai": {"label":"Дубай","gen":"Дубая","languages":[["ar-AE","العربية",4],["en-GB","English",10]],"center":[25.197,55.274],"official":"https://www.rta.ae/links/rail/rail-network-map.pdf","icon":null}
 }

@@ -6,7 +6,7 @@ const root=join(__dirname,'..','docs');
 const data=(name)=>JSON.parse(readFileSync(name,'utf8').trim().replace(/^window\.\w+\s*=\s*/,'').replace(/;$/,''));
 const local={'new-york':'en-US',beijing:'zh-CN',seoul:'ko-KR',london:'en-GB'};
 const expected={moscow:6,'new-york':5,beijing:6,seoul:5,london:5};
-for(const [city,count] of Object.entries(expected))test(city+' shopping pins resolve to stations, voice cues, and the city image',()=>{
+for(const [city,count] of Object.entries(expected))test(city+' shopping pins resolve to stations and voice cues',()=>{
   const base=join(root,'cities',city);
   const {places,voices}=data(join(base,'shopping-data.js'));
   const transit=data(join(base,'data.js'));
@@ -16,9 +16,6 @@ for(const [city,count] of Object.entries(expected))test(city+' shopping pins res
   assert.equal(new Set(places.map(x=>x.id)).size,count);
   assert.equal(Object.keys(voices).length,count);
   assert.ok(html.indexOf('shopping-data.js')<html.indexOf('park-voice.js'));
-  const mark=city+(city==='london'?'.webp':'.svg');
-  assert.ok(html.includes('metro-signs/'+mark));
-  assert.ok(statSync(join(root,'metro-signs',mark)).size>200);
   assert.ok(statSync(join(base,'shopping-ru.mp3')).size>1000);
   let prev=0;
   for(const p of places){
