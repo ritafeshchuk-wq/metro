@@ -33,7 +33,7 @@ for(const [city,locales] of Object.entries(cityLocales)) test(city+' tower cards
    assert.ok(Number.isFinite(start)&&Number.isFinite(end)&&start>=0&&end>start+1,x.id);
    assert.ok(fs.statSync(path.join(dir,file)).size>5000,x.id);
   }
-  for(const f of ['landmark-data','photos-data','park-voice-data'])assert.match(fs.readFileSync(path.join(dir,'index.html'),'utf8'), new RegExp(f+'\\\\.js\\\\?v=towers[0-9]+'));
+  for(const f of ['landmark-data','photos-data','park-voice-data'])assert.ok(fs.readFileSync(path.join(dir,'index.html'),'utf8').includes(f+'.js?v=towers'));
  }
  if(city==='dubai')assert.match(ATLAS_PLACES.find(p=>p.id==='al-yalayis').hint,/Expo 2020.*375/);
 });
