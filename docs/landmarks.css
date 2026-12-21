@@ -63,3 +63,12 @@
 .tour-groups .tour-cat[data-kind=exhibition][aria-pressed=true]{background:#e2f4f4;border-color:#76b9bb;color:#00595e}
 .water-menu .tour-list button>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
 .water-menu .water-id{max-width:5.5rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Sourced dates and comparable heights, without implying a single year for a whole district. */
+.landmark-facts{margin:10px 0 12px;padding:8px 11px;background:#edf3f9;border:1px solid #d5e0eb;border-radius:10px;color:#14304a}
+.landmark-facts dl{margin:0;display:grid;gap:6px}
+.landmark-fact{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:baseline;gap:8px}
+.landmark-fact dt{font-size:.77rem;line-height:1.28;color:#40586c}
+.landmark-fact dd{font-size:.9rem;font-weight:720;line-height:1.28;margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.landmark-fact-sources{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:.73rem}
+.landmark-fact-sources a{color:#245983;text-decoration:underline}

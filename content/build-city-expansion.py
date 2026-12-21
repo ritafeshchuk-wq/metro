@@ -230,7 +230,7 @@ def shell(city,b,count,source):
     cfg=NEW[city];d=DOCS/'cities'/city
     ref=(DOCS/'cities/seoul/index.html').read_text()
     head=ref[:ref.index('</head>')+7]
-    head=head.replace('Сеула',cfg['gen']).replace('href="style.css?v=audio1"','href="../seoul/style.css?v=audio1"').replace('atlas.css?v=signs1','atlas.css?v=eight1').replace('landmarks.css?v=expo1','landmarks.css?v=eight1')
+    head=head.replace('Сеула',cfg['gen']).replace('href="style.css?v=audio1"','href="../seoul/style.css?v=audio1"').replace('atlas.css?v=signs1','atlas.css?v=eight1').replace('landmarks.css?v=expo1','landmarks.css?v=dates1')
     header=ref[ref.index('<body'):ref.index('</header><main>')+9]
     header=re.sub(r'<nav aria-label="Город"[^>]*>.*?</nav>',lambda m:navbar(city),header)
     main=ref[ref.index('<main>'):ref.index('</main>')+7]
@@ -251,8 +251,8 @@ def shell(city,b,count,source):
     scope=f'<details class="city-scope"><summary>Что на схеме</summary><p>{esc(b["scope"])}</p></details>'
     foot=f'<footer><div>{count} линий метро · <a href="{esc(source)}" target="_blank" rel="noopener">данные сети</a>{scope}</div><a href="{esc(cfg["official"])}" target="_blank" rel="noopener">Официальная схема ↗</a></footer>'
     main=re.sub(r'<footer>.*?</footer>',lambda _:foot,main)
-    scripts=['data.js','expansion-config.js','landmark-data.js','photos-data.js','../../photo-card.js?v=2','../../landmarks.js?v=towers3','basemap-data.js','../../basemap.js?v=voice1','../../map-labels.js?v=1','water-data.js','../../water.js?v=eight1','../../map-buttons.js?v=water1','../../map-touch.js?v=1','station-history-data.js','guide-recordings.js','short-guide-data.js','../../atlas-guide.js?v=eight1','station-depth-data.js','../../station-depth.js?v=2','../../live-basemap.js?v=eight1','park-voice-data.js','help-data.js','../../park-voice.js?v=eight1','../../new-city-map.js?v=1']
-    optional={'basemap-data.js','photos-data.js','help-data.js'}
+    scripts=['data.js','expansion-config.js','landmark-data.js','photos-data.js','../../photo-card.js?v=2','landmark-facts.js','../../landmarks.js?v=dates1','basemap-data.js','../../basemap.js?v=voice1','../../map-labels.js?v=1','water-data.js','../../water.js?v=eight1','../../map-buttons.js?v=water1','../../map-touch.js?v=1','station-history-data.js','guide-recordings.js','short-guide-data.js','../../atlas-guide.js?v=eight1','station-depth-data.js','../../station-depth.js?v=2','../../live-basemap.js?v=eight1','park-voice-data.js','help-data.js','../../park-voice.js?v=eight1','../../new-city-map.js?v=1']
+    optional={'basemap-data.js','photos-data.js','help-data.js','landmark-facts.js'}
     markup=''.join(f'<script src="{x}"></script>' for x in scripts if x not in optional or (d/x).exists())
     (d/'index.html').write_text(head+header+main+markup+'</body></html>\n')
 

@@ -1,0 +1,3545 @@
+{
+  "beijing": {
+    "art798": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сложился арт-квартал",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://jxj.beijing.gov.cn/jxsj/bjgynj/202206/P020220803541870768965.pdf#page=196"
+      ]
+    },
+    "beihai": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт публике",
+          "value": "1925"
+        }
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_tzgg/201912/t20191206_880541.html"
+      ]
+    },
+    "beijing-broadcast-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота с антенной",
+          "value": "405 м",
+          "meters": 405.0
+        },
+        {
+          "kind": "date",
+          "label": "Введена в вещание",
+          "value": "1992"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта для посетителей",
+          "value": "1994"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/beijing/central-radio--tv-tower/9393",
+        "https://english.beijing.gov.cn/specials/ticketing/attractions/202409/t20240930_3910087.html"
+      ]
+    },
+    "beijing-capital-indoor-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1968"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/beijing2022/venues/beijing/202103/t20210316_2308887.html"
+      ]
+    },
+    "beijing-chaoyang-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Начато создание парка",
+          "value": "1984"
+        }
+      ],
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/zhgy/cyq/202206/t20220614_2740316.shtml"
+      ]
+    },
+    "beijing-ditan": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен Алтарь Земли",
+          "value": "1530"
+        }
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_734014.html"
+      ]
+    },
+    "beijing-fragrant-hills": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для посещения как парк",
+          "value": "1957"
+        }
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/202305/t20230505_3087852.html"
+      ]
+    },
+    "beijing-ice-ribbon": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Объект принят в эксплуатацию",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://gzw.beijing.gov.cn/yggq/qydt/202107/t20210701_2426560.html"
+      ]
+    },
+    "beijing-jing-guang": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "208 м",
+          "meters": 208.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено по реестру CVU",
+          "value": "1990"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/jing-guang-center/1519"
+      ]
+    },
+    "beijing-olympic-forest": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено создание лесопарка",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/zt/bjgnzn/qszn/202603/t20260311_4554826.html"
+      ]
+    },
+    "beijing-olympic-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота самой высокой из пяти",
+          "value": "246,8 м",
+          "meters": 246.8
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://cadg.com.cn/cn/works/668/",
+        "https://english.beijing.gov.cn/specials/cyclingroutes/route7/along/202306/t20230609_3128782.html"
+      ]
+    },
+    "beijing-ritan-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен Алтарь Солнца",
+          "value": "1530"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/focus/202005/t20200515_1898554.html"
+      ]
+    },
+    "beijing-taoranting": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан парк",
+          "value": "1952"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562538.html"
+      ]
+    },
+    "beijing-water-cube": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://zjw.beijing.gov.cn/bjjs/zwgk46/ywtz/qt72/743863345/index.shtml"
+      ]
+    },
+    "beijing-workers-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт после перестройки",
+          "value": "2023"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт первый стадион",
+          "value": "1959"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/latest/news/202511/t20251129_4311392.html"
+      ]
+    },
+    "beijing-world-trade-3a": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "330 м",
+          "meters": 330.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://www.cwtc.com/en/about"
+      ]
+    },
+    "beijing-wukesong-arena": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2007"
+        }
+      ],
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/10904507/"
+      ]
+    },
+    "beijing-yintai-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота центральной башни",
+          "value": "249,9 м",
+          "meters": 249.9
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/beijing-yintai-centre-park-tower/852"
+      ]
+    },
+    "beijing-yuyuantan": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Получил официальное название парка",
+          "value": "1960"
+        }
+      ],
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/lsmy2/202206/t20220620_2746567.shtml"
+      ]
+    },
+    "beijing-zhongshan-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики",
+          "value": "1914"
+        }
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/lyjq/4A/zsgy/202210/t20221019_2839049.html"
+      ]
+    },
+    "beijing-zoo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан",
+          "value": "1906"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/beijinginfo/culture/index.html"
+      ]
+    },
+    "bird": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://zjw.beijing.gov.cn/bjjs/kjcxytg/jzyxjsyysfgc/ysgs/743807701/index.shtml"
+      ]
+    },
+    "capital": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто для публики нынешнее здание",
+          "value": "2006"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/museums/202603/t20260323_4563790.html"
+      ]
+    },
+    "cctv": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "234 м",
+          "meters": 234.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.oma.com/projects/cctv-headquarters",
+        "https://www.arup.com/en-us/projects/china-central-television-headquarters/"
+      ]
+    },
+    "citic": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "528 м",
+          "meters": 528.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2018"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/citic-tower/11116"
+      ]
+    },
+    "drum": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Возведены первые башни",
+          "value": "1272"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/240tour/"
+      ]
+    },
+    "forbidden": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен дворцовый комплекс",
+          "value": "1406–1420"
+        }
+      ],
+      "sources": [
+        "https://intl.dpm.org.cn/about_us/126.html"
+      ]
+    },
+    "great-wall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Начато строительство минского участка Бадалин",
+          "value": "1505"
+        }
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/lyjq/5A/bdlcc/202210/t20221018_2838198.html"
+      ]
+    },
+    "heaven": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Возведён первоначальный храм",
+          "value": "1420"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/focus/202006/t20200615_1925092.html"
+      ]
+    },
+    "hutong": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сформирован первоначальный хутун",
+          "value": "1267"
+        }
+      ],
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101328"
+      ]
+    },
+    "jingshan": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт как публичный парк",
+          "value": "1928"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562541.html"
+      ]
+    },
+    "lama": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Преобразован в буддийский храм",
+          "value": "1744"
+        },
+        {
+          "kind": "context",
+          "label": "Построена первоначальная резиденция",
+          "value": "1694"
+        }
+      ],
+      "sources": [
+        "https://english.visitbeijing.com.cn/article/47OLnUJdpOe"
+      ]
+    },
+    "national-museum": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Музей сформирован в нынешнем виде",
+          "value": "2003"
+        },
+        {
+          "kind": "context",
+          "label": "Открыто реконструированное здание",
+          "value": "2011"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/museums/updatesofmuseums/202104/t20210407_2346855.html"
+      ]
+    },
+    "ncpa": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2007"
+        }
+      ],
+      "sources": [
+        "https://m.chncpa.org/cgyl_1307/yszl/202312/t20231222_259227.shtml"
+      ]
+    },
+    "qianmen": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта пешеходная улица после реконструкции",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/shipin/index.php?id=14966&option=spbj%2Cview"
+      ]
+    },
+    "summer": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Заложен первоначальный сад",
+          "value": "1750"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/mustvisitsites/202306/t20230608_3127524.html"
+      ]
+    },
+    "tiananmen": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сформирован современный ансамбль площади",
+          "value": "1958–1977"
+        }
+      ],
+      "sources": [
+        "https://whc.unesco.org/document/204904#page=126"
+      ]
+    },
+    "wangfujing": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта пешеходная зона",
+          "value": "1999"
+        }
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/gqrd/202410/t20241018_3922906.html"
+      ]
+    }
+  },
+  "dubai": {
+    "al-fahidi": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "К этому времени восходит история квартала",
+          "value": "XIX век"
+        }
+      ],
+      "sources": [
+        "https://pddportalstg.dubai.gov.ae/ar/media-listing/news-events/hamdan-bin-mohammed-approves-rehabilitation-and-revitalisation-of-al-fahidi-historical-neighbourhood-strategy-and-public-art-strategy/",
+        "https://culturalmap.gov.ae/en/facilities/al-fahidi-historical-neighbourhood"
+      ]
+    },
+    "al-maktoum-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Первое открытие по данным лиги",
+          "value": "1978"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт после реконструкции",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://www.uaeproleague.ae/en/news-and-gallery/al-maktoum-stadium-super-five"
+      ]
+    },
+    "almas-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "360 м",
+          "meters": 360.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/dubai/almas-tower/298"
+      ]
+    },
+    "burj-al-arab": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "321 м",
+          "meters": 321.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1999"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/burj-al-arab/402"
+      ]
+    },
+    "burj-khalifa": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "828 м",
+          "meters": 828.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/burj-khalifa/3"
+      ]
+    },
+    "cayan-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "306,4 м",
+          "meters": 306.4
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2013"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/cayan-tower/464"
+      ]
+    },
+    "creek-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено обустройство",
+          "value": "1994"
+        }
+      ],
+      "sources": [
+        "https://orientirrigation.com/mn-creekpark/"
+      ]
+    },
+    "deira-city-centre": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1995"
+        }
+      ],
+      "sources": [
+        "https://www.majidalfuttaim.com/en/what-we-do/our-industries/brand/city-centre-deira"
+      ]
+    },
+    "dubai-exhibition-centre": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт на Expo 2020",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://www.dwtc.com/en/about/",
+        "https://icd.gov.ae/wp-content/uploads/2024/12/ICD-AR-2021-Final.pdf#page=44"
+      ]
+    },
+    "dubai-frame": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта",
+          "value": "2018"
+        }
+      ],
+      "sources": [
+        "https://www.dm.gov.ae/dubai-municipality-launches-new-vip-ticket-package-for-visiting-frame-dubai/"
+      ]
+    },
+    "dubai-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для посетителей",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://properties.emaar.com/wp-content/uploads/2021/04/2008-annual-report.pdf#page=6"
+      ]
+    },
+    "dubai-marina-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://properties.emaar.com/wp-content/uploads/2021/04/2008-annual-report.pdf#page=6"
+      ]
+    },
+    "dwtc": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт первоначальный комплекс",
+          "value": "1979"
+        }
+      ],
+      "sources": [
+        "https://www.dwtc.com/en/about/"
+      ]
+    },
+    "emirates-towers-landmark": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота офисной башни",
+          "value": "354,6 м",
+          "meters": 354.6
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство обеих башен",
+          "value": "2000"
+        },
+        {
+          "kind": "context",
+          "label": "Высота гостиничной башни",
+          "value": "309 м"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/complex/545",
+        "https://www.skyscrapercenter.com/building/wd/456"
+      ]
+    },
+    "gold-souk": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан рынок",
+          "value": "Начало XX века"
+        }
+      ],
+      "sources": [
+        "https://dmcc.ae/latest-news/history-of-gold"
+      ]
+    },
+    "ibn-battuta-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для посетителей",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://www.wam.ae/en/article/hsyidiuf-ibn-battuta-mall-opens-doors"
+      ]
+    },
+    "mall-emirates": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://www.majidalfuttaim.com/docs/default-source/reports/majid-al-futtaim-investor-presentation_march2026.pdf#page=28"
+      ]
+    },
+    "marina-101": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "425 м",
+          "meters": 425.0
+        },
+        {
+          "kind": "date",
+          "label": "Год по каталогу CVU",
+          "value": "2017"
+        },
+        {
+          "kind": "context",
+          "label": "Статус",
+          "value": "Это не дата открытия: в 2022 г. ещё продолжались отделочные работы."
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/marina-101/207",
+        "https://dubailand.gov.ae/en/news-media/rera-share-new-progress-report-for-marina-101-with-the-investors"
+      ]
+    },
+    "museum-future": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт музей",
+          "value": "2022"
+        }
+      ],
+      "sources": [
+        "https://museumofthefuture.ae/en/get-help"
+      ]
+    },
+    "princess-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "413,4 м",
+          "meters": 413.4
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2012"
+        },
+        {
+          "kind": "context",
+          "label": "С оборудованием на вершине",
+          "value": "414 м"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/princess-tower/206"
+      ]
+    },
+    "rashid-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен по данным клуба",
+          "value": "1949"
+        }
+      ],
+      "sources": [
+        "https://www.shababalahli.ae/the-club/"
+      ]
+    },
+    "safa-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан",
+          "value": "1975"
+        }
+      ],
+      "sources": [
+        "https://www.visitdubai.com/en/places-to-visit/safa-park"
+      ]
+    },
+    "zabeel-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://www.wam.ae/en/article/hsyigp5s-hamdan-bin-rashid-opens-dhs200-million-zabeel"
+      ]
+    }
+  },
+  "istanbul": {
+    "ist-ayasofya": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построено нынешнее здание",
+          "value": "532–537"
+        }
+      ],
+      "sources": [
+        "https://www.ktb.gov.tr/EN-113776/ayasofya-hagia-sophia.html"
+      ]
+    },
+    "ist-camlica-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота от основания",
+          "value": "369 м",
+          "meters": 369.0
+        },
+        {
+          "kind": "date",
+          "label": "Официально открыта",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://camlicakule.istanbul/duyurular/camlica-kulesi-4-yasinda-ziyaretci-rekoru-zirveden-kirildi"
+      ]
+    },
+    "ist-cevajir": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://istanbulcevahir.com/en/about-us/"
+      ]
+    },
+    "ist-cistern": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена при Юстиниане I",
+          "value": "VI век"
+        }
+      ],
+      "sources": [
+        "https://yerebatansarnici.gov.tr/en/history/"
+      ]
+    },
+    "ist-dolmabahce": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1843–1856"
+        }
+      ],
+      "sources": [
+        "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en"
+      ]
+    },
+    "ist-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Началось строительство первого павильона",
+          "value": "1986"
+        }
+      ],
+      "sources": [
+        "https://ifm.com.tr/media/pdf/turk-fuarcilik-tarihi-2025.pdf#page=198"
+      ]
+    },
+    "ist-galata": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота до верхушки крыши",
+          "value": "62,59 м",
+          "meters": 62.59
+        },
+        {
+          "kind": "date",
+          "label": "Построена генуэзцами",
+          "value": "1348"
+        }
+      ],
+      "sources": [
+        "https://visit.istanbul/galata-tower"
+      ]
+    },
+    "ist-grand-bazaar": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Заложен",
+          "value": "1461"
+        }
+      ],
+      "sources": [
+        "https://goturkiye.com/branding/press-releases/istanbuls-grand-bazaar-hosts-almost-40-million-visitors-in-2022"
+      ]
+    },
+    "ist-gulhane": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Бывший дворцовый сад открыт для публики",
+          "value": "1912"
+        }
+      ],
+      "sources": [
+        "https://istanbulseninhaber.ibb.istanbul/haber-detay/istanbulun-has-bahcesi"
+      ]
+    },
+    "ist-icc": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://www.tursab.org.tr/haberler/istanbul-kongre-merkezinin-acilisi_5026"
+      ]
+    },
+    "ist-kanyon": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2006"
+        }
+      ],
+      "sources": [
+        "https://www.eczacibasi.com.tr/assets/ecz_frae_2023_uyg14_tekli_tam-1729231501.pdf#page=47"
+      ]
+    },
+    "ist-mall-ist": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://www.torunlargyo.com.tr/mall-of-istanbul"
+      ]
+    },
+    "ist-moda": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создана насыпь, на которой позже разбили парк",
+          "value": "1990–1993"
+        }
+      ],
+      "sources": [
+        "https://www.gazetekadikoy.com.tr/cevre/istanbulun-kiyilarina-bakmak"
+      ]
+    },
+    "ist-olympic": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен и открыт",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://www.tff.org/Resources/Tamsaha/Turkcell-Super-Kupa-2022-30.07.2022/14-15/"
+      ]
+    },
+    "ist-rams": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2011"
+        }
+      ],
+      "sources": [
+        "https://www.galatasaray.org/s/ali-sami-yen-spor-kompleksi-nef-stadyumu/202"
+      ]
+    },
+    "ist-sapphire-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота со шпилем",
+          "value": "261 м",
+          "meters": 261.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2011"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/sapphire-tower/748"
+      ]
+    },
+    "ist-sukru": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Начата реконструкция с заменой трибун",
+          "value": "1999"
+        }
+      ],
+      "sources": [
+        "https://www.uefa.com/uefaeuropaleague/news/01d7-0e711c783b97-3dc9f2810320-1000--sukru-saracoglu-stadium/"
+      ]
+    },
+    "ist-sultanahmet": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1609–1616"
+        }
+      ],
+      "sources": [
+        "https://goturkiye.com/istanbul/the-imperial-ottoman-heritage"
+      ]
+    },
+    "ist-topkapi": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена первоначальная часть дворца",
+          "value": "1460–1478"
+        }
+      ],
+      "sources": [
+        "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en-US"
+      ]
+    },
+    "ist-tupras": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "2016"
+        }
+      ],
+      "sources": [
+        "https://www.bjk.com.tr/tr/cms/tesisler/6/106/"
+      ]
+    },
+    "ist-yildiz": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта для горожан первая часть нынешнего парка",
+          "value": "1943"
+        }
+      ],
+      "sources": [
+        "https://besiktasyereltarih.com/tr-tr/parklar-ve-bahceler/yildiz-parki"
+      ]
+    },
+    "ist-zorlu": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открылся торговый центр",
+          "value": "2013"
+        }
+      ],
+      "sources": [
+        "https://www.zorlu.com.tr/assets/files/faaliyet-raporlari/faaliyet-raporu-2013.pdf#page=13"
+      ]
+    }
+  },
+  "london": {
+    "battersea-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Торжественно открыт королевой Викторией",
+          "value": "1858"
+        }
+      ],
+      "sources": [
+        "https://www.wandsworth.gov.uk/media/1583/battersea_park_conservation_area_appraisal_and_management_strategy_2014.pdf#page=79"
+      ]
+    },
+    "big-ben": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Башня Елизаветы достроена",
+          "value": "1859"
+        }
+      ],
+      "sources": [
+        "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/elizabeth-tower-and-big-ben-conservation-works-2017-/all-your-questions-about-the-works-answered/"
+      ]
+    },
+    "british-museum": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Музей основан",
+          "value": "1753"
+        }
+      ],
+      "sources": [
+        "https://www.britishmuseum.org/sites/default/files/2025-07/Annual_Report_and_Accounts_2024-25.pdf#page=7"
+      ]
+    },
+    "buckingham": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Начата перестройка дома в дворец",
+          "value": "С 1825"
+        },
+        {
+          "kind": "context",
+          "label": "Стал официальной резиденцией",
+          "value": "1837"
+        }
+      ],
+      "sources": [
+        "https://www.rct.uk/visit/buckingham-palace/buckingham-palace-garden",
+        "https://www.rct.uk/visit/buckingham-palace/who-lived-at-buckingham-palace"
+      ]
+    },
+    "covent-garden": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто нынешнее здание рынка",
+          "value": "1830"
+        }
+      ],
+      "sources": [
+        "https://www.coventgarden.london/the-cg-edit/the-history-of-covent-garden"
+      ]
+    },
+    "craven-cottage": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт после перестройки",
+          "value": "1905"
+        }
+      ],
+      "sources": [
+        "https://www.fulhamfc.com/club/history/craven-cottage/"
+      ]
+    },
+    "emirates-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сыгран первый матч",
+          "value": "2006"
+        }
+      ],
+      "sources": [
+        "https://www.arsenal.com/feature/where-are-arsenal-located-in-london-a78bI0A8K1JA"
+      ]
+    },
+    "green-park-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики",
+          "value": "1826"
+        }
+      ],
+      "sources": [
+        "https://www.royalparks.org.uk/visit/parks/green-park/history"
+      ]
+    },
+    "hampstead-heath": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Закреплён статус открытого пространства",
+          "value": "1871"
+        }
+      ],
+      "sources": [
+        "https://democracy.cityoflondon.gov.uk/documents/s237697/Appendix%201%20-%20HH%20Annual%20Report%20and%20Financial%20Statements%20-%2025-26%201.pdf#page=3"
+      ]
+    },
+    "hyde-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики",
+          "value": "1637"
+        }
+      ],
+      "sources": [
+        "https://www.royalparks.org.uk/visit/parks/hyde-park/history"
+      ]
+    },
+    "kensington-gardens": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики по субботам",
+          "value": "1841"
+        }
+      ],
+      "sources": [
+        "https://www.royalparks.org.uk/visit/parks/kensington-gardens/history"
+      ]
+    },
+    "london-bishopsgate22": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "278 м",
+          "meters": 278.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2020"
+        }
+      ],
+      "sources": [
+        "https://www.multiplex.global/projects/22-bishopsgate/",
+        "https://22bishopsgate.com/about"
+      ]
+    },
+    "london-eye": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто для посетителей",
+          "value": "2000"
+        }
+      ],
+      "sources": [
+        "https://www.londoneye.com/about-us/history/"
+      ]
+    },
+    "london-gherkin": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "180 м",
+          "meters": 180.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2003"
+        },
+        {
+          "kind": "context",
+          "label": "Открыто",
+          "value": "2004"
+        }
+      ],
+      "sources": [
+        "https://zeman-group.com/wp-content/uploads/2021/12/WBSG-brochure-202108_Homepage_download.pdf#page=27"
+      ]
+    },
+    "london-one-canada-square": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "235 м",
+          "meters": 235.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1991"
+        }
+      ],
+      "sources": [
+        "https://pcparch.com/work/one-canada-square-and-docklands-light-railway-station"
+      ]
+    },
+    "london-shard": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "309,6 м",
+          "meters": 309.6
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.fondazionerenzopiano.org/en/project/the-shard-london-bridge-tower/"
+      ]
+    },
+    "london-sky-garden": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания, не площадки",
+          "value": "160 м",
+          "meters": 160.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено здание 20 Fenchurch Street",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://www.adamson-associates.com/project/20-fenchurch-street-the-walkie-talkie-building/",
+        "https://www.rvapc.com/works/20-fenchurch-street/"
+      ]
+    },
+    "london-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен к Олимпийским играм",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.london-stadium.com/the-stadium/about.html"
+      ]
+    },
+    "natural-history": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Музей открыт для посетителей",
+          "value": "1881"
+        }
+      ],
+      "sources": [
+        "https://www.nhm.ac.uk/about-us/a-history-of-the-museum-grounds-and-wildlife-garden.html"
+      ]
+    },
+    "regents-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Восточная часть открыта для публики",
+          "value": "1835"
+        }
+      ],
+      "sources": [
+        "https://www.royalparks.org.uk/visit/parks/regents-park-primrose-hill/history"
+      ]
+    },
+    "science-museum": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Стал самостоятельным музеем",
+          "value": "1909"
+        }
+      ],
+      "sources": [
+        "https://blog.sciencemuseum.org.uk/nine-things-you-didnt-know-about-the-science-museum/"
+      ]
+    },
+    "st-jamess-park-gardens": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Стал королевским парком",
+          "value": "1532"
+        }
+      ],
+      "sources": [
+        "https://www.royalparks.org.uk/visit/parks/st-jamess-park/history"
+      ]
+    },
+    "st-pauls": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Нынешний собор официально достроен",
+          "value": "1711"
+        }
+      ],
+      "sources": [
+        "https://www.stpauls.co.uk/our-timeline"
+      ]
+    },
+    "stamford-bridge": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт как спортивная арена",
+          "value": "1877"
+        }
+      ],
+      "sources": [
+        "https://www.chelseafc.com/en/stadium-history"
+      ]
+    },
+    "tate-modern": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Галерея открыта",
+          "value": "2000"
+        }
+      ],
+      "sources": [
+        "https://archive.tate.org.uk/Record.aspx?id=TG+12&src=CalmView.Catalog"
+      ]
+    },
+    "tottenham-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1012041/tottenham-hotspur-stadium-wins-world-football-summits-best-venue-award"
+      ]
+    },
+    "tower-bridge": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Мост открыт",
+          "value": "1894"
+        }
+      ],
+      "sources": [
+        "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"
+      ]
+    },
+    "tower-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена Белая башня",
+          "value": "1078–1100"
+        }
+      ],
+      "sources": [
+        "https://www.hrp.org.uk/tower-of-london/whats-on/white-tower/"
+      ]
+    },
+    "trafalgar": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "На площади появились первые фонтаны",
+          "value": "1845"
+        }
+      ],
+      "sources": [
+        "https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/trafalgar-square"
+      ]
+    },
+    "victoria-park-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики",
+          "value": "1845"
+        }
+      ],
+      "sources": [
+        "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/parks_and_open_spaces/victoria_park/victoria_park.aspx"
+      ]
+    },
+    "wembley-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "2007"
+        }
+      ],
+      "sources": [
+        "https://help.wembleystadium.com/support/solutions/articles/7000028145-stats-and-facts"
+      ]
+    },
+    "westminster-abbey": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Начато строительство нынешней церкви",
+          "value": "1245"
+        }
+      ],
+      "sources": [
+        "https://www.westminster-abbey.org/about"
+      ]
+    }
+  },
+  "moscow": {
+    "apothecary-garden": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан",
+          "value": "1706"
+        }
+      ],
+      "sources": [
+        "https://www.hortus.msu.ru/about-history.html"
+      ]
+    },
+    "bitsevsky-forest": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Решение о создании природного парка",
+          "value": "1992"
+        }
+      ],
+      "sources": [
+        "https://base.garant.ru/5662952/"
+      ]
+    },
+    "bolshoi": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Восстановлено историческое здание после пожара",
+          "value": "1856"
+        }
+      ],
+      "sources": [
+        "https://www.culture.ru/institutes/10218/gosudarstvennyi-akademicheskii-bolshoi-teatr-rossii-istoricheskaya-scena"
+      ]
+    },
+    "christ": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Освящён воссозданный храм",
+          "value": "2000"
+        },
+        {
+          "kind": "context",
+          "label": "Освящён первоначальный храм",
+          "value": "1883"
+        }
+      ],
+      "sources": [
+        "https://foto.patriarchia.ru/news/osvyashchenie-khrama-khrista-spasitelya/"
+      ]
+    },
+    "cosmo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт музей",
+          "value": "1981"
+        }
+      ],
+      "sources": [
+        "https://kosmo-museum.ru/news/kosmicheskaya-data-10-aprelya-muzeyu-kosmonavtiki-ispolnilos-35-let"
+      ]
+    },
+    "cska-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Первый официальный матч на новой арене",
+          "value": "2016"
+        }
+      ],
+      "sources": [
+        "https://pfc-cska.com/ru/novosti/vse-novosti/31219-veb-arene-9-let/"
+      ]
+    },
+    "dynamo-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта нынешняя футбольная арена",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://fcdynamo.ru/club/stadium"
+      ]
+    },
+    "evolution": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "246 м",
+          "meters": 246.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/moscow/evolution-tower/19725/"
+      ]
+    },
+    "federation": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота «Востока»",
+          "value": "373,7 м",
+          "meters": 373.7
+        },
+        {
+          "kind": "date",
+          "label": "Завершён «Восток» по каталогу CVU",
+          "value": "2016"
+        },
+        {
+          "kind": "context",
+          "label": "Башня «Запад»",
+          "value": "242,5 м · 2008"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/moscow/federation-towers-vostok-tower/118/",
+        "https://www.skyscrapercenter.com/building/federation-tower-zapad-tower/957"
+      ]
+    },
+    "fili-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Решение о создании парка",
+          "value": "1964"
+        }
+      ],
+      "sources": [
+        "https://www.parkfili.ru/doc"
+      ]
+    },
+    "gorky": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт парк",
+          "value": "1928"
+        }
+      ],
+      "sources": [
+        "https://parkgorkogo.ru/history/"
+      ]
+    },
+    "izmailovsky-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан парк культуры и отдыха по данным парка",
+          "value": "1931"
+        }
+      ],
+      "sources": [
+        "https://www.izmailovsky-park.ru/istoriya-parka"
+      ]
+    },
+    "khodynka-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан современный парк",
+          "value": "2018"
+        }
+      ],
+      "sources": [
+        "https://www.culture.ru/institutes/53041/park-kultury-i-otdykha-khodynskoe-pole"
+      ]
+    },
+    "kolomenskoye": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан музей",
+          "value": "1923"
+        },
+        {
+          "kind": "context",
+          "label": "Образован объединённый музей-заповедник",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://www.mgomz.ru/ru/pages/istoriya"
+      ]
+    },
+    "kotelniki": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота со шпилем",
+          "value": "176 м",
+          "meters": 176.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство высотной части",
+          "value": "1952"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/3777/AKTGIKEsprilKotelnicheskayanab1kv27240523Kotelnicheskayanab1kv27240523%281%29.pdf#page=7"
+      ]
+    },
+    "kremlin": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Возведены сохранившиеся кирпичные стены и башни",
+          "value": "1485–1495"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/9997/Moskvoved4_12_2025v6Sp.pdf#page=7"
+      ]
+    },
+    "kudrino": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота со шпилем",
+          "value": "156 м",
+          "meters": 156.0
+        },
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1948–1954"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/8632/MosNas1_2025Spv11.pdf#page=52",
+        "https://unesco.ru/news/moscow-skyscrapers/"
+      ]
+    },
+    "kuzminki-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан парк культуры и отдыха, не усадьба",
+          "value": "1977"
+        }
+      ],
+      "sources": [
+        "https://mosculture.ru/object/ansambl-usadby-kuzminki-xix-v/"
+      ]
+    },
+    "leningradskaya": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "136 м",
+          "meters": 136.0
+        },
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1949–1952"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта",
+          "value": "1953"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/844/MOSKVAKOTORAYaEST%282012god%29.pdf#page=304"
+      ]
+    },
+    "lokomotiv-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://www.fclm.ru/news/n/dvi-24-goda-rzhd-arene/"
+      ]
+    },
+    "luzhniki-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта историческая арена",
+          "value": "1956"
+        }
+      ],
+      "sources": [
+        "https://www.luzhniki.ru/about/history/"
+      ]
+    },
+    "mercury": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "338,8 м",
+          "meters": 338.8
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2013"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/moscow/mercury-city-tower/265"
+      ]
+    },
+    "mid": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота со шпилем",
+          "value": "172 м",
+          "meters": 172.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1953"
+        }
+      ],
+      "sources": [
+        "https://e-univers.ru/upload/iblock/643/uob56s867jkqtw4egwcy7oip4bn8coxl.pdf#page=5",
+        "https://www.culture.ru/institutes/11209/zdanie-mid"
+      ]
+    },
+    "moscow-city": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Распоряжение о подготовке строительства",
+          "value": "1991"
+        }
+      ],
+      "sources": [
+        "https://base.garant.ru/3614745/"
+      ]
+    },
+    "msu": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота главной башни",
+          "value": "239,5 м",
+          "meters": 239.5
+        },
+        {
+          "kind": "date",
+          "label": "Построено",
+          "value": "1949–1953"
+        }
+      ],
+      "sources": [
+        "https://letopis.msu.ru/node/2624"
+      ]
+    },
+    "muzeon-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Решение о создании парка скульптуры",
+          "value": "1992"
+        }
+      ],
+      "sources": [
+        "https://mosmuseum.ru/exhibitions/p/muzeon_30/"
+      ]
+    },
+    "neskuchny-garden": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено объединение владений в дворцово-парковый ансамбль",
+          "value": "1843"
+        }
+      ],
+      "sources": [
+        "https://parkgorkogo.ru/history/xviii-xix/1843/"
+      ]
+    },
+    "north-river-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Разбит парк при вокзале",
+          "value": "1936–1938"
+        }
+      ],
+      "sources": [
+        "https://saf.petrsu.ru/journal/article.php?id=4624",
+        "https://www.mos.ru/upload/documents/files/9940/SevernyRechnoyVokzal_all_pgs.pdf#page=14"
+      ]
+    },
+    "oko": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота жилой башни",
+          "value": "354,2 м",
+          "meters": 354.2
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство обеих башен",
+          "value": "2015"
+        },
+        {
+          "kind": "context",
+          "label": "Архитектурная высота офисной башни",
+          "value": "224,5 м"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/oko-residential-tower/363",
+        "https://www.skyscrapercenter.com/moscow/oko-tower-2/12025"
+      ]
+    },
+    "old-arbat": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Первое летописное упоминание",
+          "value": "1493"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/1951/AktArbat16_2sprilojeniyami.pdf#page=8"
+      ]
+    },
+    "poklonnaya-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт мемориальный комплекс",
+          "value": "1995"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/6585/Moscov_Sculpture_Web.pdf#page=150"
+      ]
+    },
+    "pushkin": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построено главное здание",
+          "value": "1898–1912"
+        }
+      ],
+      "sources": [
+        "https://www.pushkinmuseum.art/museum/index.php?lang=ru"
+      ]
+    },
+    "red-gate": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота со шпилем",
+          "value": "138 м",
+          "meters": 138.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1953"
+        }
+      ],
+      "sources": [
+        "https://bibl.nngasu.ru/electronicresources/uch-metod/architecture/876881.pdf#page=50",
+        "https://unesco.ru/news/moscow-skyscrapers/"
+      ]
+    },
+    "red-square": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сформировалась площадь",
+          "value": "Конец XV века"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/9213/AktKrasnayaploshad.pdf#page=6"
+      ]
+    },
+    "sokolniki-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Роща объявлена городским парком",
+          "value": "1931"
+        }
+      ],
+      "sources": [
+        "https://walking.sport.mos.ru/sokolniki/sokolniki_m2/"
+      ]
+    },
+    "spartak-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт стадион",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://spartak.com/stadium/about"
+      ]
+    },
+    "torpedo-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Введена в эксплуатацию новая арена",
+          "value": "2026"
+        }
+      ],
+      "sources": [
+        "https://torpedo.ru/new-stadium/"
+      ]
+    },
+    "tretyakov": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан фасад исторического корпуса",
+          "value": "1902–1904"
+        },
+        {
+          "kind": "context",
+          "label": "Начало коллекции",
+          "value": "1856"
+        }
+      ],
+      "sources": [
+        "https://www.tretyakovgallery.ru/for-visitors/museums/istoricheskoe-zdanie/"
+      ]
+    },
+    "tsaritsyno": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан музей-предшественник заповедника",
+          "value": "1984"
+        }
+      ],
+      "sources": [
+        "https://tsaritsyno-museum.ru/the_museum/press-center/news/40-let-muzeyu-tsaritsyno/"
+      ]
+    },
+    "ukraina": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота со шпилем",
+          "value": "206 м",
+          "meters": 206.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1957"
+        }
+      ],
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/5868/toponimika_site.pdf#page=77"
+      ]
+    },
+    "vdnh": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открылась выставка, тогда ВСХВ",
+          "value": "1939"
+        }
+      ],
+      "sources": [
+        "https://vdnh.ru/visitors/about/"
+      ]
+    },
+    "zaryadye": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт парк",
+          "value": "2017"
+        }
+      ],
+      "sources": [
+        "https://mosinzhproekt.ru/project/park-zaryade/"
+      ]
+    },
+    "zoo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт зоосад",
+          "value": "1864"
+        }
+      ],
+      "sources": [
+        "https://en.moscowzoo.ru/about/history"
+      ]
+    }
+  },
+  "new-york": {
+    "30-hudson-yards": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "387,1 м",
+          "meters": 387.1
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "40-wall-street": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота до вершины",
+          "value": "282,6 м",
+          "meters": 282.6
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1930"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/wd/619/"
+      ]
+    },
+    "432-park-avenue": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "425,7 м",
+          "meters": 425.7
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "70-pine-street": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "290,2 м",
+          "meters": 290.2
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1932"
+        }
+      ],
+      "sources": [
+        "https://s-media.nyc.gov/agencies/lpc/lp/2441.pdf",
+        "https://www.skyscrapercenter.com/buildings?function=all&location=world&status=completed&year=1960"
+      ]
+    },
+    "amnh": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто первое здание на этом месте",
+          "value": "1877"
+        }
+      ],
+      "sources": [
+        "https://www.amnh.org/about/historical-timeline"
+      ]
+    },
+    "arthur-ashe-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1997"
+        }
+      ],
+      "sources": [
+        "https://www.usopen.org/en_US/news/articles/2022-06-07/25_years_of_arthur_ashe_stadium_a_very_grand_opening_1997.html"
+      ]
+    },
+    "barclays-center": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта арена",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/economy-and-employment/2023/2023-march-description-of-public-subsidies-for-madison-square-garden-yankee-stadium-citi-field-and-barclays-center.pdf#page=3"
+      ]
+    },
+    "brooklyn-bridge": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1883"
+        }
+      ],
+      "sources": [
+        "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+      ]
+    },
+    "brooklyn-bridge-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт пирс № 1",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://brooklynbridgepark.org/places-to-see/pier-1/"
+      ]
+    },
+    "brooklyn-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "315,3 м",
+          "meters": 315.3
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2023"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/9-dekalb-avenue/20684"
+      ]
+    },
+    "bryant-park-lawns": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Первый сквер на этом месте",
+          "value": "1847"
+        }
+      ],
+      "sources": [
+        "https://bryantpark.org/blog/city-daytrip-bryant-park-attracts-couples-kids"
+      ]
+    },
+    "central": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта первая часть парка",
+          "value": "1858"
+        }
+      ],
+      "sources": [
+        "https://www.centralparknyc.org/articles/central-park-history"
+      ]
+    },
+    "central-park-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "472,4 м",
+          "meters": 472.4
+        },
+        {
+          "kind": "date",
+          "label": "Завершено по данным застройщика",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://extell.com/portfolio/central-park-tower",
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "chrysler": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "318,9 м",
+          "meters": 318.9
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1930"
+        }
+      ],
+      "sources": [
+        "https://a856-centre360.nyc.gov/LandmarkHunt",
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "citi-field": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://content.mlb.com/documents/9/1/8/313006918/New_York_Mets_Media_Guide.pdf#page=386"
+      ]
+    },
+    "empire": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "381 м",
+          "meters": 381.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1931"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "flatiron": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота по CVU",
+          "value": "93,6 м",
+          "meters": 93.6
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1902"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/new-york-city/flatiron-building/9014"
+      ]
+    },
+    "flushing-meadows-corona": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Стал городским парком после выставки",
+          "value": "1967"
+        }
+      ],
+      "sources": [
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/1855.pdf#page=44"
+      ]
+    },
+    "fort-tryon": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1935"
+        }
+      ],
+      "sources": [
+        "https://nycgovparks.org/parks/fort-tryon-park/highlights/11234"
+      ]
+    },
+    "guggenheim": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто здание",
+          "value": "1959"
+        }
+      ],
+      "sources": [
+        "https://www.guggenheim.org/about-us/architecture/timeline"
+      ]
+    },
+    "high-line": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта первая часть парка",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://www.nycgovparks.org/sub_about/parks_divisions/urban_park_rangers/PDF/outdoors/outdoors_in_nyc_winter09.pdf#page=2"
+      ]
+    },
+    "liberty": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Статуя открыта",
+          "value": "1886"
+        }
+      ],
+      "sources": [
+        "https://home.nps.gov/stli/learn/statue-of-liberty-facts.htm"
+      ]
+    },
+    "library": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто здание",
+          "value": "1911"
+        }
+      ],
+      "sources": [
+        "https://libguides.nypl.org/sasbhistory/openingday"
+      ]
+    },
+    "madison-square-garden": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта нынешняя арена",
+          "value": "1968"
+        }
+      ],
+      "sources": [
+        "https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/economy-and-employment/2023/2023-march-description-of-public-subsidies-for-madison-square-garden-yankee-stadium-citi-field-and-barclays-center.pdf#page=3"
+      ]
+    },
+    "maimonides-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2001"
+        }
+      ],
+      "sources": [
+        "https://www.milb.com/brooklyn/news/cyclones-win-best-of-ballparks"
+      ]
+    },
+    "memorial": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт мемориал",
+          "value": "2011"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт музей",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://www.911memorial.org/visit/memorial/about-memorial",
+        "https://www.911memorial.org/visit/museum/about-museum"
+      ]
+    },
+    "met": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Музей открыт на этом месте",
+          "value": "1880"
+        }
+      ],
+      "sources": [
+        "https://www.metmuseum.org/es/about-the-met/history"
+      ]
+    },
+    "one-vanderbilt": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "427 м",
+          "meters": 427.0
+        },
+        {
+          "kind": "date",
+          "label": "Открыто здание",
+          "value": "2020"
+        }
+      ],
+      "sources": [
+        "https://www.kpf.com/news/one-vanderbilt-opens-in-midtown"
+      ]
+    },
+    "one-world-trade-center": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота со шпилем",
+          "value": "541,3 м",
+          "meters": 541.3
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://wtc.com/work-place/1wtc/",
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "prospect-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1867"
+        }
+      ],
+      "sources": [
+        "https://www.prospectpark.org/wp-content/uploads/filer_public/4e/cf/4ecfa943-b39a-44a0-9b3c-3eb69493fc49/alliance_backgrounder_for_press.pdf#page=1"
+      ]
+    },
+    "rockefeller": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота 30 Rockefeller Plaza",
+          "value": "259,1 м",
+          "meters": 259.1
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство 30 Rockefeller Plaza",
+          "value": "1933"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/30-rockefeller-plaza/775"
+      ]
+    },
+    "steinway-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "435,3 м",
+          "meters": 435.3
+        },
+        {
+          "kind": "date",
+          "label": "Завершён проект по данным архитекторов",
+          "value": "2022"
+        }
+      ],
+      "sources": [
+        "https://www.shoparc.com/projects/111-west-57-street-2/",
+        "https://www.skyscrapercenter.com/city/new-york-city"
+      ]
+    },
+    "the-battery": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Устроена общественная набережная",
+          "value": "1790"
+        }
+      ],
+      "sources": [
+        "https://www.thebattery.org/history/"
+      ]
+    },
+    "times": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Получила нынешнее название",
+          "value": "1904"
+        }
+      ],
+      "sources": [
+        "https://www.timessquarenyc.org/times-square-alliance/history"
+      ]
+    },
+    "van-cortlandt": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Город приобрёл территорию для парка",
+          "value": "1888"
+        }
+      ],
+      "sources": [
+        "https://www.nycgovparks.org/sub_about/parks_divisions/nrg/documents/Ecological_Assessment_Van_Cortlandt_Park.pdf#page=3"
+      ]
+    },
+    "vessel": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://www.hudsonyardsnewyork.com/press-media/press-releases/hudson-yards-officially-opens/"
+      ]
+    },
+    "wall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построено здание биржи",
+          "value": "1903"
+        }
+      ],
+      "sources": [
+        "https://www.nps.gov/places/new-york-stock-exchange.htm"
+      ]
+    },
+    "washington-square-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Стал общественным парком",
+          "value": "1827"
+        }
+      ],
+      "sources": [
+        "https://nycgovparks.org/sub_your_park/historical_signs/hs_historical_sign.php?id=9763"
+      ]
+    },
+    "woolworth-building": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "241,4 м",
+          "meters": 241.4
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1913"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/woolworth-building/969"
+      ]
+    },
+    "yankee": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://www.mlb.com/news/featured/yankee-stadium-guide-capacity-seating-chart-parking-and-more"
+      ]
+    }
+  },
+  "paris": {
+    "arc-de-triomphe": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1806–1836"
+        }
+      ],
+      "sources": [
+        "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe"
+      ]
+    },
+    "beaugrenelle": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открылся нынешний торговый центр",
+          "value": "2013"
+        }
+      ],
+      "sources": [
+        "https://www.apsysgroup.com/acquisition-de-beaugrenelle/"
+      ]
+    },
+    "buttes-chaumont": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1867"
+        }
+      ],
+      "sources": [
+        "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+      ]
+    },
+    "forum-des-halles": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт реконструированный Форум под навесом Канопе",
+          "value": "2016"
+        }
+      ],
+      "sources": [
+        "https://www.vinci.com/en/newsroom/news/inauguration-canopee-and-forum-des-halles-paris"
+      ]
+    },
+    "galeries-lafayette": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний флагманский универмаг",
+          "value": "1912"
+        }
+      ],
+      "sources": [
+        "https://haussmann.galerieslafayette.com/en/culture-and-heritage"
+      ]
+    },
+    "grand-palais": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1897–1900"
+        }
+      ],
+      "sources": [
+        "https://www.grandpalais.fr/en/grand-palais"
+      ]
+    },
+    "invalides": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан по указу Людовика XIV",
+          "value": "1670"
+        }
+      ],
+      "sources": [
+        "https://www.musee-armee.fr/en/programme/the-hotel-des-invalides-celebrate-its-350th-anniversary/1670-2020-the-invalides-of-past-and-present.html"
+      ]
+    },
+    "jardin-des-plantes": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт для публики",
+          "value": "1640"
+        }
+      ],
+      "sources": [
+        "https://www.jardindesplantesdeparis.fr/system/files/2024-08/Jardin%20des%20Plantes%20-%20Map%20%282024%29.pdf#page=1"
+      ]
+    },
+    "jardin-luxembourg": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Мария Медичи приобретала земли для сада",
+          "value": "1614–1631"
+        }
+      ],
+      "sources": [
+        "https://jardin.senat.fr/en/history-heritage/history-of-the-garden.html"
+      ]
+    },
+    "jardin-tuileries": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Заложен Екатериной Медичи",
+          "value": "1564"
+        }
+      ],
+      "sources": [
+        "https://www.louvre.fr/en/explore/the-palace/from-royal-garden-to-public-park"
+      ]
+    },
+    "le-bon-marche": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан современный универмаг Бусико",
+          "value": "1852"
+        }
+      ],
+      "sources": [
+        "https://www.lebonmarche.com/en/magasin/culture/histoire-lebonmarche"
+      ]
+    },
+    "les-4-temps": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1981"
+        }
+      ],
+      "sources": [
+        "https://www.parisladefense.com/en/district/towers-buildings/westfield-les-quatre-temps"
+      ]
+    },
+    "louvre": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Первый этап строительства дворца эпохи Возрождения",
+          "value": "1546–1572"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт музей",
+          "value": "1793"
+        }
+      ],
+      "sources": [
+        "https://presse.louvre.fr/wp-content/uploads/2016/12/832675.pdf#page=3",
+        "https://presse.louvre.fr/the-palace-and-its-collections/?lang=en"
+      ]
+    },
+    "musee-orsay": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построено здание вокзала Орсе",
+          "value": "1898–1900"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт музей",
+          "value": "1986"
+        }
+      ],
+      "sources": [
+        "https://www.musee-orsay.fr/en/node/60",
+        "https://www.musee-orsay.fr/en/node/377779"
+      ]
+    },
+    "notre-dame": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Началось строительство",
+          "value": "1163"
+        }
+      ],
+      "sources": [
+        "https://www.notredamedeparis.fr/en/understand/history/the-builders/"
+      ]
+    },
+    "palais-congres": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1974"
+        }
+      ],
+      "sources": [
+        "https://viptour.viparis.com/en/news-events/press-releases/ans-que-l-on-vibre-au-rythme-des-evenements-50"
+      ]
+    },
+    "palais-garnier": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1875"
+        }
+      ],
+      "sources": [
+        "https://www.operadeparis.fr/en/about/theaters-and-workshops/palais-garnier"
+      ]
+    },
+    "parc-des-princes": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт нынешний стадион",
+          "value": "1972"
+        }
+      ],
+      "sources": [
+        "https://www.psg.fr/en/the-club/facilities/parc-des-princes/history"
+      ]
+    },
+    "parc-monceau": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт после переустройства как городской парк",
+          "value": "1861"
+        }
+      ],
+      "sources": [
+        "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/inauguration-des-boulevards-malesherbes-de-l-etoile-de-neuilly-de-monceau-0"
+      ]
+    },
+    "paris-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открылся выставочный центр",
+          "value": "1925"
+        }
+      ],
+      "sources": [
+        "https://www.viparis.com/en/news-events/news/actualite-166"
+      ]
+    },
+    "paris-tour-first": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота после реконструкции",
+          "value": "231 м",
+          "meters": 231.0
+        },
+        {
+          "kind": "date",
+          "label": "Первоначальная постройка",
+          "value": "1974"
+        },
+        {
+          "kind": "context",
+          "label": "Реконструкция завершена",
+          "value": "2011"
+        }
+      ],
+      "sources": [
+        "https://www.parisladefense.com/en/district/towers-buildings/first"
+      ]
+    },
+    "paris-tour-montparnasse": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "210 м",
+          "meters": 210.0
+        },
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1969–1973"
+        }
+      ],
+      "sources": [
+        "https://www.paris.fr/pages/la-tour-montparnasse-fete-ses-50-ans-24034"
+      ]
+    },
+    "roland-garros": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен стадион",
+          "value": "1928"
+        }
+      ],
+      "sources": [
+        "https://stade.rolandgarros.com/en/about/the-stadium"
+      ]
+    },
+    "sacre-coeur": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1875–1914"
+        },
+        {
+          "kind": "context",
+          "label": "Освящена",
+          "value": "1919"
+        }
+      ],
+      "sources": [
+        "https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/les-grandes-etapes-de-la-construction/"
+      ]
+    },
+    "stade-de-france": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен",
+          "value": "1995–1998"
+        }
+      ],
+      "sources": [
+        "https://www.stadefrance.com/en/stadium/football-matches-stade-de-france"
+      ]
+    },
+    "tour-eiffel": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота с антенной с 2022 г.",
+          "value": "330 м",
+          "meters": 330.0
+        },
+        {
+          "kind": "date",
+          "label": "Построена",
+          "value": "1887–1889"
+        }
+      ],
+      "sources": [
+        "https://www.toureiffel.paris/en/news/130-years/1889-2019-130-years-amazement",
+        "https://www.toureiffel.paris/en/news/history-and-culture/300-330-meters-story-towers-height"
+      ]
+    },
+    "villepinte": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт выставочный комплекс",
+          "value": "1982"
+        }
+      ],
+      "sources": [
+        "https://www.grandparisexpress.fr/sites/default/files/2025-02/SGP_MAG-L17-WEB.pdf#page=19"
+      ]
+    }
+  },
+  "seoul": {
+    "banpo-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт обновлённый парк",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://english1.visitkorea.or.kr/enu/KOO/OO_EN_13_2_2.jsp?cid=730285&gotoPage=20"
+      ]
+    },
+    "bongeunsa": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основан храм",
+          "value": "794"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/gangnamarea/Bongeunsa/ENP000411"
+      ]
+    },
+    "bukchon": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Сформировалась плотная застройка городскими ханоками",
+          "value": "1930-е"
+        }
+      ],
+      "sources": [
+        "https://hanok.seoul.go.kr/m/kor/town/town01.do"
+      ]
+    },
+    "changdeokgung": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен первый дворец",
+          "value": "1405"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/attractions/Changdeokgung-Palace/ENP000295"
+      ]
+    },
+    "cheonggyecheon": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено восстановление ручья",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://archives.seoul.go.kr/authority/TOPIC-00513"
+      ]
+    },
+    "ddp": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/dongdaemun-design-plaza-koreas-design-mecca/"
+      ]
+    },
+    "deoksugung": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Стал временной королевской резиденцией",
+          "value": "1593"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/artsinseoul/Deoksugung-gil/ENNyid3kc"
+      ]
+    },
+    "gocheok-sky-dome": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://culture.seoul.go.kr/culture/bbs/B0000001/view.do?menuNo=200051&nttId=6518&pageIndex=1"
+      ]
+    },
+    "gwanghwamun": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта современная площадь",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/artsinseoul/Gwanghwamun/ENN3p8scu"
+      ]
+    },
+    "gyeongbokgung": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен первый дворец",
+          "value": "1395"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/PalaceArea/Gyeongbokgung/ENP000072"
+      ]
+    },
+    "gyeongui-line-forest-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Создан поэтапно",
+          "value": "2012–2016"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/gyeongui-line-forest-park-introduced-by-yulri/"
+      ]
+    },
+    "jamsil-baseball-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1982"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/service/amusement/sportsleisure/2-sports-facilities/"
+      ]
+    },
+    "jangchung-arena": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта первоначальная арена",
+          "value": "1963"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/jangchung-gymnasium-reborn-sports-cultural-complex-50-years/"
+      ]
+    },
+    "lotte-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "554,5 м",
+          "meters": 554.5
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2017"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/wd/88"
+      ]
+    },
+    "naksan-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт как парк",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://sports.seoul.go.kr/main/board/10/7019/board_view.do"
+      ]
+    },
+    "namsan-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота башни без горы",
+          "value": "236,7 м",
+          "meters": 236.7
+        },
+        {
+          "kind": "date",
+          "label": "Завершены ствол и антенна",
+          "value": "1971"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта для посетителей",
+          "value": "1980"
+        }
+      ],
+      "sources": [
+        "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=3084",
+        "https://www.nseoultower.co.kr/eng/global/intro3.asp"
+      ]
+    },
+    "national-museum-korea": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыто нынешнее здание в Ёнсане",
+          "value": "2005"
+        },
+        {
+          "kind": "context",
+          "label": "Основан музей",
+          "value": "1945"
+        }
+      ],
+      "sources": [
+        "https://www.museum.go.kr/ENG/contents/E0603060000.do"
+      ]
+    },
+    "seonyudo-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/seonyudo-park-in-seoul/"
+      ]
+    },
+    "seoul-63-building": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "249 м",
+          "meters": 249.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1985"
+        }
+      ],
+      "sources": [
+        "https://global.ctbuh.org/resources/papers/download/1152-structural-quantity-analysis-of-tall-buildings.pdf#page=3",
+        "https://english.visitseoul.net/attractions/63-Square_/210"
+      ]
+    },
+    "seoul-childrens-grand-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "1973"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/may-seoul-childrens-grand-park/"
+      ]
+    },
+    "seoul-forest": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/%EA%B3%B5%EC%9B%90/?pidx=11"
+      ]
+    },
+    "seoul-olympic-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено создание парка",
+          "value": "1986"
+        }
+      ],
+      "sources": [
+        "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a30101000000"
+      ]
+    },
+    "seoul-olympic-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1984"
+        }
+      ],
+      "sources": [
+        "https://stadium.seoul.go.kr/digital-archive/video/olympic-main-stadium"
+      ]
+    },
+    "seoul-parc1": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота башни 1",
+          "value": "322 м",
+          "meters": 322.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2020"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/building/parc1-tower-a/366"
+      ]
+    },
+    "seoul-three-ifc": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Высота здания",
+          "value": "284 м",
+          "meters": 284.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.ifcseoul.com/ko/IS_02_01.asp"
+      ]
+    },
+    "seoul-trade-tower": {
+      "facts": [
+        {
+          "kind": "height",
+          "label": "Архитектурная высота",
+          "value": "228 м",
+          "meters": 228.0
+        },
+        {
+          "kind": "date",
+          "label": "Завершено строительство",
+          "value": "1988"
+        }
+      ],
+      "sources": [
+        "https://www.skyscrapercenter.com/pdf/building/1141",
+        "https://www.wtcseoul.com/en/office/trade-tower"
+      ]
+    },
+    "seoul-world-cup-stadium": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2001"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/service/amusement/sportsleisure/2-sports-facilities/"
+      ]
+    },
+    "world-cup-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=107540"
+      ]
+    },
+    "yeouido-hangang-park": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено обновление набережной",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://mediahub.seoul.go.kr/archives/175523"
+      ]
+    }
+  }
+}

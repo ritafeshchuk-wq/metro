@@ -165,6 +165,24 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     }
     return [...grouped.values()];
   }
+  function landmarkFacts(p) {
+    const data=window.ATLAS_LANDMARK_FACTS?.[p.id];
+    if(!data)return null;
+    const block=make('section','','landmark-facts');
+    block.setAttribute('aria-label','Высота и история');
+    const list=make('dl');
+    for(const fact of data.facts) {
+      const row=make('div','','landmark-fact');
+      row.append(make('dt',fact.label),make('dd',fact.value));
+      list.append(row);
+    }
+    block.append(list);
+    const sources=make('div','','landmark-fact-sources');
+    if(data.sources.length===1)sources.append(ext('Источник данных ↗',data.sources[0]));
+    else data.sources.forEach((url,i)=>sources.append(ext('Источник '+(i+1)+' ↗',url)));
+    if(data.sources.length)block.append(sources);
+    return block;
+  }
   function show(p, move=false) {
     clearStation();
     stopVoice(); hideMenu();
@@ -181,6 +199,8 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':(p.subtype==='viewpoint'||p.id==='namsan-tower')?'СМОТРОВАЯ БАШНЯ':p.kind==='tower'||p.kind==='sister'?'ВЫСОТКА':isShop(p)?'ТОРГОВЫЙ ЦЕНТР':isExpo(p)?'ВЫСТАВОЧНАЯ ПЛОЩАДКА':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
       make('h2',p.name,'station-name'),make('p',p.local,'english'),close,
       make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+(p.mode==='DLR'?p.mode:p.mode.toLowerCase()),'tour-heading'));
+    const facts=landmarkFacts(p);
+    if(facts)info.querySelector('.tour-heading')?.before(facts);
     const opts=make('div','','tour-stations');
     for (const station of stationOptions(p)) {
       const s=station[0]; const b=button('',()=>openStation(s),'tour-station');
