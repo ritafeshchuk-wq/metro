@@ -88,9 +88,9 @@
     },
     "subtype": "tower",
     "distance": {
-      "901": 60,
       "631": 200,
-      "723": 270
+      "723": 270,
+      "901": 60
     }
   },
   {
@@ -120,8 +120,8 @@
     },
     "subtype": "tower",
     "distance": {
-      "A24": 220,
       "125": 220,
+      "A24": 220,
       "R14": 190
     }
   },
@@ -182,8 +182,8 @@
     },
     "subtype": "tower",
     "distance": {
-      "F12": 320,
       "629": 350,
+      "F12": 320,
       "R11": 410
     }
   },
@@ -272,8 +272,8 @@
     },
     "subtype": "tower",
     "distance": {
-      "419": 200,
       "230": 50,
+      "419": 200,
       "M23": 120
     }
   },
@@ -303,8 +303,8 @@
     },
     "subtype": "tower",
     "distance": {
-      "R30": 40,
-      "233": 240
+      "233": 240,
+      "R30": 40
     }
   },
   {
@@ -346,11 +346,11 @@
       "940GZZLULVT",
       "940GZZLUBNK"
     ],
-    "url": "https://22bishopsgate.com/horizon-22",
+    "url": "https://horizon22.co.uk/visit",
     "photos": [
       "22 Bishopsgate, June 2022 03.jpg"
     ],
-    "hint": "",
+    "hint": "Horizon 22 — бесплатная смотровая на 58-м этаже. Забронируйте бесплатный билет на сайте; вход на площадку — по адресу 22 Bishopsgate.",
     "texts": {
       "ru-RU": "Этот офисный небоскрёб возвышается над лондонским Сити. На пятьдесят восьмом этаже работает смотровая площадка Хорайзон двадцать два.",
       "en-GB": "This office skyscraper rises above the City of London. Its Horizon Twenty-Two viewing gallery is on level fifty-eight."
@@ -463,12 +463,12 @@
     "stations": [
       "IDFM:71139"
     ],
-    "url": "https://www.paris.fr/pages/la-tour-montparnasse-fete-ses-50-ans-24034",
+    "url": "https://www.tourmontparnasse56.com/paris-montparnasse-observatory-to-close-on-march-31-2026/",
     "photos": [
       "Paris Tour Eiffel Blick von der 3. Ebene auf Montparnasse.jpg",
       "Vue Tour Montparnasse depuis Basilique Sacré Cœur Montmartre Paris 4.jpg"
     ],
-    "hint": "Ориентир от метро — выход к вокзалу Монпарнас; перед визитом уточните доступ на площадку.",
+    "hint": "Смотровая площадка закрыта с 31 марта 2026 года на многолетнюю реконструкцию. Башню можно осмотреть с улицы; ориентир от метро — выход к вокзалу Монпарнас.",
     "texts": {
       "ru-RU": "Башня Монпарнас высотой двести десять метров заметно выделяется над крышами центрального Парижа. Она открылась в тысяча девятьсот семьдесят третьем году.",
       "fr-FR": "La tour Montparnasse, haute de deux cent dix mètres, domine les toits du centre de Paris. Elle a été inaugurée en mille neuf cent soixante-treize."
