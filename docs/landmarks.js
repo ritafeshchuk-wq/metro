@@ -1,9 +1,10 @@
 'use strict';
 window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, clearStation, openStation, center, fitAll, redraw}) {
   const assist = window.ATLAS_HELP;
-  const POI = [...(window.ATLAS_PLACES ?? []), ...(assist?.places ?? []), ...(window.ATLAS_SHOPPING?.places ?? [])];
+  const POI = [...(window.ATLAS_PLACES ?? []), ...(assist?.places ?? []), ...(window.ATLAS_SHOPPING?.places ?? []), ...(window.ATLAS_EXHIBITIONS?.places ?? [])];
   const isHelp = p=>p.kind==='consular'||p.kind==='medical'||p.kind==='police';
   const isShop = p=>p.kind==='shopping';
+  const isExpo = p=>p.kind==='exhibition';
   const helpKinds={consular:'Консульская помощь',medical:'Неотложная помощь',police:'Полиция'};
   const nav = document.querySelector('main > nav');
   const box = document.getElementById('map');
@@ -32,8 +33,9 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   box.append(menu);
   let on = true, rail = true, current = null, hits = [], group = 'all';
   const categories={
-    all:['Все места',p=>!isHelp(p)&&!isShop(p)],
+    all:['Все места',p=>!isHelp(p)&&!isShop(p)&&!isExpo(p)],
     shopping:['Торговые центры',isShop],
+    exhibition:['Выставки',isExpo],
     help:['Помощь',isHelp],
     park:['Парки',p=>p.kind==='park'],
     stadium:['Стадионы',p=>p.kind==='stadium'],
@@ -46,8 +48,8 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   };
   const sets=make('div','','tour-groups');
   const controls=make('div','','tour-controls');
-  const glyph={shopping:'▣',consular:'⚑',medical:'+',police:'▣',airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',stadium:'▰',district:'▦',landmark:'◆'};
-  const palette={shopping:'#8a325e',consular:'#534673',medical:'#a12c3b',police:'#255b87',airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',stadium:'#9e323c',district:'#36536e',landmark:'#806018'};
+  const glyph={exhibition:'▤',shopping:'▣',consular:'⚑',medical:'+',police:'▣',airport:'✈',rail:'▣',tower:'▥',sister:'♜',museum:'▤',park:'♣',stadium:'▰',district:'▦',landmark:'◆'};
+  const palette={exhibition:'#007177',shopping:'#8a325e',consular:'#534673',medical:'#a12c3b',police:'#255b87',airport:'#4a3c8b',rail:'#18577b',tower:'#7463a5',sister:'#843d4b',museum:'#a65d1e',park:'#2d6c48',stadium:'#9e323c',district:'#36536e',landmark:'#806018'};
   const sameGroup = p=>p===current||categories[group][1](p);
   const cityIcons=POI.some(p=>p.kind==='sister');
   function hideMenu(focus) {
@@ -144,7 +146,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
   for(const [id,[title,match]] of Object.entries(categories)) {
     if(id==='help'||!POI.some(match)||(!cityIcons&&['city','sister'].includes(id)))continue;
     const b=button(title,()=>{group=id;renderGroup();},'tour-cat');
-    if(id==='shopping')b.dataset.kind='shopping';
+    if(id==='shopping'||id==='exhibition')b.dataset.kind=id;
     groupButtons.set(id,b);sets.append(b);
   }
   renderGroup();
@@ -166,6 +168,7 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     stopVoice(); hideMenu();
     if(isHelp(p)&&group!=='help'){group='help';renderGroup();}
     if(isShop(p)&&group!=='shopping'){group='shopping';renderGroup();}
+    if(isExpo(p)&&group!=='exhibition'){group='exhibition';renderGroup();}
     current=p;on=true;toggle.setAttribute('aria-pressed','true');toggle.textContent='Скрыть метки';
     if(move)center(p);
     hint.hidden=true;info.hidden=false;
@@ -173,15 +176,15 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
       clearStation();(isHelp(p)?helpButton:opening).focus({preventScroll:true});
     },'close');
     close.setAttribute('aria-label','Закрыть карточку места');
-    info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':isShop(p)?'ТОРГОВЫЙ ЦЕНТР':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
+    info.replaceChildren(make('p',helpKinds[p.kind]?.toUpperCase() ?? (p.kind==='rail'?'ЖЕЛЕЗНОДОРОЖНЫЙ ВОКЗАЛ':p.kind==='airport'?'АЭРОПОРТ':p.kind==='park'?'ПАРК':p.kind==='stadium'?'СТАДИОН':isShop(p)?'ТОРГОВЫЙ ЦЕНТР':isExpo(p)?'ВЫСТАВОЧНАЯ ПЛОЩАДКА':'ДОСТОПРИМЕЧАТЕЛЬНОСТЬ'),'station-top tour-kicker'),
       make('h2',p.name,'station-name'),make('p',p.local,'english'),close,
-      make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+p.mode.toLowerCase(),'tour-heading'));
+      make('p',p.mode==='Пешком'?'Где выйти из метро':p.kind==='airport'?'Как ехать из метро':'Метро + '+(p.mode==='DLR'?p.mode:p.mode.toLowerCase()),'tour-heading'));
     const opts=make('div','','tour-stations');
     for (const station of stationOptions(p)) {
       const s=station[0]; const b=button('',()=>openStation(s),'tour-station');
       const detail=make('span',s[3],'tour-station-name');
       const meters=Math.min(...station.map(item=>p.distance?.[item[0]]??Infinity));
-      if(Number.isFinite(meters)) {
+      if(Number.isFinite(meters)&&p.mode!=='DLR') {
         const d=meters===0?'менее 50 м':meters>=1000?'≈ '+(meters/1000).toLocaleString('ru-RU',{maximumFractionDigits:2})+' км':'≈ '+meters+' м';
         detail.append(make('small',d,'tour-distance'));
       }
@@ -210,7 +213,11 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
       links.firstChild.textContent='Официальный сайт: приём и контакты';
     }
     info.append(opts);
-    if(p.distance&&Object.keys(p.distance).length)info.append(make('p','Расстояния по прямой до отметки станции, не длина пешего маршрута.','tour-distance-note'));
+    if(p.mode!=='DLR'&&p.distance&&Object.keys(p.distance).length)info.append(make('p','Расстояния по прямой до отметки станции, не длина пешего маршрута.','tour-distance-note'));
+    if(isExpo(p)){
+      links.firstChild.textContent='Официальный сайт и входы';
+      if(p.events)links.prepend(ext('Календарь выставок',p.events));
+    }
     if(!isHelp(p))info.append(make('p',p.hint,'tour-note'));
     info.append(links);
     window.addAtlasPhoto?.(p,info);
@@ -254,6 +261,11 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
         ctx.fillStyle=palette.rail;ctx.fillRect(x-2.8,y-3.9,5.6,2.7);
         ctx.beginPath();ctx.arc(x-2.75,y+1.4,.75,0,Math.PI*2);ctx.arc(x+2.75,y+1.4,.75,0,Math.PI*2);ctx.fill();
         ctx.strokeStyle='#fffef5';ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(x-2.5,y+3.1);ctx.lineTo(x-4.4,y+5.9);ctx.moveTo(x+2.5,y+3.1);ctx.lineTo(x+4.4,y+5.9);ctx.stroke();
+      } else if(isExpo(p)){
+        ctx.strokeStyle='#fffef5';ctx.lineWidth=1.15;
+        ctx.beginPath();ctx.rect(x-4.9,y-4.5,9.8,9);
+        ctx.moveTo(x-3,y-1.6);ctx.lineTo(x+3,y-1.6);
+        ctx.moveTo(x-3,y+1.6);ctx.lineTo(x+3,y+1.6);ctx.stroke();
       } else if(isShop(p)){
         ctx.fillRect(x-4.8,y-1.6,9.6,6.6);
         ctx.strokeStyle='#fffef5';ctx.lineWidth=1.2;
@@ -279,12 +291,12 @@ window.MetroLandmarks = function ({stops, routes, ctx, info, hint, stopVoice, cl
     const matches=POI.filter(p=>words.every(w=>norm([p.name,p.local,...(p.aliases??[])].join(' ')).includes(w))).slice(0,5);
     for(const p of matches){
       const b=button('',()=>choose(p),'tour-result');
-      b.append(numeral(p),make('span',p.name),make('small',helpKinds[p.kind] ?? (p.kind==='rail'?'Железнодорожный вокзал':p.kind==='park'?'Парк':p.kind==='stadium'?'Стадион':isShop(p)?'Торговый центр':'Достопримечательность')));out.append(b);
+      b.append(numeral(p),make('span',p.name),make('small',helpKinds[p.kind] ?? (p.kind==='rail'?'Железнодорожный вокзал':p.kind==='park'?'Парк':p.kind==='stadium'?'Стадион':isShop(p)?'Торговый центр':isExpo(p)?'Выставочная площадка':'Достопримечательность')));out.append(b);
     }
     return matches.length;
   }
   function addStationLinks(stop) {
-    const relevant=POI.filter(p=>(!isHelp(p)||group==='help')&&(!isShop(p)||group==='shopping')&&p.stations.includes(stop[0]));
+    const relevant=POI.filter(p=>(!isHelp(p)||group==='help')&&(!isShop(p)||group==='shopping')&&(!isExpo(p)||group==='exhibition')&&p.stations.includes(stop[0]));
     if(!relevant.length)return;
     const row=make('div','','tour-nearby');
     row.append(make('p','От этой станции','tour-heading'));

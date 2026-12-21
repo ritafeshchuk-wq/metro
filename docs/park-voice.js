@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
  const original=window.MetroPhotoVoice;
- const records={...window.ATLAS_PARK_VOICE,...window.ATLAS_HELP?.voices,...window.ATLAS_SHOPPING?.voices};
+ const records={...window.ATLAS_PARK_VOICE,...window.ATLAS_HELP?.voices,...window.ATLAS_SHOPPING?.voices,...window.ATLAS_EXHIBITIONS?.voices};
  let active=null,context=null;
  const cached=new Map();
  const labels={'ru-RU':'Русский','en-GB':'English','en-US':'English','zh-CN':'中文','ko-KR':'한국어'};
