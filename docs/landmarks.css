@@ -57,3 +57,5 @@
 .tour-help-phrase{margin-top:8px}
 .tour-help-phrase p{margin:3px 0}
 .tour-menu .tour-groups[hidden]{display:none}
+.tour-groups .tour-cat[data-kind=shopping]{border-color:#e0bbce;color:#702148}
+.tour-groups .tour-cat[data-kind=shopping][aria-pressed=true]{background:#f8e6ef;border-color:#ce91ac;color:#702148}

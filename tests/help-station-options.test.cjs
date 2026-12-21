@@ -8,6 +8,7 @@ const docs=(p)=>readFileSync(join(__dirname,'..','docs',p),'utf8');
 class Element {
   children=[];
   attrs={};
+  dataset={};
   style={};
   classList={toggle(){}};
   append(...c){this.children.push(...c);}
