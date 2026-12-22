@@ -1592,6 +1592,19 @@
         "https://www.hortus.msu.ru/about-history.html"
       ]
     },
+    "aviapark": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://www.m24.ru/videos/28112014/68266",
+        "https://initium.ru/projects/aviapark_plus/"
+      ]
+    },
     "bitsevsky-forest": {
       "facts": [
         {
@@ -1616,6 +1629,23 @@
         "https://www.culture.ru/institutes/10218/gosudarstvennyi-akademicheskii-bolshoi-teatr-rossii-istoricheskaya-scena"
       ]
     },
+    "cdm-lubyanka": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт исторический магазин на Лубянке",
+          "value": "1957"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт после реконструкции",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://cdm-moscow.ru/history"
+      ]
+    },
     "christ": {
       "facts": [
         {
@@ -1633,6 +1663,18 @@
         "https://foto.patriarchia.ru/news/osvyashchenie-khrama-khrista-spasitelya/"
       ]
     },
+    "columbus-moscow": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://www.cmwp.ru/news/novosti-torgovogo-centra-columbus/"
+      ]
+    },
     "cosmo": {
       "facts": [
         {
@@ -1643,6 +1685,24 @@
       ],
       "sources": [
         "https://kosmo-museum.ru/news/kosmicheskaya-data-10-aprelya-muzeyu-kosmonavtiki-ispolnilos-35-let"
+      ]
+    },
+    "crocus-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт первый выставочный павильон",
+          "value": "2004"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт третий выставочный павильон",
+          "value": "2007"
+        }
+      ],
+      "sources": [
+        "https://www.crocus-expo.ru/press/news/?ELEMENT_ID=67022",
+        "https://www.crocus-expo.ru/files/2014/crocus_booklet2013.pdf#page=14"
       ]
     },
     "cska-stadium": {
@@ -1667,6 +1727,19 @@
       ],
       "sources": [
         "https://fcdynamo.ru/club/stadium"
+      ]
+    },
+    "europeisky": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено строительство ТРЦ",
+          "value": "2006"
+        }
+      ],
+      "sources": [
+        "https://www.mk.ru/editions/daily/article/2006/10/26/176023-ray-dlya-peshehodov.html",
+        "https://www.interfax-russia.ru/realty/news/ekspert-rasskazala-ob-otsutstvii-zaprosa-na-izmenenie-oblika-tc-evropeyskiy"
       ]
     },
     "evolution": {
@@ -1733,6 +1806,18 @@
       ],
       "sources": [
         "https://parkgorkogo.ru/history/"
+      ]
+    },
+    "gostiny-dvor-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Основной этап строительства по проекту Джакомо Кваренги",
+          "value": "1790–1805"
+        }
+      ],
+      "sources": [
+        "https://mosculture.ru/object/staryj-gostinyj-dvor-konets-xviii-v-po-proektu-arh-d-kvarengi-stroil-arh-s-karin/"
       ]
     },
     "izmailovsky-park": {
@@ -1884,6 +1969,23 @@
         "https://www.luzhniki.ru/about/history/"
       ]
     },
+    "manege-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен Манеж",
+          "value": "1817"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт после восстановления",
+          "value": "2005"
+        }
+      ],
+      "sources": [
+        "https://moscowmanege.ru/ru/genij-mesta-ot-ekzercirgauza-k-vystavochnomu-zalu-200-let-v-istorii/"
+      ]
+    },
     "mercury": {
       "facts": [
         {
@@ -1900,6 +2002,18 @@
       ],
       "sources": [
         "https://www.skyscrapercenter.com/moscow/mercury-city-tower/265"
+      ]
+    },
+    "metropolis": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен первоначальный торгово-офисный комплекс",
+          "value": "2006–2009"
+        }
+      ],
+      "sources": [
+        "https://www.enka.com/ru/project/metropolis-business-center/"
       ]
     },
     "mid": {
@@ -2103,6 +2217,24 @@
         "https://spartak.com/stadium/about"
       ]
     },
+    "timiryazev-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен учебно-выставочный комплекс",
+          "value": "2023–2024"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт выставочный комплекс",
+          "value": "2024"
+        }
+      ],
+      "sources": [
+        "https://www.mskagency.ru/materials/3423053",
+        "https://ctexpo.ru/news/novosti/sobyanin-i-patrushev-otkryli-novyy-vystavochnyy-kompleks-timiryazev-tsentr/"
+      ]
+    },
     "torpedo-stadium": {
       "facts": [
         {
@@ -2144,6 +2276,18 @@
         "https://tsaritsyno-museum.ru/the_museum/press-center/news/40-let-muzeyu-tsaritsyno/"
       ]
     },
+    "tsum-moscow": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Завершено историческое здание Романа Клейна",
+          "value": "1908"
+        }
+      ],
+      "sources": [
+        "https://www.tsum.ru/about/history/"
+      ]
+    },
     "ukraina": {
       "facts": [
         {
@@ -2172,6 +2316,23 @@
       ],
       "sources": [
         "https://vdnh.ru/visitors/about/"
+      ]
+    },
+    "vdnh-57-expo": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен павильон № 57",
+          "value": "1967"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт исторический парк в павильоне",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://vdnh.ru/news/4635/"
       ]
     },
     "zaryadye": {
