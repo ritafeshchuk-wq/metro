@@ -1577,6 +1577,126 @@
       "sources": [
         "https://www.westminster-abbey.org/about"
       ]
+    },
+    "westfield-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр в Шепердс-Буш",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://democracy.lbhf.gov.uk/documents/s26906/Westfield%20Report.pdf#page=1"
+      ]
+    },
+    "westfield-stratford": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр у Олимпийского парка",
+          "value": "2011"
+        }
+      ],
+      "sources": [
+        "https://www.gov.uk/government/news/westfield-stratford-city-opens"
+      ]
+    },
+    "battersea-shopping": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена электростанция в несколько этапов",
+          "value": "1929–1955"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта для посетителей после преобразования",
+          "value": "2022"
+        }
+      ],
+      "sources": [
+        "https://historicengland.org.uk/listing/the-list/list-entry/1357620?section=overview",
+        "https://batterseapowerstation.co.uk/about/heritage-history/"
+      ]
+    },
+    "coal-drops-yard": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построены исторические угольные склады",
+          "value": "1850-е–1860-е"
+        },
+        {
+          "kind": "context",
+          "label": "Открыто современное общественное и торговое пространство",
+          "value": "2018"
+        }
+      ],
+      "sources": [
+        "https://historicengland.org.uk/content/docs/planning/apa-camden/#page=73",
+        "https://heatherwick.com/project/coal-drops-yard/"
+      ]
+    },
+    "harrods-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Нынешнее здание возводилось поэтапно",
+          "value": "1901–1930"
+        }
+      ],
+      "sources": [
+        "https://historicengland.org.uk/images-books/photos/item/BL26251"
+      ]
+    },
+    "excel-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт выставочный центр в Ройал-Докс",
+          "value": "2000"
+        },
+        {
+          "kind": "context",
+          "label": "Открыты вторая очередь и конгресс-центр",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://www.excel.london/our-history",
+        "https://www.excel.london/adnec-and-excel-celebrate-10-year-anniversary"
+      ]
+    },
+    "olympia-london": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт исторический выставочный центр Olympia",
+          "value": "1886"
+        }
+      ],
+      "sources": [
+        "https://historicengland.org.uk/listing/the-list/list-entry/1096048?section=overview",
+        "https://www.lbhf.gov.uk/sites/default/files/section_attachments/olympia_and_avonmore_website_edition_2_tcm21-56755.pdf#page=5"
+      ]
+    },
+    "business-design-centre": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт исторический выставочный зал Agricultural Hall",
+          "value": "1862"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт Business Design Centre",
+          "value": "1986"
+        }
+      ],
+      "sources": [
+        "https://www.businessdesigncentre.co.uk/about/history/"
+      ]
     }
   },
   "moscow": {
@@ -2934,6 +3054,120 @@
       ],
       "sources": [
         "https://www.mlb.com/news/featured/yankee-stadium-guide-capacity-seating-chart-parking-and-more"
+      ]
+    },
+    "hudson-yards-shops": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый комплекс Shops & Restaurants",
+          "value": "2019"
+        }
+      ],
+      "sources": [
+        "https://www.related.com/press-releases/2019-03-12/shops-restaurants-hudson-yards-open-march-15-noon"
+      ]
+    },
+    "westfield-wtc": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый комплекс Westfield",
+          "value": "2016"
+        }
+      ],
+      "sources": [
+        "https://www.panynj.gov/content/dam/corporate/annual-reports/annual-report-2020.pdf#page=153"
+      ]
+    },
+    "columbus-circle-shops": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт комплекс с торговой галереей",
+          "value": "2004"
+        }
+      ],
+      "sources": [
+        "https://www.related.com/press-releases/2009-02-05/time-warner-center-celebrates-fifth-anniversary-social-and-cultural"
+      ]
+    },
+    "macys-herald": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта первая часть нынешнего универмага со стороны Бродвея",
+          "value": "1902"
+        }
+      ],
+      "sources": [
+        "https://www.macysinc.com/newsroom/news/news-details/2011/Macys-Unveils-Unprecedented-Remodel-of-Herald-Square-Flagship-Store-in-New-York-City-11-01-2011/"
+      ]
+    },
+    "queens-center": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен первоначальный торговый центр",
+          "value": "1973"
+        },
+        {
+          "kind": "context",
+          "label": "Завершено расширение",
+          "value": "2004"
+        }
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/850779/000153949725000024/n4701_x4-ts.htm",
+        "https://www.sec.gov/Archives/edgar/data/912242/000104746905007754/a2152838z10-k.htm"
+      ]
+    },
+    "javits-center": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт выставочный центр",
+          "value": "1986"
+        },
+        {
+          "kind": "context",
+          "label": "Завершено крупное расширение",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://www.nysenate.gov/legislation/bills/2025/K1391"
+      ]
+    },
+    "metropolitan-pavilion": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта первоначальная выставочная площадка",
+          "value": "1992"
+        },
+        {
+          "kind": "context",
+          "label": "Площадку расширили до Западной 18-й улицы",
+          "value": "1999"
+        }
+      ],
+      "sources": [
+        "https://donyc.com/venues/metropolitan-pavilion",
+        "https://purpleexhibits.com/venues/metropolitan-pavilion/"
+      ]
+    },
+    "pier-36": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "На причале открылась площадка Basketball City",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://www.thelodownny.com/leslog/2012/06/basketball-city-officially-opens-on-pier-36.html",
+        "https://basketballcity.com/about-us/"
       ]
     }
   },

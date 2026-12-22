@@ -11,8 +11,8 @@ for(const city of dataCities)test(city+' dates cover every attraction, with a so
  const sandbox=vm.createContext({window:{}});
  for(const name of ['landmark-data.js','landmark-facts.js'])vm.runInContext(fs.readFileSync(path.join(dir,name),'utf8'),sandbox,{filename:name});
  const {ATLAS_PLACES,ATLAS_LANDMARK_FACTS}=sandbox.window;
- // Moscow's original venue layers are separate from the main landmark manifest.
- if(city==='moscow')for(const name of ['shopping-data.js','exhibition-data.js'])
+ // These legacy cities keep dated shopping and exhibition venues in separate manifests.
+ if(['moscow','london','new-york'].includes(city))for(const name of ['shopping-data.js','exhibition-data.js'])
   vm.runInContext(fs.readFileSync(path.join(dir,name),'utf8'),sandbox,{filename:name});
  const {ATLAS_SHOPPING,ATLAS_EXHIBITIONS}=sandbox.window;
  const inScope=[...ATLAS_PLACES,...(ATLAS_SHOPPING?.places??[]),...(ATLAS_EXHIBITIONS?.places??[])]
