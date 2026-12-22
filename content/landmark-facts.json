@@ -520,6 +520,146 @@
       "sources": [
         "https://www.beijing.gov.cn/ywdt/gqrd/202410/t20241018_3922906.html"
       ]
+    },
+    "taikoo-li": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыта южная часть комплекса",
+          "value": "2008"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта северная часть",
+          "value": "2010"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта западная часть",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://www.swireproperties.com/-/media/images/swireproperties/media/media-library/factsheets/taikoo-li-sanlitun/taikoo-li-sanlitun-factsheet_202407_en.ashx#page=1"
+      ]
+    },
+    "beijing-skp": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт универмаг Shin Kong Place",
+          "value": "2007"
+        },
+        {
+          "kind": "context",
+          "label": "Переименован в Beijing SKP",
+          "value": "2015"
+        }
+      ],
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/47QrwiXUnDT"
+      ]
+    },
+    "china-world-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт первоначальный торговый центр",
+          "value": "1990"
+        },
+        {
+          "kind": "context",
+          "label": "Открыта третья очередь торгового центра",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4E6y52FLL87?device=amp"
+      ]
+    },
+    "chaoyang-joy-city": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр в районе Чаоян",
+          "value": "2010"
+        }
+      ],
+      "sources": [
+        "https://www.cofco.com/cn/News/Allnews/Latest/2010/0531/42103.html"
+      ]
+    },
+    "solana-beijing": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый комплекс SOLANA",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://www.xinhuanet.com/enterprise/20220414/0e6fed6f9d74457a9b9ffd10f5de2c32/c.html"
+      ]
+    },
+    "beijing-apm": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый комплекс Xindong’an",
+          "value": "1998"
+        },
+        {
+          "kind": "context",
+          "label": "Переименован в Beijing apm",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://house.people.com.cn/n/2015/0317/c164220-26702963.html"
+      ]
+    },
+    "cncc-beijing": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построена первая очередь к Олимпиаде",
+          "value": "2008"
+        },
+        {
+          "kind": "context",
+          "label": "Начала работу как конгресс-центр",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://www.cacie.cn/cn/attending-info.html",
+        "https://www.cnccchina.com/abouts.html"
+      ]
+    },
+    "ciec-shunyi": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Введены в эксплуатацию выставочные павильоны в Шуньи",
+          "value": "2008"
+        }
+      ],
+      "sources": [
+        "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3773/site/attach/0/0a07013b56a44baf8b0aaa4982c4d947.pdf#page=10",
+        "https://english.beijing.gov.cn/investinginbeijing/InvestmentSpecial/exhibition/Key_venues/202510/t20251024_4237946.html"
+      ]
+    },
+    "beijing-exhibition-center": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен Пекинский выставочный центр",
+          "value": "1954"
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/investinginbeijing/business_activities/venue_resources/202005/t20200521_1905090.html"
+      ]
     }
   },
   "dubai": {
@@ -3934,6 +4074,119 @@
       ],
       "sources": [
         "https://mediahub.seoul.go.kr/archives/175523"
+      ]
+    },
+    "coex-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт подземный торговый центр COEX Mall",
+          "value": "2000"
+        },
+        {
+          "kind": "context",
+          "label": "Открыт после реконструкции",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://mediahub.seoul.go.kr/archives/1143375"
+      ]
+    },
+    "lotte-world-mall": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Построен торговый комплекс",
+          "value": "2010–2014"
+        },
+        {
+          "kind": "context",
+          "label": "Открыты торговый центр и аквариум",
+          "value": "2014"
+        }
+      ],
+      "sources": [
+        "https://www.lotte.co.kr/upload/report/enc/lottecon_SR_kor_full_2020.pdf#page=21",
+        "https://www.lotte.co.kr/upload/post/magazine/200211164656408.pdf#page=7"
+      ]
+    },
+    "the-hyundai-seoul": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт универмаг на Ёыйдо",
+          "value": "2021"
+        }
+      ],
+      "sources": [
+        "https://thehyundaiseoul.ehyundai.com/about"
+      ]
+    },
+    "ifc-mall-seoul": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт торговый центр IFC",
+          "value": "2012"
+        }
+      ],
+      "sources": [
+        "https://english.seoul.go.kr/ifc-mall/"
+      ]
+    },
+    "seoul-times-square": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт комплекс Times Square в Ёндынпхо",
+          "value": "2009"
+        }
+      ],
+      "sources": [
+        "https://english.visitseoul.net/eat/seoulsyouthculture/ENN015377"
+      ]
+    },
+    "coex-exhibition-center": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт первый выставочный центр KOEX",
+          "value": "1979"
+        },
+        {
+          "kind": "context",
+          "label": "Завершена вторая очередь комплекса",
+          "value": "2000"
+        }
+      ],
+      "sources": [
+        "https://www.coex.co.kr/about/history/",
+        "https://uri.seoul.go.kr/web/contents/51.do?mid=1143"
+      ]
+    },
+    "setec-seoul": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт выставочный центр SETEC",
+          "value": "1999"
+        }
+      ],
+      "sources": [
+        "https://www.setec.or.kr/resources/front/img/SETEC_user%20manual.pdf#page=4"
+      ]
+    },
+    "at-center-seoul": {
+      "facts": [
+        {
+          "kind": "date",
+          "label": "Открыт выставочный центр aT",
+          "value": "2002"
+        }
+      ],
+      "sources": [
+        "https://www.at.or.kr/contents/acko361000/view.action"
       ]
     }
   }
