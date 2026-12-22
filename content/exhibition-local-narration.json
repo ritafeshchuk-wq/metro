@@ -1,0 +1,22 @@
+{
+  "new-york": {
+    "javits-center": "Take the seven train to Thirty-Fourth Street, Hudson Yards. The Javits Center spans several blocks, so check which entrance is printed on your ticket.",
+    "metropolitan-pavilion": "From Eighteenth Street on the one train, walk east to one twenty-five West Eighteenth Street. Check your event listing for the entrance.",
+    "pier-36": "From East Broadway on the F train, walk towards the East River. Pier thirty-six is on South Street near Montgomery Street."
+  },
+  "london": {
+    "excel-london": "For Excel London, use Custom House for the west entrance or Prince Regent for the east entrance. Check your ticket for the right hall.",
+    "olympia-london": "Kensington Olympia station is next to the venue and is served by the Mildmay line and Southern trains. West Kensington and Barons Court are a short walk away.",
+    "business-design-centre": "From Angel on the Northern line, walk along Upper Street to the Business Design Centre. Check the organiser’s listing for times and tickets."
+  },
+  "beijing": {
+    "cncc-beijing": "国家会议中心一期位于朝阳区天辰东路七号。可乘地铁八号线或十五号线到奥林匹克公园站，具体入口请查看活动门票。",
+    "ciec-shunyi": "请乘地铁十五号线到国展站。这里是顺义区裕翔路八十八号的展馆，不是朝阳馆。出发前请核对展厅和地址。",
+    "beijing-exhibition-center": "北京展览馆建于一九五四年，位于西直门外大街一百三十五号。可以从地铁四号线动物园站步行前往。"
+  },
+  "seoul": {
+    "coex-exhibition-center": "코엑스 전시장은 구호선 봉은사역 칠 번 출구나 이호선 삼성역 오 번 또는 육 번 출구에서 갈 수 있습니다. 입장권에 적힌 전시장 이름을 확인하세요.",
+    "setec-seoul": "세텍은 서울무역전시장입니다. 학여울역 일 번 출구로 나오면 됩니다.",
+    "at-center-seoul": "에이티센터에 가려면 신분당선 양재시민의숲역 사 번 출구를 이용하세요. 양재역과 혼동하지 마세요."
+  }
+}
